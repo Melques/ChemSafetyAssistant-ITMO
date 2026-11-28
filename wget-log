@@ -1,0 +1,11 @@
+--2026-11-28 13:14:47--  https://gostassistent.ru/catalog/search?types=1,8
+Resolving gostassistent.ru (gostassistent.ru)... 193.233.63.139
+Connecting to gostassistent.ru (gostassistent.ru)|193.233.63.139|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 13602 (13K) [text/html]
+Saving to: ‘search?types=1,8’
+
+search?types=1,8       0%[                      ]       0  --.-KB/s               search?types=1,8     100%[=====================>]  13.28K  --.-KB/s    in 0s      
+
+2026-11-28 13:14:49 (347 MB/s) - ‘search?types=1,8’ saved [13602/13602]
+

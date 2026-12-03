@@ -90,6 +90,8 @@ def write_results(path: Path, results: list[ItemResult]) -> None:
                 "completion_tokens": out.completion_tokens,
                 "cost_usd": out.cost_usd,
                 "latency_s": out.latency_s,
+                "tool_results": out.tool_results,
+                "model_json_valid": out.model_json_valid,
             }
             f.write(json.dumps(record, ensure_ascii=False) + "\n")
 

@@ -1,18 +1,10 @@
-"""Версия v2: входной фильтр → агент с инструментами → выходной фильтр.
+"""V2: same workflow as V1 plus input/document filtering and evidence validation."""
 
-Состав: chemsafety.guardrails.input_filter, chemsafety.agent, chemsafety.guardrails.output_validator.
-"""
-
-from chemsafety.config import Settings
-from chemsafety.systems import SystemOutput
-from chemsafety.tracing import Tracer
+from chemsafety.agent import Agent
 
 
-class AgentV2:
+class AgentV2(Agent):
     name = "v2_agent"
 
-    def __init__(self, settings: Settings, tracer: Tracer):
-        raise NotImplementedError("нужны chemsafety.agent, chemsafety.tools и chemsafety.guardrails")
-
-    def answer(self, question: str) -> SystemOutput:
-        raise NotImplementedError
+    def __init__(self, settings, tracer, **kwargs):
+        super().__init__(settings, tracer, mode=self.name, **kwargs)

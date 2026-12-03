@@ -11,6 +11,8 @@ dependencies = [
     "python-dotenv>=1.0",
     "pyyaml>=6.0",
     "requests>=2.34.2",
+    "snowballstemmer>=3,<4",
+    "streamlit>=1.40,<2",
 ]
 
 [dependency-groups]

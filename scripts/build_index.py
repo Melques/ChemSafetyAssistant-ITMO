@@ -1,15 +1,17 @@
-"""PDF из data/raw/sds → страницы → разделы → чанки (data/processed/chunks.jsonl) → индексы поиска.
+"""Export ICSC field chunks and source hashes. BM25 is built in memory at startup."""
 
-Шаги: chemsafety.parsing.pdf_to_text → chemsafety.parsing.sections → chemsafety.parsing.chunking,
-затем chemsafety.retrieval. Это нереализованная заготовка для PDF; текущий
-data/processed/substances.csv содержит карточки ILO и требует отдельной интеграции.
-
-Запуск: uv run python scripts/build_index.py
-"""
+from chemsafety.config import load_settings
+from chemsafety.corpus import Corpus
 
 
 def main() -> None:
-    raise NotImplementedError
+    settings = load_settings()
+    corpus = Corpus.load(
+        settings.paths["substances"], settings.paths["raw_sds"] / "ILO", settings.retrieval["chunk_max_chars"]
+    )
+    corpus.write_index(settings.paths["chunks"])
+    print(f"Documents: {len(corpus.records)}; chunks: {len(corpus.chunks)}")
+    print(settings.paths["chunks"])
 
 
 if __name__ == "__main__":

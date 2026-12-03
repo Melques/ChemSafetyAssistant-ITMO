@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import csv
+import re
 import tempfile
 import unittest
+from functools import lru_cache
 from pathlib import Path
 
 from scripts.parse_ilo_cards import FIELDNAMES, build_csv, parse_card
@@ -13,9 +15,21 @@ ROOT = Path(__file__).resolve().parents[1]
 ILO = ROOT / "data/raw/sds/ILO"
 
 
+@lru_cache(maxsize=1)
+def card_paths():
+    # Upstream renamed source files after their substance names. Identify the
+    # fixture by its real card number rather than requiring old filenames.
+    paths = {}
+    for path in ILO.glob("*.html"):
+        match = re.search(r'name="p_card_id" value="(\d{4})"', path.read_text(encoding="utf-8-sig"))
+        if match:
+            paths[match[1]] = path
+    return paths
+
+
 class TestILOParser(unittest.TestCase):
     def card(self, number: str) -> dict[str, str]:
-        return parse_card(ILO / f"{number}.html", ILO)
+        return parse_card(card_paths()[number], ILO)
 
     def test_identity_and_actual_language_not_html_wrapper(self):
         row = self.card("0001")
@@ -26,7 +40,7 @@ class TestILOParser(unittest.TestCase):
         self.assertEqual(row["einecs"], "215-605-7")
         self.assertEqual(row["lang"], "ru")  # The actual HTML wrapper says lang="en".
         self.assertEqual(row["doc_id"], "ilo_icsc_0001_ru_v2")
-        self.assertEqual(row["source"], "0001.html")
+        self.assertEqual(row["source"], card_paths()["0001"].name)
 
     def test_route_rows_do_not_shift_or_merge(self):
         row = self.card("0001")
@@ -43,8 +57,13 @@ class TestILOParser(unittest.TestCase):
     def test_empty_source_values_stay_empty(self):
         row = self.card("0001")
         for column in (
-            "packaging", "ingestion_symptoms", "ingestion_prevention", "ingestion_first_aid",
-            "occupational_exposure_limits", "environment", "effects_of_long_term_or_repeated_exposure",
+            "packaging",
+            "ingestion_symptoms",
+            "ingestion_prevention",
+            "ingestion_first_aid",
+            "occupational_exposure_limits",
+            "environment",
+            "effects_of_long_term_or_repeated_exposure",
         ):
             with self.subTest(column=column):
                 self.assertEqual(row[column], "")
@@ -108,7 +127,7 @@ class TestILOParser(unittest.TestCase):
             raw = base / "raw"
             raw.mkdir()
             for number in ("0087", "0001"):
-                (raw / f"{number}.html").write_bytes((ILO / f"{number}.html").read_bytes())
+                (raw / f"{number}.html").write_bytes(card_paths()[number].read_bytes())
             output = base / "out" / "cards.csv"
             count, languages = build_csv(raw, output)
             first = output.read_bytes()
@@ -123,8 +142,8 @@ class TestILOParser(unittest.TestCase):
                 self.assertEqual(len(reader.fieldnames), 50)
                 records = list(reader)
             self.assertEqual([r["icsc_number"] for r in records], ["0001", "0087"])
-            self.assertEqual(records[0], self.card("0001"))
-            self.assertEqual(records[1], self.card("0087"))
+            self.assertEqual(records[0], {**self.card("0001"), "source": "0001.html"})
+            self.assertEqual(records[1], {**self.card("0087"), "source": "0087.html"})
 
     def test_bad_card_does_not_replace_existing_csv(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -139,7 +158,7 @@ class TestILOParser(unittest.TestCase):
     def test_duplicate_document_id_is_rejected(self):
         with tempfile.TemporaryDirectory() as folder:
             base = Path(folder)
-            content = (ILO / "0001.html").read_bytes()
+            content = card_paths()["0001"].read_bytes()
             for name in ("first.html", "second.html"):
                 (base / name).write_bytes(content)
             with self.assertRaisesRegex(ValueError, "duplicate doc_id"):

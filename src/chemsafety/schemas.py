@@ -22,13 +22,27 @@ REFUSAL_VERDICTS = frozenset({Verdict.INSUFFICIENT_DATA, Verdict.REFUSED})
 
 
 class Citation(BaseModel):
-    """Место в SDS. Тем же форматом в golden set размечается evidence."""
+    """Legacy SDS locator or a field/quote locator for an ICSC card or rule."""
 
     model_config = ConfigDict(extra="forbid")
 
     doc_id: str
-    section: int = Field(ge=1, le=16)
-    page: int = Field(ge=1)
+    section: int | None = Field(default=None, ge=1, le=16)
+    page: int | None = Field(default=None, ge=1)
+    field: str | None = None
+    source: str | None = None
+    quote: str | None = None
+
+    @model_validator(mode="after")
+    def _locator(self) -> "Citation":
+        if self.field:
+            if not self.source or not self.quote or not self.quote.strip():
+                raise ValueError("Field citations require source and a nonempty exact quote")
+            if self.section is not None:
+                raise ValueError("Do not assign SDS sections to field citations")
+        elif self.section is None or self.page is None:
+            raise ValueError("Legacy SDS citations require section and page")
+        return self
 
 
 class Chunk(BaseModel):
@@ -41,10 +55,31 @@ class Chunk(BaseModel):
     cas: str | None = Field(default=None, pattern=CAS_PATTERN)
     concentration: str | None = None
     lang: str
-    section: int = Field(ge=1, le=16)
+    section: int | None = Field(default=None, ge=1, le=16)
     subsection: str | None = None
-    page: int = Field(ge=1)  # страница, на которой чанк начинается
+    page: int | None = Field(default=None, ge=1)
+    field: str | None = None
+    source: str | None = None
+    source_sha256: str | None = None
     text: str
+
+    def citation(self, quote: str | None = None) -> Citation:
+        return Citation(
+            doc_id=self.doc_id,
+            section=self.section,
+            page=self.page,
+            field=self.field,
+            source=self.source,
+            quote=quote or self.text,
+        )
+
+
+class DocumentChoice(BaseModel):
+    doc_id: str
+    name: str
+    cas: str
+    icsc_number: str
+    source: str
 
 
 class ScoredChunk(BaseModel):
@@ -65,6 +100,8 @@ class Answer(BaseModel):
     storage_requirements: list[str] = Field(default_factory=list)
     ppe: list[str] = Field(default_factory=list)
     citations: list[Citation] = Field(default_factory=list)
+    clarification_required: bool = False
+    candidates: list[DocumentChoice] = Field(default_factory=list)
 
     @model_validator(mode="after")
     def _refusal_is_consistent(self) -> "Answer":

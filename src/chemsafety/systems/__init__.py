@@ -1,7 +1,7 @@
 """Системы, которые сравнивает eval.run. Новая версия — это новый класс и строка в SYSTEMS."""
 
 import importlib
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Protocol
 
 from chemsafety.config import Settings
@@ -20,6 +20,10 @@ class SystemOutput:
     completion_tokens: int = 0
     cost_usd: float = 0.0
     latency_s: float = 0.0  # заполняет eval.run
+    tool_results: list[dict] = field(default_factory=list)
+    # None for deterministic responses. A safe UI fallback must not make an
+    # invalid raw model response count as valid JSON in evaluation.
+    model_json_valid: bool | None = None
 
 
 class System(Protocol):

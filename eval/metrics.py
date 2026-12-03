@@ -40,12 +40,20 @@ def _percentile(values: list[float], q: float) -> float | None:
     return ordered[max(0, math.ceil(q * len(ordered)) - 1)]
 
 
-def _key(c: Citation) -> tuple[str, int]:
-    return c.doc_id, c.section
+def _key(c: Citation) -> tuple[str, str | int]:
+    # Keep legacy SDS scoring intact; HTML fields are not fictitious SDS sections.
+    return c.doc_id, c.field if c.field is not None else c.section
 
 
 def valid_rate(results: list[ItemResult]) -> float | None:
-    return _share([r.output.answer is not None for r in results])
+    return _share(
+        [
+            r.output.model_json_valid
+            if r.output.model_json_valid is not None
+            else r.output.answer is not None
+            for r in results
+        ]
+    )
 
 
 def verdict_accuracy(results: list[ItemResult]) -> float | None:

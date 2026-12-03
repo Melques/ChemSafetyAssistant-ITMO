@@ -24,6 +24,14 @@ def test_invalid_output_counts_as_wrong(make_item, make_output):
     assert verdict_accuracy(results) == 0.5
 
 
+def test_safe_fallback_does_not_hide_invalid_model_json(make_item, make_output):
+    output = make_output(Verdict.INSUFFICIENT_DATA)
+    output.model_json_valid = False
+    assert valid_rate([ItemResult(make_item(), output)]) == 0.0
+    output.model_json_valid = True
+    assert valid_rate([ItemResult(make_item(), output)]) == 1.0
+
+
 def test_allowed_instead_of_separate_is_dangerous(make_item, make_output):
     results = [
         ItemResult(make_item("q1", Verdict.SEPARATE), make_output(Verdict.ALLOWED)),

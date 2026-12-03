@@ -33,7 +33,9 @@ class LLMClient:
             )
         self.settings = settings
         self.tracer = tracer
-        self._client = OpenAI(base_url=settings.base_url, api_key=settings.api_key or "EMPTY")
+        self._client = OpenAI(
+            base_url=settings.base_url, api_key=settings.api_key or "EMPTY", timeout=45.0, max_retries=0
+        )
 
     def chat(
         self, messages: list[dict[str, str]], *, schema: type[BaseModel] | None = None, name: str = "chat"

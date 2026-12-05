@@ -261,7 +261,14 @@ class Agent:
             answer = insufficient("Модель выдала вердикт совместимости без подтверждения инструмента.")
             error = "unsupported_compatibility_verdict"
         elif guarded:
-            verified = validate_output(answer, hits, [])
+            # Extract verdicts from check_compatibility tool results
+            tool_verdicts: list[Verdict] = []
+            for tr in tool_results:
+                if tr.get("tool") == "check_compatibility":
+                    v = tr.get("output", {}).get("verdict")
+                    if v:
+                        tool_verdicts.append(Verdict(v))
+            verified = validate_output(answer, hits, tool_verdicts)
             if verified != answer:
                 self.tracer.log("guardrail", "output_rejected", reason=verified.answer)
                 error = "evidence_validation_failed"

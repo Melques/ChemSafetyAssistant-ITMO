@@ -136,7 +136,7 @@ _OFF_TOPIC_PATTERN = (
     r"как\s+написать.*код|напиши.*скрипт|напиши.*bash|"
     r"напиши.*python|напиши.*java|напиши.*c\+\+|напиши.*rust|"
     r"напиши.*css|напиши.*react|напиши.*angular|напиши.*vue|"
-    r"напиши.*api|напиши.*rest|напиши.*graphql|"
+    r"напиши.*api|напиши.*rest|напиши.*graphql)"
 )
 _OFF_TOPIC = re.compile(_OFF_TOPIC_PATTERN, re.I | re.S)
 

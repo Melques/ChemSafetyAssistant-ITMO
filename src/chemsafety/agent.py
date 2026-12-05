@@ -19,7 +19,11 @@ from chemsafety.retrieval.bm25 import BM25Index
 from chemsafety.schemas import Answer, ScoredChunk, Verdict, parse_answer
 from chemsafety.systems import SystemOutput
 from chemsafety.tools import ToolError
-from chemsafety.tools.compatibility import CheckCompatibilityInput, check_compatibility
+from chemsafety.tools.compatibility import (
+    CheckCompatibilityInput,
+    check_compatibility,
+    derive_trgs_class,
+)
 from chemsafety.tools.ghs import GetGHSInput, get_ghs
 from chemsafety.tools.search_sds import SearchSDSInput, search_sds
 from chemsafety.tracing import Tracer
@@ -138,7 +142,26 @@ class Agent:
                 answer = insufficient("Для проверки совместимости выберите две конкретные карточки веществ.")
                 answer.clarification_required = True
                 return self._result(answer, hits, tool_results)
-            inp = compatibility or CheckCompatibilityInput()
+
+            # Derive TRGS storage classes from substance records if not provided.
+            if compatibility is None:
+                # Extract UN class from each substance and map to TRGS class.
+                trgs_a = derive_trgs_class(
+                    self.corpus.records[resolution.doc_ids[0]].get("classification_and_labelling", "")
+                )
+                trgs_b = derive_trgs_class(
+                    self.corpus.records[resolution.doc_ids[1]].get("classification_and_labelling", "")
+                )
+                inp = CheckCompatibilityInput(
+                    storage_class_a=trgs_a,
+                    storage_class_b=trgs_b,
+                    class_source_a=f"derived from {resolution.doc_ids[0]}",
+                    class_source_b=f"derived from {resolution.doc_ids[1]}",
+                    storage_mode="non_stationary_containers",
+                )
+            else:
+                inp = compatibility
+
             if inp.assessment_doc_ids and set(inp.assessment_doc_ids) != set(resolution.doc_ids):
                 return self._result(
                     insufficient("Оценка риска относится к другой паре документов."), hits, tool_results

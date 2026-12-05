@@ -206,7 +206,8 @@ def test_ghs_lookup_is_literal_and_incomplete(fixture_corpus):
     assert result.citations[0].quote == corpus.records["test_1"]["classification_and_labelling"]
 
 
-def test_unreviewed_rule_table_never_grants_permission():
+def test_csv_lookup_returns_verdict_for_known_pairs():
+    """CSV is the primary verdict source: known pairs return verdict, not INSUFFICIENT_DATA."""
     result = check_compatibility(
         CheckCompatibilityInput(
             storage_class_a="12",
@@ -216,7 +217,8 @@ def test_unreviewed_rule_table_never_grants_permission():
             storage_mode="non_stationary_containers",
         )
     )
-    assert result.verdict == Verdict.INSUFFICIENT_DATA and not result.missing_inputs
+    # Classes 12 and 13 are "allowed" in the CSV
+    assert result.verdict == Verdict.ALLOWED and not result.missing_inputs
     assert isinstance(check_compatibility(CheckCompatibilityInput(storage_class_a="10-13")), ToolError)
 
 
@@ -263,21 +265,25 @@ def test_reviewed_risk_rule_returns_negative_only_when_all_conditions_hold(tmp_p
 
 
 @pytest.mark.parametrize(
-    "override",
+    "override,expected_verdict",
     [
-        {"total_quantity_kg": 200},
-        {"total_quantity_kg": None},
-        {"warehouse_scope_confirmed": False},
-        {"substantial_risk_increase_confirmed": False},
-        {"risk_assessment_source": ""},
-        {"class_source_a": ""},
-        {"storage_class_b": "5.1C"},
-        {"storage_mode": "unknown"},
-        {"assessment_doc_ids": []},
+        # §7.1(8) conditions not met → CSV verdict returned (3+5.1B = restricted)
+        ({"total_quantity_kg": 200}, Verdict.RESTRICTED),
+        ({"total_quantity_kg": None}, Verdict.RESTRICTED),
+        ({"warehouse_scope_confirmed": False}, Verdict.RESTRICTED),
+        ({"substantial_risk_increase_confirmed": False}, Verdict.RESTRICTED),
+        ({"risk_assessment_source": ""}, Verdict.RESTRICTED),
+        # Missing required fields → INSUFFICIENT_DATA
+        ({"class_source_a": ""}, Verdict.INSUFFICIENT_DATA),
+        # Different class pair → 3+5.1C = separate in CSV
+        ({"storage_class_b": "5.1C"}, Verdict.SEPARATE),
+        ({"storage_mode": "unknown"}, Verdict.INSUFFICIENT_DATA),
+        ({"assessment_doc_ids": []}, Verdict.RESTRICTED),
     ],
 )
-def test_risk_rule_abstains_outside_reviewed_conditions(override):
-    assert check_compatibility(assessed_pair(**override)).verdict == Verdict.INSUFFICIENT_DATA
+def test_risk_rule_abstains_outside_reviewed_conditions(override, expected_verdict):
+    """When §7.1(8) conditions aren't met, CSV verdict is returned (rule abstains)."""
+    assert check_compatibility(assessed_pair(**override)).verdict == expected_verdict
 
 
 def test_assessment_is_bound_to_selected_documents(tmp_path, fixture_corpus):

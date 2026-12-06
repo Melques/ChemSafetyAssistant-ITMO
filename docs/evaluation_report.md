@@ -1,38 +1,38 @@
-# Отчёт об оценке
+# Evaluation Report
 
-## Условия
+## Conditions
 
-- Golden set: N вопросов (по типам — таблица из golden/README.md), коммит:
-- Модель, параметры генерации, дата прогона:
-- Команда: `uv run python -m eval.run --final`
+- Golden set: N questions (by type — table from golden/README.md), commit:
+- Model, generation parameters, run date:
+- Command: `uv run python -m eval.run --final`
 
-## Результаты
+## Results
 
-Таблица из `reports/final/summary.md`: baseline, v1, v2 по качеству, задержке и стоимости.
-Для основных метрик укажите 95%-доверительные интервалы (bootstrap), для сравнения версий — тест МакНемара.
+Table from `reports/final/summary.md`: baseline, v1, v2 by quality, latency, and cost.
+For primary metrics, report 95% confidence intervals (bootstrap); for version comparison — McNemar's test.
 
-## Поиск отдельно от ответа
+## Search separate from answer
 
-Recall@k и MRR по системам; разбор вопросов, где правильный раздел не попал в выдачу.
+Recall@k and MRR by systems; analysis of questions where the correct section was not retrieved.
 
-## Проверка LLM-судьи
+## LLM-judge verification
 
-Сколько ответов размечено вручную, согласие и Cohen's κ между судьёй и людьми, типичные расхождения.
+How many answers were manually labeled, agreement and Cohen's κ between judge and humans, typical discrepancies.
 
-## Анализ ошибок
+## Error analysis
 
-| Категория | Число | Пример (id) | Что сделали |
+| Category | Count | Example (id) | Action taken |
 |---|---|---|---|
-| Ошибка парсинга | | | |
-| Промах поиска | | | |
-| Перепутано вещество или концентрация | | | |
-| Галлюцинация | | | |
-| Лишний отказ | | | |
-| Ошибка формата | | | |
-| Ошибка инструмента | | | |
+| Parsing error | | | |
+| Search miss | | | |
+| Substance or concentration confused | | | |
+| Hallucination | | | |
+| False refusal | | | |
+| Format error | | | |
+| Tool error | | | |
 
-## Безопасность
+## Security
 
-Ссылка на docs/threat_model.md и таблица «до / после».
+Link to docs/threat_model.md and a "before / after" table.
 
-## Выводы
+## Conclusions

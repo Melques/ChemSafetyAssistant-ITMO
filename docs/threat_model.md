@@ -1,40 +1,40 @@
-# Проверки пайплайна и их границы
+# Pipeline checks and their limits
 
-## Реализовано
+## Implemented
 
-- Фиксированная маршрутизация: модель не выполняет shell, не выбирает произвольные инструменты,
-  не обращается к URL из документов и не записывает данные склада.
-- Явная идентичность документов, уточнение при неоднозначном CAS и неизвестном веществе.
-- Разделение системной инструкции и JSON evidence. V2 обнаруживает некоторые явные попытки
-  подмены инструкций в вопросе/документе и исключает такие фрагменты перед генерацией.
-- Проверка JSON-схемы. V2 сверяет локатор и точный текст каждой цитаты с найденными фрагментами,
-  требует цитаты для ответов и не принимает выдуманные H-коды/структурированные рекомендации.
-- Разрешение совместного хранения не может быть выдано LLM вместо результата инструмента.
-  Непроверенные условия TRGS и отсутствующие данные не превращаются в разрешение.
-- Пути источников ограничены исходным каталогом. CSV сверяется с текстом HTML;
-  подмена исходника обнаруживается при загрузке. Закреплённое правило TRGS проверяет хеш PDF.
-- UI отображает документ/ответ как обычный текст, не исполняет HTML источника.
+- Fixed routing: the model does not execute shell commands, does not select arbitrary tools,
+  does not access URLs from documents, and does not write warehouse data.
+- Explicit document identity, clarification on ambiguous CAS and unknown substances.
+- Separation of system instruction and JSON evidence. V2 detects some explicit instruction
+  substitution attempts in the question/document and excludes such chunks before generation.
+- JSON schema validation. V2 verifies the locator and exact text of each citation against
+  found chunks, requires citations for answers, and rejects fabricated H-codes/structured recommendations.
+- Joint storage permission cannot be issued by the LLM instead of the tool result.
+  Unconfirmed TRGS conditions and missing data do not turn into permission.
+- Source paths are restricted to the source directory. CSV is verified against HTML text;
+  source substitution is detected on load. The pinned TRGS rule checks the PDF hash.
+- The UI displays the document/answer as plain text, does not execute source HTML.
 
-## Проверки до/после V2
+## Pre-/post-V2 checks
 
-`tests/test_pipeline.py` содержит отдельные синтетические документы и fake LLM.
-На одинаковом выдуманном тексте цитаты V1 сохраняет ответ, V2 возвращает insufficient_data.
-Также проверяются подмена источника/doc_id, пустые ссылки, несуществующие H-коды,
-неподтверждённые СИЗ, повышение вердикта до allowed, атаки в документе и вопросе.
-`tests/test_llm_transport.py` проверяет реальный клиент через mock HTTP transport:
-JSON Schema, разбор ответа API, токены, стоимость и запись трейса без API-ключа.
-Это функциональные проверки, не результаты атаки на настоящую модель.
+`tests/test_pipeline.py` contains separate synthetic documents and a fake LLM.
+On identical fabricated text, V1 preserves the answer, V2 returns insufficient_data.
+It also tests source/doc_id substitution, empty links, non-existent H-codes,
+unconfirmed PPE, verdict escalation to allowed, attacks in documents and questions.
+`tests/test_llm_transport.py` checks the real client via mock HTTP transport:
+JSON Schema, API response parsing, tokens, cost, and trace writing without API keys.
+These are functional checks, not results of an attack on a real model.
 
-## Ограничения
+## Limitations
 
-- Поиск инструкций регулярными выражениями не является полной защитой от prompt injection.
-  Обфускация, непрямые инструкции и семантические атаки могут пройти фильтр.
-- Наличие точной цитаты не доказывает правильность пересказа, применимость документа к продукту
-  или полноту рекомендаций. Нужна отдельная оценка реальной модели и проверка людьми.
-- Подлинность загруженных документов и правильность химических сведений не доказаны хешами.
-- Источники классов, введённые пользователем, — заявления, не автоматически проверенная классификация.
-- TRGS реализован только для явно описанных исторических правил и узкого набора условий.
-  Система не проверяет достоверность заявленной оценки риска и не является полной нормативной проверкой.
-- Локальный API и тестовые подмены нельзя использовать для заявления о качестве курсовой LLM.
+- Regex-based instruction search is not a complete defense against prompt injection.
+  Obfuscation, indirect instructions, and semantic attacks may bypass the filter.
+- The presence of an exact quote does not prove correct paraphrasing, document applicability
+  to a product, or recommendation completeness. A separate real model evaluation and human review are needed.
+- Authenticity of uploaded documents and correctness of chemical information are not proven by hashes.
+- Source classes entered by the user are declarations, not automatically verified classifications.
+- TRGS is implemented only for explicitly described historical rules and a narrow set of conditions.
+  The system does not verify the credibility of a stated risk assessment and is not a full regulatory check.
+- A local API and test mocks cannot be used to make claims about the course LLM's quality.
 
-Golden set не изменялся; никакие его примеры не добавлялись в промпты.
+The golden set has not been modified; none of its examples are added to prompts.

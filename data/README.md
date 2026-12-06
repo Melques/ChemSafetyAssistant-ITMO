@@ -1,63 +1,63 @@
-# Данные
+# Data
 
-## Основная таблица веществ
+## Main substances table
 
-`processed/substances.csv` — результат разбора локальных HTML-карточек из `raw/sds/ILO/`.
-Текущий корпус: 1691 карточка, 50 колонок. Одна строка соответствует одному документу.
-Старая таблица продуктов Carl Roth заменена этой выгрузкой; её 19 PDF удалены.
+`processed/substances.csv` — result of parsing local HTML cards from `raw/sds/ILO/`.
+Current corpus: 1691 cards, 50 columns. One row corresponds to one document.
+The old Carl Roth products table has been replaced by this export; its 19 PDFs were deleted.
 
-Запуск из корня проекта:
+Run from the project root:
 
 ```powershell
 python scripts/parse_ilo_cards.py
 python scripts/view_ilo_cards.py
 ```
 
-Первая команда формирует единственный CSV `data/processed/substances.csv`. Вторая обновляет
-локальный HTML-просмотр `data/processed/ilo_cards.html` с поиском, сортировкой
-и полными карточками. После пересборки обновите открытую страницу браузера.
+The first command generates a single CSV `data/processed/substances.csv`. The second updates
+the local HTML viewer `data/processed/ilo_cards.html` with search, sorting,
+and full cards. Refresh the browser page after rebuilding.
 
-Заголовки CSV английские, текст сохраняется на языке источника (в текущем корпусе `ru`).
-Перевод, дополнение химических сведений и пересчёт единиц не выполняются.
-Отсутствующие значения пустые. Формат — UTF-8 с BOM, разделитель — запятая;
-переносы строк внутри ячеек заключены в кавычки CSV.
+CSV headers are in English; text is preserved in the source language (currently `ru` in this corpus).
+No translation, chemical fact supplementation, or unit recalculation is performed.
+Missing values are empty. Format — UTF-8 with BOM, delimiter — comma;
+line breaks within cells are CSV-quoted.
 
-Все 50 колонок и их порядок определены в `FIELDNAMES` файла `scripts/parse_ilo_cards.py`.
-Они включают идентификаторы, опасности, профилактику, первую помощь, хранение,
-классификацию, физико-химические свойства, воздействие, экологию и примечания.
+All 50 columns and their order are defined in `FIELDNAMES` of `scripts/parse_ilo_cards.py`.
+They include identifiers, hazards, prevention, first aid, storage,
+classification, physical-chemical properties, exposure, ecology, and notes.
 
-- `source` — путь исходного HTML относительно `data/raw/sds/ILO/`.
-- `lang` — язык карточки; язык обёртки HTML не используется вместо языка содержания.
-- `doc_id` — `ilo_icsc_<номер>_<язык>[_v<версия>]`.
-- `vapour_pressure` и `solubility_in_water` сохраняют полную строку свойства,
-  включая реальные единицы и температуру измерения.
-- `transportation` содержит транспортный блок, `un_classification` — его подраздел ООН.
+- `source` — path to the source HTML relative to `data/raw/sds/ILO/`.
+- `lang` — card language; the HTML wrapper language is not used instead of content language.
+- `doc_id` — `ilo_icsc_<number>_<lang>[_v<version>]`.
+- `vapour_pressure` and `solubility_in_water` retain the complete property line,
+  including real units and measurement temperature.
+- `transportation` contains the transport block, `un_classification` — its UN subsection.
 
-При ошибке структуры карточки или повторном `doc_id` экспорт завершается с ошибкой,
-не заменяя предыдущий CSV. Для проверки парсера:
+On card structure error or duplicate `doc_id`, the export fails with an error,
+without replacing the previous CSV. For parser verification:
 
 ```powershell
 python -m pytest tests/test_parse_ilo_cards.py
 ```
 
-## Остальные файлы
+## Other files
 
-| Путь | Назначение |
+| Path | Purpose |
 |---|---|
-| `raw/sds/ILO/` | Исходные HTML-карточки ILO/ICSC |
-| `raw/trgs_510.pdf`, `raw/TRGS-510_EN_2014-11.pdf` | Документы TRGS 510 для правил хранения |
-| `reference/trgs510_compatibility.csv` | Таблица совместного хранения (301 пара TRGS-классов) |
-| `substance_candidates.csv`, `substances_catalog.xlsx` | Предыдущий план и каталог; не отражают текущую таблицу ILO |
-| `reference/pubchem_identity_snapshot.json` | Ранее сохранённые ответы PubChem для списка кандидатов |
+| `raw/sds/ILO/` | Source ILO/ICSC HTML cards |
+| `raw/trgs_510.pdf`, `raw/TRGS-510_EN_2014-11.pdf` | TRGS 510 documents for storage rules |
+| `reference/trgs510_compatibility.csv` | Joint storage table (301 TRGS class pairs) |
+| `substance_candidates.csv`, `substances_catalog.xlsx` | Previous plan and catalog; do not reflect the current ILO table |
+| `reference/pubchem_identity_snapshot.json` | Previously saved PubChem responses for the candidate list |
 
-Старые поля `selected_sds_count` в списке кандидатов и реестр SDS в Excel относятся
-к предыдущему корпусу, PDF которого удалены. Для текущих данных используйте `processed/substances.csv`.
-Документы TRGS 510 сохранены; таблица совместимости основана на закреплённой редакции
-TRGS 510 (2013/2014) и используется как стандарт для учебных целей.
-`scripts/build_index.py` формирует чанки по полям ICSC и manifest с SHA-256 исходников.
-Рабочий пайплайн использует текущий CSV и проверяет наличие его значений в исходных HTML.
-Заготовки скачивания PDF и внешние корпуса не подключены к этому пайплайну.
+Old fields `selected_sds_count` in the candidate list and the SDS registry in Excel belong
+to the previous corpus, whose PDFs were deleted. For current data, use `processed/substances.csv`.
+TRGS 510 documents are preserved; the compatibility table is based on the pinned edition
+TRGS 510 (2013/2014) and is used as a standard for educational purposes.
+`scripts/build_index.py` generates chunks by ICSC fields and a manifest with source SHA-256.
+The working pipeline uses the current CSV and verifies the presence of its values in source HTML.
+PDF download stubs and external corpora are not connected to this pipeline.
 
-Исходные карточки получены из ILO/ICSC; загрузчик находится в
-`src/chemsafety/parsing/fetch_icsc_cards.py`. Права на исходные материалы определяются
-их правообладателями; лицензия проекта не заменяет условия источников.
+Source cards were obtained from ILO/ICSC; the loader is located in
+`src/chemsafety/parsing/fetch_icsc_cards.py`. Rights to source materials are determined by
+their copyright holders; the project license does not replace source conditions.

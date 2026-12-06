@@ -1,94 +1,95 @@
 # ChemSafetyAssistant-ITMO
 
-Ассистент по карточкам химической безопасности ILO/ICSC: хранение, опасности, СИЗ,
-физические свойства и классификация. Курсовой проект «ML in Industry 2026», ИТМО.
+Chemical safety assistant based on ILO/ICSC safety cards: storage, hazards, PPE,
+physical properties, and classification. Course project "ML in Industry 2026", ITMO University.
 
-Рабочий пайплайн: вопрос → выбор документа → BM25 по полям карточек → детерминированные
-инструменты → ответ модели → проверка доказательств. CLI, Streamlit и сравнение версий
-используют одно ядро. Карточка ICSC не подменяет SDS продукта конкретного поставщика.
+Working pipeline: question → document selection → BM25 over card fields → deterministic
+tools → model answer → evidence verification. CLI, Streamlit, and version comparison
+share the same core. An ICSC card does not replace an SDS from a specific product supplier.
 
-## Быстрый запуск
+## Quick start
 
 ```powershell
 uv sync
 uv run python scripts/parse_ilo_cards.py
 uv run python scripts/build_index.py
-uv run python -m chemsafety.cli "Какие СИЗ указаны для CAS 67-64-1?" --system baseline_bm25
+uv run python -m chemsafety.cli "What PPE is specified for CAS 67-64-1?" --system baseline_bm25
 uv run streamlit run src/chemsafety/app.py --server.address 127.0.0.1
 ```
 
-Веб-интерфейс: http://localhost:8501. Без настроек модели доступен **поиск без LLM**:
-он возвращает исходные выдержки и не имитирует генерацию. Можно выбрать до двух карточек,
-уточнить неоднозначное название/CAS, скачать исходные документы и JSON результата.
+Web interface: http://localhost:8501. Without model configuration, **search without LLM** is available:
+it returns raw excerpts and does not simulate generation. You can select up to two cards,
+disambiguate name/CAS, download source documents and JSON output.
 
-Для настоящих ответов модели скопируйте `.env.example` в `.env` и заполните
-`LLM_BASE_URL`, `LLM_MODEL`, при необходимости `LLM_API_KEY`. Ключ не хранится в Git.
-Если API не поддерживает JSON Schema, задайте `llm.structured_output: false` в конфигурации;
-локальная проверка JSON сохраняется. Клиент делает один вызов с тайм-аутом 45 секунд.
+For model-generated answers, copy `.env.example` to `.env` and fill in
+`LLM_BASE_URL`, `LLM_MODEL`, and optionally `LLM_API_KEY`. The key is not stored in Git.
+If the API does not support JSON Schema, set `llm.structured_output: false` in the config;
+local JSON validation still applies. The client makes a single call with a 45-second timeout.
 
 ```powershell
-uv run python -m chemsafety.cli "Как хранить CAS 67-64-1?" --system v2_agent --details
+uv run python -m chemsafety.cli "How to store CAS 67-64-1?" --system v2_agent --details
 ```
 
-`--doc-id` можно повторить для двух документов. `--compatibility-json path.json` принимает
-контракт `CheckCompatibilityInput`. При ошибке модели CLI возвращает код 1, при ошибке
-конфигурации/входных файлов — 2; предметный `insufficient_data` не является сбоем программы.
+`--doc-id` can be repeated for two documents. `--compatibility-json path.json` accepts
+the `CheckCompatibilityInput` contract. On model error CLI returns code 1, on config/input
+file error — 2; a factual `insufficient_data` is not a program crash.
 
-## Источники и пределы текущей версии
+## Sources and current version limits
 
-- `data/processed/substances.csv`: 1691 карточка, 50 исходных полей. Текст преимущественно русский.
-- `data/raw/sds/ILO/`: исходные HTML. Поле `source` должно указывать на существующий файл;
-  после переименований пересобирайте CSV. Значения проверяются на наличие в исходном HTML.
-- `data/processed/chunks.jsonl`: экспорт фрагментов; соседний manifest содержит SHA-256 CSV
-  и исходников. BM25 строится в памяти по текущему CSV и не использует устаревший экспорт.
-- Meganorm/Gostassistant не включены в этот пайплайн.
-- GHS-инструмент возвращает буквальный текст классификации и только явно записанные H-коды.
-  Пустой список кодов не означает отсутствия опасности; полнота GHS не заявляется.
-- **Полная таблица пар классов TRGS пока не используется для решений.**
-  У исходного CSV не раскрыты условия и нет достаточной привязки к редакции документа.
-  Строка `allowed` в исходном CSV не даёт разрешения. Реализованы проверка входов,
-  исключение хранения навалом из области применения и узкий запрет по §7.1(8) при уже
-  подтверждённом оценкой риска увеличении опасности (классы 3/5.1B, более 200 кг,
-  подтверждённая область применения и источники входных данных). Остальное — `insufficient_data`.
-  Это закреплённая историческая редакция 2013/2014, не полная актуальная нормативная проверка.
+- `data/processed/substances.csv`: 1691 cards, 50 original fields. Text is primarily Russian.
+- `data/raw/sds/ILO/`: source HTML. The `source` field must point to an existing file;
+  after renames, rebuild the CSV. Values are verified against the source HTML.
+- `data/processed/chunks.jsonl`: chunk export; the adjacent manifest contains SHA-256 of
+  CSV and sources. BM25 is built in-memory from the current CSV and does not use stale exports.
+- Meganorm/Gostassistant are not included in this pipeline.
+- The GHS tool returns literal classification text and only explicitly recorded H-codes.
+  An empty code list does not mean absence of hazards; GHS completeness is not claimed.
+- **The full TRGS class pair table is not yet used for decisions.**
+  The source CSV lacks disclosed conditions and sufficient binding to a document edition.
+  An `allowed` row in the source CSV does not grant permission. Implemented: input validation,
+  scope exclusion for bulk storage, and a narrow prohibition under §7.1(8) for already
+  risk-assessed substantial risk increase (classes 3/5.1B, over 200 kg,
+  confirmed scope and input sources). Everything else — `insufficient_data`.
+  This is a pinned historical 2013/2014 edition, not a full current regulatory check.
 
-## Ответ и источники
+## Answers and sources
 
-`Answer` содержит `answerable`, `verdict`, `answer`, структурированные поля и `citations`.
-При неоднозначности добавляются `clarification_required` и кандидаты для выбора.
-Для HTML ссылка имеет вид `{doc_id, field, source, quote}`; `section` и `page` равны null.
-Цитата — точная подстрока найденного фрагмента. Страницы и номера разделов SDS не выдумываются.
-Старый формат `{doc_id, section, page}` поддерживается для совместимости со старой разметкой.
+`Answer` contains `answerable`, `verdict`, `answer`, structured fields, and `citations`.
+On ambiguity, `clarification_required` and candidates for selection are added.
+For HTML, a link looks like `{doc_id, field, source, quote}`; `section` and `page` are null.
+The quote is an exact substring of the found chunk. SDS page and section numbers are not fabricated.
+The legacy format `{doc_id, section, page}` is supported for backward compatibility.
 
-## Варианты и проверка
+## Variants and verification
 
-| Система | Поведение |
+| System | Behavior |
 |---|---|
-| `baseline_closed_book` | Существующая генерация без поиска, требует модель |
-| `baseline_bm25` | Поиск и исходные выдержки без LLM |
-| `v1_rag` | Выбор документа, BM25, инструменты и генерация |
-| `v2_agent` | Тот же фиксированный пайплайн + фильтры инструкций и проверка точных цитат |
+| `baseline_closed_book` | Existing generation without retrieval, requires a model |
+| `baseline_bm25` | Search and raw excerpts without LLM |
+| `v1_rag` | Document selection, BM25, tools, and generation |
+| `v2_agent` | Same fixed pipeline + instruction filters and exact-citation verification |
 
 ```powershell
 uv run pytest -q
 uv run python -m eval.run --systems baseline_closed_book,v1_rag,v2_agent
 ```
 
-Golden set при реализации пайплайна **не изменялся**. Существующие SDS-локаторы в нём
-не приравниваются к новым HTML-полям; метрики цитирования требуют учитывать эту несовместимость.
-Новые тесты используют отдельные синтетические фикстуры, реальные карточки и имитацию API-транспорта.
-Такие тесты не являются оценкой качества настоящей модели или химической экспертизой.
+The golden set was **not modified** during pipeline implementation. Existing SDS locators in it
+are not equated to new HTML fields; citation metrics require accounting for this incompatibility.
+New tests use separate synthetic fixtures, real cards, and API transport mocking.
+These tests are not an evaluation of a real model's quality or a chemical expert review.
 
-Трейсы CLI/UI — `traces/`, результаты сравнения — `reports/`. Записываются решения о документах,
-входы/выходы инструментов, вызовы модели, токены, стоимость по заданным тарифам и время.
-Запись в журнал склада, dense/hybrid-поиск и LLM-судья остаются вне текущей реализации.
+CLI/UI traces — `traces/`, comparison results — `reports/`. They record document decisions,
+tool inputs/outputs, model calls, tokens, cost at configured rates, and time.
+Warehouse journal logging, dense/hybrid search, and LLM-judge remain outside the current implementation.
 
-Подробнее: [архитектура](docs/architecture.md), [проверки и ограничения](docs/threat_model.md),
-[описание данных](data/README.md).
+More: [architecture](docs/architecture.md), [checks and limits](docs/threat_model.md),
+[data description](data/README.md),
+[security model](src/chemsafety/guardrails/SECURITY.md)
 
-## Участники
+## Contributors
 
-| Участник | Вклад |
+| Contributor | Contribution |
 |---|---|
-| Файрушин Булат | Разработка архитектуры: идеи, техническая реализация, подготовка инструментов |
-| Барабанова Наталья | Сбор документов; Постобработка данных; Безопасность, guardrails; Подготовка презентации |
+| Bulay Firushin | Architecture development: ideas, technical implementation, tool preparation |
+| Natalia Barabanova | Document collection; Data post-processing; Security, guardrails; Presentation preparation |

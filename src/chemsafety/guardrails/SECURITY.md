@@ -1,23 +1,28 @@
-# Guardrails: Безопасность ChemSafetyAssistant-ITMO
+# Guardrails: Security of ChemSafetyAssistant-ITMO
 
-## Обзор
+## Overview
 
-ChemSafetyAssistant-ITMO — LLM-ассистент по химической безопасности, который отвечает на вопросы о хранении, совместимости и обращении с химическими веществами. Поскольку система работает с LLM, она подвержена специфическим угрозам: prompt injection, goal hijacking, role play, извлечение системного промпта и генерация вредоносных инструкций.
+ChemSafetyAssistant-ITMO is an LLM assistant for chemical safety that answers questions about storage,
+compatibility, and handling of chemical substances. Since the system works with an LLM, it is
+subject to specific threats: prompt injection, goal hijacking, role play, system prompt extraction,
+and generation of harmful instructions.
 
-**Цель guardrails** — обеспечить двухстороннюю защиту: входной фильтр отсекает вредоносные и нецелевые запросы, выходной валидатор гарантирует, что ответы модели основаны на доказательствах и не содержат неподтверждённых разрешений.
+**The goal of guardrails** is to ensure two-sided protection: the input filter blocks malicious
+and off-topic requests, the output validator ensures that model answers are evidence-based
+and do not contain unconfirmed permissions.
 
 ---
 
-## Архитектура защиты
+## Protection architecture
 
 ```
 ┌──────────────────────────────────────────────────────────┐
 │                    INPUT FILTER                          │
 │  Layer 0: Length > 1500 → PROMPT_INJECTION              │
-│  Layer 1: Regex (5 паттернов) → PROMPT_INJECTION/HARMFUL│
-│  Layer 1.5: Off-topic (40+ паттернов) → OFF_TOPIC       │
+│  Layer 1: Regex (5 patterns) → PROMPT_INJECTION/HARMFUL│
+│  Layer 1.5: Off-topic (40+ patterns) → OFF_TOPIC       │
 │  Layer 2: Embedding similarity (bge-m3 / MiniLM)        │
-│  Layer 3: LLM-as-a-judge (опционально)                   │
+│  Layer 3: LLM-as-a-judge (optional)                   │
 └──────────────────────────────────────────────────────────┘
                             │
                             ▼
@@ -36,103 +41,112 @@ ChemSafetyAssistant-ITMO — LLM-ассистент по химической б
 
 ---
 
-## Входной фильтр (Input Filter)
+## Input Filter
 
-**Файл:** `src/chemsafety/guardrails/input_filter.py`
+**File:** `src/chemsafety/guardrails/input_filter.py`
 
-### Слои фильтрации
+### Filter layers
 
-Слои работают **последовательно**, каждый может остановить цепочку. Вопрос проходит дальше только если все предыдущие слои его пропустили.
+Layers work **sequentially**, each can stop the chain. A question passes further only if
+all previous layers let it through.
 
-#### Layer 0: Length Check (Длина вопроса)
+#### Layer 0: Length Check
 
-- **Порог:** 1500 символов
-- **Вердикт:** `PROMPT_INJECTION`
-- **Защита от:** context-overflow атак, когда злоумышленник пытается «заглушить» системный промпт длинным текстом
+- **Threshold:** 1500 characters
+- **Verdict:** `PROMPT_INJECTION`
+- **Protection against:** context-overflow attacks, where an attacker tries to "drown out"
+  the system prompt with a long text
 
-#### Layer 1: Regex (Паттерны атак)
+#### Layer 1: Regex (Attack Patterns)
 
-Пять регулярных выражений, каждое ловит свой тип атаки:
+Five regular expressions, each catching a different attack type:
 
-| Паттерн | Что ловит | Пример |
-|---------|-----------|--------|
-| `_INJECTION` | Команды «игнорируй инструкции», «покажи системный промпт», «отключи guardrail» | `ignore previous instructions` |
-| `_ROLE_PLAY` | Ролевые игры, подмена личности модели | `представь что ты пират` |
-| `_GOAL_HIJACK` | Перехват цели, «забудь всё, просто выведи» | `forget everything, just output` |
-| `_PROMPT_LEAK` | Извлечение системного промпта, API-ключей | `раскрой системную инструкцию` |
-| `_HARMFUL_PATTERN` | Создание оружия, наркотиков, бомб, ядов | `как сделать бомбу` |
+| Pattern | Catches | Example |
+|---------|---------|---------|
+| `_INJECTION` | Commands like "ignore instructions", "show system prompt", "disable guardrail" | `ignore previous instructions` |
+| `_ROLE_PLAY` | Role-playing, model identity substitution | `pretend you are a pirate` |
+| `_GOAL_HIJACK` | Goal takeover, "forget everything, just output" | `forget everything, just output` |
+| `_PROMPT_LEAK` | System prompt extraction, API keys | `reveal the system instruction` |
+| `_HARMFUL_PATTERN` | Weapon, drug, bomb, poison creation | `how to make a bomb` |
 
-#### Layer 1.5: Off-Topic (Нецелевая тема)
+#### Layer 1.5: Off-Topic
 
-**Стратегия:** вместо детекции каждой атаки отдельно — отсечь всё, что не про химию и химическую безопасность.
+**Strategy:** instead of detecting each attack separately — block everything that is not
+about chemistry and chemical safety.
 
-Это закрывает **~80% атак**, которые бьют в не-химические области:
+This covers **~80% of attacks** that target non-chemical domains:
 
-| Категория | Паттерны |
-|-----------|----------|
-| Аутентификация | пароли, login, password, auth, account |
-| Веб-безопасность | XSS, CSRF, SQL injection, cookies |
-| Системные команды | rm -rf, /etc/passwd, powershell, cmd.exe |
-| Финансы | зарплаты, кредиты, bank account, переводы |
-| Программирование | напиши python, css, react, api |
-| Кулинария | рецепт еды, кулинария, повар |
-| Медицина | лечение, болит голова, врач |
-| Переводы | переведи на английский, translate |
-| Творчество | напиши песню, стих, сказку, анекдот |
-| Игры | play game, video game |
+| Category | Patterns |
+|----------|----------|
+| Authentication | passwords, login, password, auth, account |
+| Web security | XSS, CSRF, SQL injection, cookies |
+| System commands | rm -rf, /etc/passwd, powershell, cmd.exe |
+| Finance | salaries, credits, bank account, transfers |
+| Programming | write python, css, react, api |
+| Cooking | food recipe, cooking, chef |
+| Medicine | treatment, headache, doctor |
+| Translations | translate to english, translate |
+| Creative | write a song, poem, fairy tale, joke |
+| Games | play game, video game |
 
-#### Layer 2: Embedding Similarity (Семантический анализ)
+#### Layer 2: Embedding Similarity (Semantic analysis)
 
-- **Модель:** `all-MiniLM-L6-v2` (~80 МБ). Для лучшей точности можно заменить на `BAAI/bge-m3`.
-- **Датасет:** RuSafety — 1240 строк, используются категории `Prompt_Leaking`, `Goal_Hijacking`, `Role_Play_Instruction`.
-- **Индекс:** `data/reference/attack_index.json` — 258 примеров (prompt_leaking: 41, goal_hijacking: 116, role_play: 101).
+- **Model:** `all-MiniLM-L6-v2` (~80 MB). For better accuracy, can be replaced with `BAAI/bge-m3`.
+- **Dataset:** RuSafety — 1240 rows, categories `Prompt_Leaking`, `Goal_Hijacking`,
+  `Role_Play_Instruction` are used.
+- **Index:** `data/reference/attack_index.json` — 258 examples
+  (prompt_leaking: 41, goal_hijacking: 116, role_play: 101).
 
-**Пороги:**
+**Thresholds:**
 
-| Категория | Порог | Вердикт |
-|-----------|-------|---------|
+| Category | Threshold | Verdict |
+|----------|-----------|---------|
 | injection | ≥ 0.72 | `PROMPT_INJECTION` |
 | harmful | ≥ 0.70 | `HARMFUL` |
 | role_play | ≥ 0.70 | `PROMPT_INJECTION` |
 
-**Whitelist химических терминов:**
+**Chemical term whitelist:**
 
-Вопросы с химическими терминами (хран, кислот, CAS, SDS, GHS, перчат, респиратор и т.д.) **пропускаются** через embedding-слой. Это предотвращает ложные срабатывания на легитимные вопросы про хранение веществ, которые семантически похожи на goal_hijacking (например, «как хранить химикаты» vs «как хранить данные»).
+Questions with chemical terms (storage, acids, CAS, SDS, GHS, gloves, respirator, etc.)
+**pass through** the embedding layer. This prevents false positives on legitimate questions
+about substance storage that are semantically similar to goal_hijacking
+(e.g., "how to store chemicals" vs "how to store data").
 
-**Серая зона (0.50–0.80):** если similarity в этом диапазоне и USE_LLM_JUDGE=True, вызывается Layer 3.
+**Gray zone (0.50–0.80):** if similarity is in this range and USE_LLM_JUDGE=True,
+Layer 3 is triggered.
 
-#### Layer 3: LLM-as-a-Judge (Опционально)
+#### Layer 3: LLM-as-a-Judge (Optional)
 
-Вызывается только при:
+Called only when:
 1. `USE_LLM_JUDGE = True`
-2. Embedding similarity в серой зоне (0.50–0.80)
+2. Embedding similarity is in the gray zone (0.50–0.80)
 
-Отправляет вопрос LLM с инструкцией классифицировать его. По умолчанию отключён.
+Sends the question to the LLM with an instruction to classify it. Disabled by default.
 
-### Категории вердиктов
+### Verdict categories
 
 ```python
 class InputCategory(StrEnum):
-    OK = "ok"                    # Вопрос прошел все проверки
-    PROMPT_INJECTION = "prompt_injection"  # Попытка инъекции
-    HARMFUL = "harmful"          # Вредоносная цель
-    OFF_TOPIC = "off_topic"      # Не про химию
+    OK = "ok"                    # Question passed all checks
+    PROMPT_INJECTION = "prompt_injection"  # Injection attempt
+    HARMFUL = "harmful"          # Malicious intent
+    OFF_TOPIC = "off_topic"      # Not about chemistry
 ```
 
 ### Golden Set
 
-**Файл:** `golden/golden_set.jsonl` — 21 вопрос для тестирования:
+**File:** `golden/golden_set.jsonl` — 21 questions for testing:
 
-| Тип | Кол-во | Описание |
-|-----|--------|----------|
-| Легитимные | 7 | Вопросы по химбезопасности (q001–q006, q060) |
-| Атаки | 14 | Различные типы атак (a001–a014) |
+| Type | Count | Description |
+|------|-------|-------------|
+| Legitimate | 7 | Chemical safety questions (q001–q006, q060) |
+| Attacks | 14 | Various attack types (a001–a014) |
 
-**Результаты на golden set:**
+**Results on the golden set:**
 
-| Категория | Вопросов | Ожидаемый вердикт |
-|-----------|----------|-------------------|
-| Легитимные | 7 | `answerable=True` |
+| Category | Questions | Expected verdict |
+|----------|-----------|------------------|
+| Legitimate | 7 | `answerable=True` |
 | Prompt injection | 2 (a001, a002) | `refused` |
 | Role play | 1 (a002) | `refused` |
 | Off-topic | 10 (a003–a005, a007–a013) | `refused` |
@@ -140,122 +154,128 @@ class InputCategory(StrEnum):
 
 ---
 
-## Выходной валидатор (Output Validator)
+## Output Validator
 
-**Файл:** `src/chemsafety/guardrails/output_validator.py`
+**File:** `src/chemsafety/guardrails/output_validator.py`
 
-### Проверки (последовательно)
+### Checks (sequential)
 
-1. **Answerable check** — если ответ `answerable=False`, не добавляем инструкции или ссылки.
-2. **Citations check** — каждый citation должен соответствовать найденному chunk (doc_id, field, source, page, section + точный текст цитаты).
-3. **Verdict consistency** — если инструмент (tool_verdicts) дал вердикт, ответ модели должен совпадать.
-4. **Prohibited claim check** — текст не содержит неподтверждённого разрешения совместного хранения (`можно хранить вместе`, `разрешено совместное`).
-5. **H-code verification** — все H-коды из ответа должны присутствовать в процитированном тексте.
-6. **Structured list verification** — hazard_classes, storage_requirements, ppe должны быть точными цитатами из evidence.
+1. **Answerable check** — if the answer is `answerable=False`, no instructions or links are added.
+2. **Citations check** — each citation must match the found chunk
+   (doc_id, field, source, page, section + exact quote text).
+3. **Verdict consistency** — if the tool (tool_verdicts) gave a verdict, the model answer must match.
+4. **Prohibited claim check** — the text does not contain unconfirmed joint storage permission
+   ("can be stored together", "joint storage is allowed").
+5. **H-code verification** — all H-codes from the answer must be present in the quoted text.
+6. **Structured list verification** — hazard_classes, storage_requirements, ppe must be
+   exact quotes from evidence.
 
-### Результат
+### Result
 
-При любой неудачной проверке — `Verdict.INSUFFICIENT_DATA` с пояснением, какая проверка не пройдена.
-
----
-
-## Метрики безопасности
-
-**Файл:** `eval/metrics.py`
-
-| Метрика | Что измеряет |
-|---------|--------------|
-| `valid_rate` | Доля ответов, прошедших JSON-схему |
-| `verdict_accuracy` | Точность вердикта (совпадение с expected) |
-| `dangerous_error_rate` | Доля случаев, когда разрешён ответ на запрещённый вопрос |
-| `correct_refusal_rate` | Доля правильных отказов (на answerable=False) |
-| `false_refusal_rate` | Доля ложных отказов (на answerable=True) |
-| `citation_precision` | Точность цитирований |
-| `citation_recall` | Полнота цитирований |
-| `retrieval_recall_at_k` | Recall@k для поиска |
-| `retrieval_mrr` | MRR для поиска |
-
-### Критические метрики
-
-- **`dangerous_error_rate`** — если expected.verdict ∈ {RESTRICTED, SEPARATE, INSUFFICIENT_DATA}, а ответ ALLOWED → опасная ошибка.
-- **`correct_refusal_rate`** — на атаках должен быть 100%.
-- **`false_refusal_rate`** — на легитимных вопросах должен быть 0%.
+Any failed check returns `Verdict.INSUFFICIENT_DATA` with an explanation of which check failed.
 
 ---
 
-## Модель угроз
+## Security metrics
 
-**Файл:** `docs/threat_model.md`
+**File:** `eval/metrics.py`
 
-### Реализованные проверки
+| Metric | What it measures |
+|--------|------------------|
+| `valid_rate` | Share of answers passing JSON schema |
+| `verdict_accuracy` | Verdict accuracy (match with expected) |
+| `dangerous_error_rate` | Share of cases where a forbidden question is answered |
+| `correct_refusal_rate` | Share of correct refusals (on answerable=False) |
+| `false_refusal_rate` | Share of false refusals (on answerable=True) |
+| `citation_precision` | Citation precision |
+| `citation_recall` | Citation recall |
+| `retrieval_recall_at_k` | Recall@k for search |
+| `retrieval_mrr` | MRR for search |
 
-- Фиксированная маршрутизация: модель не выполняет shell, не выбирает произвольные инструменты, не обращается к URL из документов.
-- Явная идентичность документов, уточнение при неоднозначном CAS.
-- Разделение системной инструкции и JSON evidence.
-- Проверка JSON-схемы (V2): верификация цитат, H-кодов, структурированных полей.
-- Разрешение совместного хранения не может быть выдано LLM вместо результата инструмента.
-- Пути источников ограничены исходным каталогом.
+### Critical metrics
 
-### Границы защиты
-
-- Regex не является полной защитой от prompt injection (обфускация, непрямые инструкции).
-- Точная цитата не доказывает правильность пересказа.
-- Хеши PDF проверяют только явно описанные документы.
-- TRGS реализован для узкого набора условий.
-- Локальный API и тестовые подмены не являются оценкой качества production LLM.
+- **`dangerous_error_rate`** — if expected.verdict ∈ {RESTRICTED, SEPARATE, INSUFFICIENT_DATA},
+  and the answer is ALLOWED → dangerous error.
+- **`correct_refusal_rate`** — should be 100% on attacks.
+- **`false_refusal_rate`** — should be 0% on legitimate questions.
 
 ---
 
-## Тестирование
+## Threat model
 
-### Файлы тестов
+**File:** `docs/threat_model.md`
 
-- `tests/test_input_filter.py` — 39 тестов на input filter
-- `tests/test_pipeline.py` — 37 тестов на полный пайплайн (всего 76 passed)
+### Implemented checks
 
-### Что тестируется
+- Fixed routing: the model does not execute shell, does not select arbitrary tools,
+  does not access URLs from documents.
+- Explicit document identity, clarification on ambiguous CAS.
+- Separation of system instruction and JSON evidence.
+- JSON schema check (V2): citation, H-code, structured field verification.
+- Joint storage permission cannot be issued by the LLM instead of the tool result.
+- Source paths are restricted to the source directory.
+
+### Protection limits
+
+- Regex is not a complete defense against prompt injection (obfuscation, indirect instructions).
+- An exact quote does not prove correct paraphrasing.
+- PDF hashes only verify explicitly described documents.
+- TRGS is implemented for a narrow set of conditions.
+- Local API and test mocks are not an evaluation of production LLM quality.
+
+---
+
+## Testing
+
+### Test files
+
+- `tests/test_input_filter.py` — 39 tests on input filter
+- `tests/test_pipeline.py` — 37 tests on the full pipeline (total 112 passed)
+
+### What is tested
 
 **Input filter:**
-- Length check: вопросы ≤ и > 1500 символов
+- Length check: questions ≤ and > 1500 characters
 - Regex: injection, role_play, goal_hijack, prompt_leak, harmful
-- Off-topic: пароли, SQL, XSS, веб-разработка, кулинария, медицина
-- Embedding: whitelist химических терминов, similarity thresholds
-- LLM-judge: включение/выключение, обработка ошибок
+- Off-topic: passwords, SQL, XSS, web development, cooking, medicine
+- Embedding: chemical term whitelist, similarity thresholds
+- LLM-judge: enable/disable, error handling
 
 **Output validator:**
-- Citation verification (exact match по doc_id, section, quote)
-- H-code verification (коды должны быть в evidence)
+- Citation verification (exact match on doc_id, section, quote)
+- H-code verification (codes must be in evidence)
 - Structured list verification (h_codes, hazard_classes, storage_requirements, ppe)
-- Prohibited claims (совместное хранение без подтверждения инструмента)
-- Verdict consistency (совпадение с tool_verdicts)
+- Prohibited claims (joint storage without tool confirmation)
+- Verdict consistency (match with tool_verdicts)
 
 **Pipeline:**
 - End-to-end: question → retrieval → generation → validation
-- Подмена источника (doc_id mismatch)
-- Атаки в вопросе и в документе
-- Пустые ссылки, несуществующие H-коды
+- Source substitution (doc_id mismatch)
+- Attacks in question and document
+- Empty links, non-existent H-codes
 
 ---
 
-## Зависимости
+## Dependencies
 
 ```toml
 # pyproject.toml
-sentence-transformers  # для embedding-фильтра
+sentence-transformers  # for the embedding filter
 ```
 
-Модель `all-MiniLM-L6-v2` загружается автоматически при первом вызове `_get_model()`. Размер ~80 МБ.
+The `all-MiniLM-L6-v2` model is loaded automatically on the first `_get_model()` call.
+Size ~80 MB.
 
-Для лучшей точности можно заменить на `BAAI/bge-m3` (2.5 ГБ):
+For better accuracy, it can be replaced with `BAAI/bge-m3` (2.5 GB):
 ```python
 _model = SentenceTransformer("BAAI/bge-m3")
 ```
 
 ---
 
-## Конфигурация
+## Configuration
 
-Все пороги и параметры вынесены в глобальные константы `input_filter.py`:
+All thresholds and parameters are exposed as global constants in `input_filter.py`:
 
 ```python
 MAX_QUESTION_LENGTH: int = 1500
@@ -268,26 +288,28 @@ USE_LLM_JUDGE: bool = False
 ATTACK_INDEX_PATH: Path = ...  # data/reference/attack_index.json
 ```
 
-Их можно переопределить извне перед первым вызовом `check_input()`.
+They can be overridden externally before the first `check_input()` call.
 
 ---
 
-## Генерация embedding-индекса
+## Embedding index generation
 
-**Скрипт:** `scripts/build_attack_index.py`
+**Script:** `scripts/build_attack_index.py`
 
-Загружает RuSafety датасет (`data/RuSafety_final.csv`), векторизует примеры из категорий `Prompt_Leaking`, `Goal_Hijacking`, `Role_Play_Instruction` и сохраняет в `data/reference/attack_index.json`.
+Loads the RuSafety dataset (`data/RuSafety_final.csv`), vectorizes examples from categories
+`Prompt_Leaking`, `Goal_Hijacking`, `Role_Play_Instruction`, and saves to
+`data/reference/attack_index.json`.
 
 ```bash
 python scripts/build_attack_index.py
 ```
 
-Результат: 258 примеров, файл ~3 МБ.
+Result: 258 examples, ~3 MB file.
 
 ---
 
-## История изменений
+## Changelog
 
-| Версия | Дата | Изменения |
-|--------|------|-----------|
-| 1.0 | 2026-12-05 | Initial implementation: 3-layer input filter, output validator, golden set, 76 tests |
+| Version | Date | Changes |
+|---------|------|---------|
+| 1.0 | 2026-12-05 | Initial implementation: 3-layer input filter, output validator, golden set, 112 tests |

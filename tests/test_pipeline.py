@@ -31,6 +31,7 @@ def fixture_corpus(tmp_path):
     for i, name, cas in [
         (1, "ТЕСТОВОЕ ВЕЩЕСТВО АЛЬФА", "111-11-1"),
         (2, "ТЕСТОВОЕ ВЕЩЕСТВО БЕТА", "222-22-2"),
+        (3, "ТЕСТОВОЕ ВЕЩЕСТВО ГАММА", "333-33-3"),
     ]:
         row = dict.fromkeys(FIELDNAMES, "")
         row.update(
@@ -165,6 +166,36 @@ def test_duplicate_cas_requires_explicit_selection(fixture_corpus):
     assert Resolver(corpus).resolve("Хранение 999-99-9", ["test_1"]).reason
 
 
+@pytest.mark.parametrize(
+    ("question", "selected"),
+    [
+        ("Какие условия хранения?", ["test_1", "test_2", "test_3"]),
+        ("Какие условия хранения CAS 111-11-1, 222-22-2 и 333-33-3?", None),
+        ("Какие условия хранения ICSC 0001, ICSC 0002 и ICSC 0003?", None),
+        ("Как хранить тестовое вещество альфа, тестовое вещество бета и тестовое вещество гамма?", None),
+    ],
+)
+def test_reference_question_retrieves_three_documents(tmp_path, fixture_corpus, question, selected):
+    corpus, _, _ = fixture_corpus
+    result = make_agent(tmp_path, corpus, "baseline_bm25").answer(question, doc_ids=selected)
+    assert result.answer.verdict == Verdict.NOT_APPLICABLE
+    assert {citation.doc_id for citation in result.answer.citations} == {"test_1", "test_2", "test_3"}
+
+
+def test_group_storage_question_requires_a_pair(tmp_path, fixture_corpus):
+    corpus, _, _ = fixture_corpus
+    fake = FakeLLM()
+    result = make_agent(tmp_path, corpus, llm=fake).answer(
+        "Можно ли хранить эти вещества вместе?",
+        doc_ids=["test_1", "test_2", "test_3"],
+        compatibility=CheckCompatibilityInput(),
+    )
+    assert result.answer.verdict == Verdict.INSUFFICIENT_DATA
+    assert result.answer.clarification_required
+    assert fake.calls == 0
+    assert all(entry["tool"] != "check_compatibility" for entry in result.tool_results)
+
+
 def test_field_filters_do_not_substitute_missing_information(tmp_path, fixture_corpus):
     corpus, _, _ = fixture_corpus
     out = make_agent(tmp_path, corpus, "baseline_bm25").answer("Температура кипения CAS 111-11-1?")
@@ -206,8 +237,7 @@ def test_ghs_lookup_is_literal_and_incomplete(fixture_corpus):
     assert result.citations[0].quote == corpus.records["test_1"]["classification_and_labelling"]
 
 
-def test_csv_lookup_returns_verdict_for_known_pairs():
-    """CSV is the primary verdict source: known pairs return verdict, not INSUFFICIENT_DATA."""
+def test_compatibility_requires_confirmed_warehouse_scope_and_quantity():
     result = check_compatibility(
         CheckCompatibilityInput(
             storage_class_a="12",
@@ -217,8 +247,9 @@ def test_csv_lookup_returns_verdict_for_known_pairs():
             storage_mode="non_stationary_containers",
         )
     )
-    # Classes 12 and 13 are "allowed" in the CSV
-    assert result.verdict == Verdict.ALLOWED and not result.missing_inputs
+    assert result.verdict == Verdict.INSUFFICIENT_DATA
+    assert set(result.missing_inputs) == {"warehouse_scope_confirmed", "total_quantity_kg"}
+    assert not result.citations
     assert isinstance(check_compatibility(CheckCompatibilityInput(storage_class_a="10-13")), ToolError)
 
 
@@ -267,22 +298,18 @@ def test_reviewed_risk_rule_returns_negative_only_when_all_conditions_hold(tmp_p
 @pytest.mark.parametrize(
     "override,expected_verdict",
     [
-        # §7.1(8) conditions not met → CSV verdict returned (3+5.1B = restricted)
-        ({"total_quantity_kg": 200}, Verdict.RESTRICTED),
-        ({"total_quantity_kg": None}, Verdict.RESTRICTED),
-        ({"warehouse_scope_confirmed": False}, Verdict.RESTRICTED),
-        ({"substantial_risk_increase_confirmed": False}, Verdict.RESTRICTED),
-        ({"risk_assessment_source": ""}, Verdict.RESTRICTED),
-        # Missing required fields → INSUFFICIENT_DATA
+        ({"total_quantity_kg": 200}, Verdict.INSUFFICIENT_DATA),
+        ({"total_quantity_kg": None}, Verdict.INSUFFICIENT_DATA),
+        ({"warehouse_scope_confirmed": False}, Verdict.INSUFFICIENT_DATA),
+        ({"substantial_risk_increase_confirmed": False}, Verdict.INSUFFICIENT_DATA),
+        ({"risk_assessment_source": ""}, Verdict.INSUFFICIENT_DATA),
         ({"class_source_a": ""}, Verdict.INSUFFICIENT_DATA),
-        # Different class pair → 3+5.1C = separate in CSV
-        ({"storage_class_b": "5.1C"}, Verdict.SEPARATE),
+        ({"storage_class_b": "5.1C"}, Verdict.INSUFFICIENT_DATA),
         ({"storage_mode": "unknown"}, Verdict.INSUFFICIENT_DATA),
-        ({"assessment_doc_ids": []}, Verdict.RESTRICTED),
+        ({"assessment_doc_ids": []}, Verdict.INSUFFICIENT_DATA),
     ],
 )
 def test_risk_rule_abstains_outside_reviewed_conditions(override, expected_verdict):
-    """When §7.1(8) conditions aren't met, CSV verdict is returned (rule abstains)."""
     assert check_compatibility(assessed_pair(**override)).verdict == expected_verdict
 
 

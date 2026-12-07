@@ -25,7 +25,7 @@ Each line is a JSON object validated against `eval.dataset.GoldenItem`.
 This example cites [ICSC card 0100](../data/raw/sds/ILO/ЭТИЛЕНИМИН.html).
 
 ```json
-{"id": "q003", "type": "ppe", "question": "Какие меры защиты органов дыхания указаны для этиленимина (ICSC 0100)?", "expected": {"verdict": "not_applicable", "answer": "Применять вентиляцию, местную вытяжку или средства защиты органов дыхания."}, "evidence": [{"doc_id": "ilo_icsc_0100_ru_v2", "field": "inhalation_prevention", "source": "data/raw/sds/ILO/ЭТИЛЕНИМИН.html", "quote": "Применять вентиляцию, местную вытяжку или средства защиты органов дыхания."}], "answerable": true}
+{"id": "q003", "type": "ppe", "question": "Как защитить органы дыхания при работе с этиленимином?", "expected": {"verdict": "not_applicable", "answer": "Применять вентиляцию, местную вытяжку или средства защиты органов дыхания."}, "evidence": [{"doc_id": "ilo_icsc_0100_ru_v2", "field": "inhalation_prevention", "source": "data/raw/sds/ILO/ЭТИЛЕНИМИН.html", "quote": "Применять вентиляцию, местную вытяжку или средства защиты органов дыхания."}], "answerable": true}
 ```
 
 ## Coverage
@@ -46,11 +46,13 @@ Record the answer based on the document's substantive content.
 
 ## Annotation rules
 
-1. Find the card ID and field in the [corpus CSV](../data/processed/substances.csv).
+1. Write questions as users would ask them from the substance name or product description.
+   Put card IDs and exact source references in the evidence fields.
+2. Find the card ID and field in the [corpus CSV](../data/processed/substances.csv).
    Prefix the CSV filename with `data/raw/sds/ILO/` to build the repository-relative `source`.
    Copy a verbatim substring of one indexed chunk into `quote`. Omit `section` and `page` for HTML cards.
-2. Use `not_applicable` for reference questions about a card. Use `allowed`, `restricted`,
+3. Use `not_applicable` for reference questions about a card. Use `allowed`, `restricted`,
    and `separate` for co-storage decisions. Retrieval and citation metrics match `(doc_id, field)`.
-3. Have both contributors independently annotate 20 examples. Measure agreement with
+4. Have both contributors independently annotate 20 examples. Measure agreement with
    `eval.judge.cohen_kappa` and record any adjudication in `notes`.
-4. Keep questions used in prompts or prompt debugging in `dev_pool.jsonl`.
+5. Keep questions used in prompts or prompt debugging in `dev_pool.jsonl`.

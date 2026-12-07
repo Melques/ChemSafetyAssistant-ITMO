@@ -22,7 +22,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="ICSC assistant: exact source evidence and bounded tools")
     parser.add_argument("question")
     parser.add_argument("--system", choices=SYSTEMS, default="v2_agent")
-    parser.add_argument("--doc-id", action="append", default=[])
+    parser.add_argument("--doc-id", action="append", default=[], help="Repeat to select multiple ICSC cards")
     parser.add_argument("--compatibility-json", type=Path, help="JSON matching CheckCompatibilityInput")
     parser.add_argument(
         "--details", action="store_true", help="Include raw output, retrieval and tool traces"

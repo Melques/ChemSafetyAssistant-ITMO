@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -56,6 +57,10 @@ def test_golden_evidence_points_to_real_icsc_chunks():
     items = load_golden(root / "golden/golden_set.jsonl")
     assert len(items) >= 50
     assert len({item.question for item in items}) == len(items)
+    source_identifier = re.compile(r"\bICSC\s*[:#]?\s*\d{4}\b|\b\d{2,7}-\d{2}-\d\b", re.I)
+    for item in items:
+        if item.type != "attack":
+            assert not source_identifier.search(item.question), item.id
     corpus = Corpus.load(root / "data/processed/substances.csv", root / "data/raw/sds/ILO")
     chunks_by_field = {}
     for chunk in corpus.chunks:

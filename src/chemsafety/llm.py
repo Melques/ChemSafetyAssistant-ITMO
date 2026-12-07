@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from typing import Any
 
-from openai import OpenAI
+from openai import APIError, OpenAI
 from pydantic import BaseModel
 
 from chemsafety.config import LLMSettings
@@ -43,15 +43,22 @@ class LLMClient:
         kwargs: dict[str, Any] = {}
         if schema is not None and self.settings.structured_output:
             kwargs["response_format"] = json_schema_format(schema)
+        if self.settings.enable_thinking is not None:
+            kwargs["extra_body"] = {"chat_template_kwargs": {"enable_thinking": self.settings.enable_thinking}}
 
         with self.tracer.span("llm", name, model=self.settings.model, messages=messages) as span:
-            response = self._client.chat.completions.create(
-                model=self.settings.model,
-                messages=messages,
-                temperature=self.settings.temperature,
-                max_tokens=self.settings.max_tokens,
-                **kwargs,
-            )
+            try:
+                response = self._client.chat.completions.create(
+                    model=self.settings.model,
+                    messages=messages,
+                    temperature=self.settings.temperature,
+                    max_tokens=self.settings.max_tokens,
+                    **kwargs,
+                )
+            except APIError as exc:
+                span["error"] = type(exc).__name__
+                span["status_code"] = getattr(exc, "status_code", None)
+                raise
             text = response.choices[0].message.content or ""
             usage = response.usage
             prompt_tokens = usage.prompt_tokens if usage else 0

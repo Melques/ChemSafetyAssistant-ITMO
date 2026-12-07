@@ -4,6 +4,8 @@ llm:
   # false, если эндпоинт не поддерживает response_format с json_schema;
   # тогда схема передаётся только в промпте
   structured_output: true
+  # Optional Qwen endpoint override. Leave unset for other providers.
+  # enable_thinking: false
 
 paths:
   raw_sds: data/raw/sds

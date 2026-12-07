@@ -40,7 +40,7 @@ class Tracer:
         try:
             yield extra
         except Exception as exc:
-            extra["error"] = f"{type(exc).__name__}: {exc}"
+            extra.setdefault("error", f"{type(exc).__name__}: {exc}")
             raise
         finally:
             self.log(kind, name, **{**fields, **extra, "latency_s": round(time.perf_counter() - start, 4)})

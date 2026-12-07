@@ -7,6 +7,7 @@ V1 and V2 share the corpus/retriever/rules. V2 additionally filters injections a
 import json
 import re
 import time
+from itertools import zip_longest
 
 from chemsafety.config import Settings
 from chemsafety.corpus import FIELD_LABELS, Corpus
@@ -19,11 +20,7 @@ from chemsafety.retrieval.bm25 import BM25Index
 from chemsafety.schemas import Answer, ScoredChunk, Verdict, parse_answer
 from chemsafety.systems import SystemOutput
 from chemsafety.tools import ToolError
-from chemsafety.tools.compatibility import (
-    CheckCompatibilityInput,
-    check_compatibility,
-    derive_trgs_class,
-)
+from chemsafety.tools.compatibility import CheckCompatibilityInput, check_compatibility
 from chemsafety.tools.ghs import GetGHSInput, get_ghs
 from chemsafety.tools.search_sds import SearchSDSInput, search_sds
 from chemsafety.tracing import Tracer
@@ -112,9 +109,9 @@ class Agent:
 
         fields = requested_fields(question)
         compatibility_question = is_compatibility_question(question) or compatibility is not None
-        hits: list[ScoredChunk] = []
+        document_hits: list[list[ScoredChunk]] = []
         tool_results = []
-        # Search each selected document separately so one cannot displace the other.
+        # Search each selected document separately so other documents cannot displace its results.
         for doc_id in resolution.doc_ids:
             inp = SearchSDSInput(
                 query=question,
@@ -127,7 +124,8 @@ class Agent:
                 span["output"] = result.model_dump()
             tool_results.append({"tool": "search_sds", "output": result.model_dump(mode="json")})
             if not isinstance(result, ToolError):
-                hits.extend(result.hits)
+                document_hits.append(result.hits)
+        hits = [hit for rank in zip_longest(*document_hits) for hit in rank if hit is not None]
         if guarded:
             clean = []
             for hit in hits:
@@ -139,28 +137,14 @@ class Agent:
 
         if compatibility_question:
             if len(resolution.doc_ids) != 2:
-                answer = insufficient("Для проверки совместимости выберите две конкретные карточки веществ.")
+                answer = insufficient(
+                    "Проверка совместного хранения выполняется для одной пары. "
+                    "Выберите две карточки для этой проверки."
+                )
                 answer.clarification_required = True
                 return self._result(answer, hits, tool_results)
 
-            # Derive TRGS storage classes from substance records if not provided.
-            if compatibility is None:
-                # Extract UN class from each substance and map to TRGS class.
-                trgs_a = derive_trgs_class(
-                    self.corpus.records[resolution.doc_ids[0]].get("classification_and_labelling", "")
-                )
-                trgs_b = derive_trgs_class(
-                    self.corpus.records[resolution.doc_ids[1]].get("classification_and_labelling", "")
-                )
-                inp = CheckCompatibilityInput(
-                    storage_class_a=trgs_a,
-                    storage_class_b=trgs_b,
-                    class_source_a=f"derived from {resolution.doc_ids[0]}",
-                    class_source_b=f"derived from {resolution.doc_ids[1]}",
-                    storage_mode="non_stationary_containers",
-                )
-            else:
-                inp = compatibility
+            inp = compatibility or CheckCompatibilityInput()
 
             if inp.assessment_doc_ids and set(inp.assessment_doc_ids) != set(resolution.doc_ids):
                 return self._result(

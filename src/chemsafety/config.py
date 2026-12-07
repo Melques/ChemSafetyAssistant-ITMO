@@ -22,6 +22,8 @@ class LLMSettings:
     structured_output: bool
     price_input_per_1m: float
     price_output_per_1m: float
+    enable_thinking: bool | None = None
+    tariffs_configured: bool = False
 
 
 @dataclass(frozen=True)
@@ -46,6 +48,10 @@ def load_settings(config_path: Path = DEFAULT_CONFIG) -> Settings:
             structured_output=llm["structured_output"],
             price_input_per_1m=float(os.environ.get("PRICE_INPUT_PER_1M") or 0),
             price_output_per_1m=float(os.environ.get("PRICE_OUTPUT_PER_1M") or 0),
+            enable_thinking=llm.get("enable_thinking"),
+            tariffs_configured=all(os.environ.get(name) not in (None, "") for name in (
+                "PRICE_INPUT_PER_1M", "PRICE_OUTPUT_PER_1M"
+            )),
         ),
         paths={name: ROOT / rel for name, rel in cfg["paths"].items()},
         retrieval=cfg["retrieval"],

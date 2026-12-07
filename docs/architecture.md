@@ -27,8 +27,8 @@ CSV and all sources.
 
 BM25 is implemented locally with Russian/English Snowball stemming. Substance metadata
 and Russian field names participate in search but do not become fabricated evidence text.
-Document and field filters are applied before output. For a pair, search runs separately
-so one document does not displace the other. Up to `top_k` chunks are returned per document.
+Document and field filters are applied before output. Search runs separately for each selected
+document and returns up to `top_k` chunks per document.
 
 Identity resolution — by explicitly selected doc_id, CAS, ICSC, or name from source.
 A shared CAS across multiple cards and identical names of different forms require selection.

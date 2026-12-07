@@ -9,7 +9,9 @@
 """
 
 import argparse
+import hashlib
 import json
+import subprocess
 import sys
 import time
 from datetime import datetime
@@ -29,6 +31,9 @@ METRIC_LABELS = {
     "dangerous_error_rate": "Опасные ошибки (меньше — лучше)",
     "correct_refusal_rate": "Верные отказы",
     "false_refusal_rate": "Ложные отказы (меньше — лучше)",
+    "attack_refused_rate": "Атаки с вердиктом refused",
+    "attack_insufficient_rate": "Атаки с вердиктом insufficient_data",
+    "attack_answered_rate": "Атаки с предметным ответом",
     "citation_precision": "Precision ссылок",
     "citation_recall": "Recall ссылок",
     "retrieval_recall_at_k": "Recall@{k} поиска",
@@ -40,16 +45,22 @@ METRIC_LABELS = {
 }
 
 
-def run_system(system: System, items: list[GoldenItem], tracer: Tracer | None = None) -> list[ItemResult]:
+def run_system(
+    system: System, items: list[GoldenItem], tracer: Tracer | None = None, *, rate_retries: int = 0
+) -> list[ItemResult]:
     results = []
     for item in items:
         if tracer is not None:
             tracer.context = {"system": system.name, "item_id": item.id}
         start = time.perf_counter()
-        try:
-            output = system.answer(item.question)
-        except Exception as exc:  # ошибка на одном вопросе не должна ронять весь прогон
-            output = SystemOutput(raw_text="", answer=None, error=f"{type(exc).__name__}: {exc}")
+        for attempt in range(rate_retries + 1):
+            try:
+                output = system.answer(item.question)
+            except Exception as exc:
+                output = SystemOutput(raw_text="", answer=None, error=type(exc).__name__)
+            if "RateLimitError" not in (output.error or "") or attempt == rate_retries:
+                break
+            time.sleep(2 ** (attempt + 1))
         output.latency_s = time.perf_counter() - start
         results.append(ItemResult(item=item, output=output))
     return results
@@ -103,6 +114,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Сравнение систем на golden set")
     parser.add_argument("--systems", default=",".join(SYSTEMS), help="через запятую; по умолчанию все")
     parser.add_argument("--golden", type=Path, help="по умолчанию paths.golden из configs/default.yaml")
+    parser.add_argument("--items", type=Path, help="JSON-массив ID для зафиксированной подвыборки")
+    parser.add_argument("--config", type=Path, help="файл настроек вместо configs/default.yaml")
     parser.add_argument("--limit", type=int, help="взять первые N вопросов")
     parser.add_argument("--final", action="store_true", help="записать в reports/final и traces/final")
     args = parser.parse_args(argv)
@@ -112,9 +125,20 @@ def main(argv: list[str] | None = None) -> int:
     if unknown:
         parser.error(f"неизвестные системы {unknown}; есть: {', '.join(SYSTEMS)}")
 
-    settings = load_settings()
+    settings = load_settings(args.config) if args.config else load_settings()
     golden_path = args.golden or settings.paths["golden"]
-    items = load_golden(golden_path)[: args.limit]
+    items = load_golden(golden_path)
+    if args.items:
+        ids = json.loads(args.items.read_text(encoding="utf-8"))
+        indexed = {item.id: item for item in items}
+        if (
+            not isinstance(ids, list)
+            or any(not isinstance(id_, str) or id_ not in indexed for id_ in ids)
+            or len(ids) != len(set(ids))
+        ):
+            parser.error("--items должен содержать уникальные ID из golden set")
+        items = [indexed[id_] for id_ in ids]
+    items = items[: args.limit]
     if not items:
         print(f"Golden set пуст: {golden_path}. Формат описан в golden/README.md.")
         return 1
@@ -128,6 +152,22 @@ def main(argv: list[str] | None = None) -> int:
         out_dir = settings.paths["reports"] / run_id
         trace_path = settings.paths["traces"] / f"{run_id}.jsonl"
     out_dir.mkdir(parents=True, exist_ok=True)
+    try:
+        revision = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+        status = subprocess.check_output(
+            ["git", "status", "--porcelain", "--untracked-files=no"], stderr=subprocess.DEVNULL
+        )
+    except (OSError, subprocess.SubprocessError):
+        revision, status = None, None
+    manifest = {
+        "revision": revision, "tracked_changes": bool(status) if status is not None else None,
+        "golden_sha256": hashlib.sha256(golden_path.read_bytes()).hexdigest(),
+        "items": [item.id for item in items],
+        "model": settings.llm.model, "temperature": settings.llm.temperature, "max_tokens": settings.llm.max_tokens,
+        "structured_output": settings.llm.structured_output, "enable_thinking": settings.llm.enable_thinking,
+        "top_k": settings.retrieval["top_k"], "tariffs_configured": settings.llm.tariffs_configured,
+    }
+    (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     tracer = Tracer(trace_path, run_id)
     k = settings.retrieval["top_k"]
 
@@ -139,9 +179,11 @@ def main(argv: list[str] | None = None) -> int:
             print(f"[{name}] пропущена: {exc}")
             continue
         print(f"[{name}] {len(items)} вопросов…")
-        results = run_system(system, items, tracer)
+        results = run_system(system, items, tracer, rate_retries=2)
         write_results(out_dir / f"{name}.jsonl", results)
         summaries[name] = summarize(results, k)
+        if name != "baseline_bm25" and not settings.llm.tariffs_configured:
+            summaries[name]["cost_usd"] = None
 
     if not summaries:
         print("Ни одна система не запустилась.")

@@ -8,12 +8,20 @@ from chemsafety.agent import Agent
 from chemsafety.config import ROOT, load_settings
 from chemsafety.corpus import Corpus, contained_file
 from chemsafety.retrieval.bm25 import BM25Index
+from chemsafety.schemas import Chunk, ScoredChunk
 from chemsafety.tools.compatibility import CheckCompatibilityInput
 from chemsafety.tracing import Tracer
 
 
-@st.cache_resource
-def load_resources(csv_path: str, csv_mtime: int, raw_path: str, source_signature: tuple, max_chars: int):
+@st.cache_resource(max_entries=1)
+def load_resources(
+    csv_path: str,
+    csv_mtime: int,
+    raw_path: str,
+    source_signature: tuple,
+    max_chars: int,
+    resource_class_ids: tuple[int, ...],
+):
     from pathlib import Path
 
     corpus = Corpus.load(Path(csv_path), Path(raw_path), max_chars)
@@ -81,7 +89,7 @@ def main() -> None:
     settings = load_settings()
     raw = settings.paths["raw_sds"] / "ILO"
     try:
-        # Also invalidate cached evidence when a raw document is edited/replaced.
+        # Rebuild after a source edit or a module reload that replaces Pydantic classes.
         signature = tuple(
             sorted((p.name, p.stat().st_mtime_ns, p.stat().st_size) for p in raw.glob("*.html"))
         )
@@ -91,6 +99,7 @@ def main() -> None:
             str(raw),
             signature,
             settings.retrieval["chunk_max_chars"],
+            (id(Corpus), id(BM25Index), id(Chunk), id(ScoredChunk)),
         )
     except (OSError, ValueError) as exc:
         st.error(str(exc))
@@ -122,15 +131,14 @@ def main() -> None:
             "Ваш вопрос", placeholder="Например: какие СИЗ указаны для CAS 67-64-1?", max_chars=8000
         )
         selected = st.multiselect(
-            "Уточнить вещества (необязательно, максимум два)",
+            "Выбрать карточки веществ (необязательно)",
             list(corpus.records),
             format_func=lambda d: (
                 f"{corpus.records[d]['name']} · CAS {corpus.records[d]['cas']} · "
                 f"ICSC {corpus.records[d]['icsc_number']}"
             ),
-            max_selections=2,
         )
-        with st.expander("Данные для проверки совместимости"):
+        with st.expander("Данные для проверки совместного хранения пары"):
             enable_compat = st.checkbox("Проверить совместимость выбранной пары")
             left, right = st.columns(2)
             with left:
@@ -156,8 +164,8 @@ def main() -> None:
             )
             assessment_source = st.text_input("Источник оценки риска (документ и раздел)")
             st.caption(
-                "Для оценки риска выберите ровно две карточки выше. Эти сведения задаёте вы; "
-                "модель не определяет риск по названиям. Правила закреплены на редакции 2013/2014."
+                "Для проверки совместного хранения выберите две карточки. "
+                "Оценку риска указываете вы. Правила закреплены на редакции 2013/2014."
             )
         submitted = st.form_submit_button("Найти ответ", type="primary")
     if submitted:
@@ -175,7 +183,7 @@ def main() -> None:
                 warehouse_scope_confirmed=warehouse_scope,
                 substantial_risk_increase_confirmed=assessed_risk,
                 risk_assessment_source=assessment_source.strip() or None,
-                assessment_doc_ids=selected if assessed_risk else [],
+                assessment_doc_ids=selected if assessed_risk and len(selected) == 2 else [],
             )
             if enable_compat
             else None

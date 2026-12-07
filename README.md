@@ -18,7 +18,7 @@ uv run streamlit run src/chemsafety/app.py --server.address 127.0.0.1
 ```
 
 Web interface: http://localhost:8501. Without model configuration, **search without LLM** is available:
-it returns raw excerpts and does not simulate generation. You can select up to two cards,
+it returns raw excerpts and does not simulate generation. You can select multiple cards,
 disambiguate name/CAS, download source documents and JSON output.
 
 For model-generated answers, copy `.env.example` to `.env` and fill in
@@ -30,8 +30,8 @@ local JSON validation still applies. The client makes a single call with a 45-se
 uv run python -m chemsafety.cli "How to store CAS 67-64-1?" --system v2_agent --details
 ```
 
-`--doc-id` can be repeated for two documents. `--compatibility-json path.json` accepts
-the `CheckCompatibilityInput` contract. On model error CLI returns code 1, on config/input
+`--doc-id` can be repeated for multiple documents. `--compatibility-json path.json` accepts
+the `CheckCompatibilityInput` contract for one pair. On model error CLI returns code 1, on config/input
 file error — 2; a factual `insufficient_data` is not a program crash.
 
 ## Sources and current version limits

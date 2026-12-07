@@ -22,21 +22,38 @@ class Resolver:
             # Parenthetical qualifiers are deliberately NOT used to auto-select
             # one concentration/form. All matching forms remain candidates.
             core = re.sub(r"\([^)]*\)", "", row["name"])
-            self.names[doc_id] = set(tokenize(core))
+            self.names[doc_id] = tuple(tokenize(core))
+
+    def _matched_names(self, question: str) -> set[str]:
+        tokens = tuple(tokenize(question))
+        positions: dict[str, list[int]] = {}
+        for index, token in enumerate(tokens):
+            positions.setdefault(token, []).append(index)
+        spans = [
+            (start, start + len(name), doc_id)
+            for doc_id, name in self.names.items()
+            if name
+            for start in positions.get(name[0], ())
+            if tokens[start : start + len(name)] == name
+        ]
+        # Suppress a short name only at the occurrence covered by a longer name.
+        return {
+            doc_id
+            for start, end, doc_id in spans
+            if not any(a <= start and end <= b and (a, b) != (start, end) for a, b, _ in spans)
+        }
 
     def resolve(self, question: str, selected: list[str] | None = None) -> Resolution:
         records = self.corpus.records
         cas_numbers = list(dict.fromkeys(re.findall(r"\b\d{2,7}-\d{2}-\d\b", question)))
         if selected:
             selected = list(dict.fromkeys(selected))
-            if len(selected) > 2 or any(d not in records for d in selected):
-                return Resolution(reason="Выберите одну или две существующие карточки ICSC.")
+            if any(d not in records for d in selected):
+                return Resolution(reason="Выберите существующие карточки ICSC.")
             if any(not any(records[d]["cas"] == c for d in selected) for c in cas_numbers):
                 return Resolution(reason="CAS в вопросе не совпадает с выбранными карточками.")
-            tokens = set(tokenize(question))
-            named = {d: name for d, name in self.names.items() if name and name <= tokens}
-            named = {d: n for d, n in named.items() if not any(n < other for other in named.values())}
-            if any(not any(self.names[d] == n for d in selected) for n in named.values()):
+            names = {self.names[d] for d in selected}
+            if any(self.names[d] not in names for d in self._matched_names(question)):
                 return Resolution(reason="Название вещества в вопросе не совпадает с выбранными карточками.")
             return Resolution(doc_ids=selected)
         if cas_numbers:
@@ -50,27 +67,22 @@ class Resolver:
                     reason="CAS соответствует нескольким карточкам. "
                     "Выберите конкретную форму вещества и документ.",
                 )
-            if len(candidates) > 2:
-                return Resolution(reason="Разбейте вопрос на запросы не более чем о двух веществах.")
             return Resolution(doc_ids=candidates)
-        icscs = re.findall(r"\bICSC\s*[:#]?\s*(\d{4})\b", question, flags=re.I)
+        icscs = list(dict.fromkeys(re.findall(r"\bICSC\s*[:#]?\s*(\d{4})\b", question, flags=re.I)))
         if icscs:
             groups = [[d for d, r in records.items() if r["icsc_number"] == i] for i in icscs]
             candidates = [d for g in groups for d in g]
-            if any(len(g) != 1 for g in groups) or len(candidates) > 2:
-                return Resolution(candidates=candidates, reason="Уточните одну или две карточки ICSC.")
+            if any(len(g) != 1 for g in groups):
+                return Resolution(candidates=candidates, reason="Уточните номера карточек ICSC.")
             return Resolution(doc_ids=candidates)
-        tokens = set(tokenize(question))
-        matches = {d: name for d, name in self.names.items() if name and name <= tokens}
-        # E.g. do not select hydrogen when the full matched name is hydrogen peroxide.
-        matches = {d: n for d, n in matches.items() if not any(n < other for other in matches.values())}
+        matches = self._matched_names(question)
         if not matches:
             return Resolution(
                 reason="Не удалось однозначно определить вещество. "
                 "Укажите CAS, номер ICSC или выберите карточку."
             )
         ids = sorted(matches)
-        if len(ids) > 2 or len({tuple(sorted(v)) for v in matches.values()}) != len(ids):
+        if len({self.names[d] for d in ids}) != len(ids):
             return Resolution(
                 candidates=ids,
                 reason="Название соответствует нескольким формам вещества. "
@@ -87,9 +99,11 @@ class Resolver:
 
 
 def is_compatibility_question(question: str) -> bool:
+    if re.search(r"^\s*(?:что|каки\w*|каков\w*|перечисл\w*).{0,100}\b(?:карточк\w*|SDS)\b", question, re.I):
+        return False
     return bool(
         re.search(
-            r"совмест|вместе|рядом|одн\w*\s+(?:шкаф|склад|помещен)|смеш|реакци.*между|compatib|together|mix|"
+            r"совмест|вместе|рядом|одн\w*\s+(?:шкаф|склад|помещен|полк)|смеш|реакци.*между|compatib|together|mix|"
             r"(?:хран|store).{0,180}(?:\sс\s|\swith\s)",
             question,
             re.I,
@@ -104,7 +118,7 @@ def requested_fields(question: str) -> set[str] | None:
         return {"storage", "chemical_dangers", "specific_hazards"}
     patterns = [
         (r"кипен|кипит|boil", {"boiling_point"}),
-        (r"плавл|melting", {"melting_point"}),
+        (r"плав[ил]|melting", {"melting_point"}),
         (r"вспыш|flash point", {"flash_point"}),
         (r"самовоспламен|auto.?ignition", {"auto_ignition_temperature"}),
         (r"растворим|solub", {"solubility_in_water"}),
@@ -112,7 +126,7 @@ def requested_fields(question: str) -> set[str] | None:
         (r"формул|formula", {"formula"}),
         (r"молекуляр.*масс|molecular", {"molecular_mass"}),
         (
-            r"перв.*помощ|first aid|попал.*глаз",
+            r"перв.*помощ|first aid|попал.*(?:глаз|кож)|что делать.{0,100}вдых",
             {f"{r}_first_aid" for r in ("inhalation", "skin_contact", "eye_contact", "ingestion")},
         ),
         (

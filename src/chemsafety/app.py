@@ -9,7 +9,20 @@ from chemsafety.config import ROOT, load_settings
 from chemsafety.corpus import Corpus, contained_file
 from chemsafety.retrieval.bm25 import BM25Index
 from chemsafety.schemas import Chunk, ScoredChunk
+from chemsafety.tools.compatibility import VALID_CLASSES, CheckCompatibilityInput
 from chemsafety.tracing import Tracer
+
+STORAGE_INPUT_LABELS = {
+    "storage_class_a": "Класс хранения первого вещества",
+    "storage_class_b": "Класс хранения второго вещества",
+    "class_source_a": "Документ и раздел для класса первого вещества",
+    "class_source_b": "Документ и раздел для класса второго вещества",
+    "storage_mode": "Способ хранения",
+    "warehouse_scope_confirmed": "Подтверждение складских условий и проверка исключений TRGS",
+    "total_quantity_kg": "Общая масса, кг",
+    "risk_assessment_source": "Документ и раздел с оценкой риска",
+    "assessment_doc_ids": "Подтверждение, что оценка риска относится к выбранной паре",
+}
 
 
 @st.cache_resource(max_entries=1)
@@ -27,7 +40,7 @@ def load_resources(
     return corpus, BM25Index(corpus.chunks)
 
 
-def render_output(output):
+def render_output(output, *, storage_form_available: bool = False):
     answer = output.answer
     if answer is None:
         st.error("Не удалось получить структурированный ответ.")
@@ -41,10 +54,30 @@ def render_output(output):
         "separate": "Раздельное хранение",
     }
     st.subheader(labels[answer.verdict])
-    # Render source and model text as plain text, never HTML or executable Markdown.
-    st.text(answer.answer)
-    if answer.clarification_required:
-        st.info("Уточните вопрос или выберите нужные карточки в форме и отправьте запрос повторно.")
+    missing_storage_inputs = next(
+        (
+            entry["output"].get("missing_inputs", [])
+            for entry in output.tool_results
+            if entry["tool"] == "check_compatibility"
+        ),
+        [],
+    )
+    if missing_storage_inputs:
+        st.text("Для проверки нужны подтверждённые данные.")
+        st.markdown("\n".join(
+            f"- {STORAGE_INPUT_LABELS[key]}" for key in missing_storage_inputs if key in STORAGE_INPUT_LABELS
+        ))
+        hint = (
+            "Откройте «Уточнить условия хранения» и заполните недостающие поля."
+            if storage_form_available
+            else "Указать эти данные можно в режиме «Совместное хранение»."
+        )
+        st.info(hint)
+    else:
+        # Render source and model text as plain text.
+        st.text(answer.answer)
+        if answer.clarification_required:
+            st.info("Уточните вопрос или выберите нужные карточки в форме и отправьте запрос повторно.")
     for candidate in answer.candidates:
         st.text(f"{candidate.name} · CAS {candidate.cas} · ICSC {candidate.icsc_number} · {candidate.doc_id}")
     if output.error:
@@ -78,6 +111,53 @@ def render_output(output):
     st.caption(
         f"Время: {output.latency_s:.2f} с · Токены: "
         f"{output.prompt_tokens + output.completion_tokens} · Стоимость по настройкам: ${output.cost_usd:.6f}"
+    )
+
+
+def card_label(corpus: Corpus, doc_id: str) -> str:
+    row = corpus.records[doc_id]
+    return f"{row['name']} · CAS {row['cas']} · ICSC {row['icsc_number']}"
+
+
+def storage_conditions(corpus: Corpus, pair: list[str], request_id: str) -> CheckCompatibilityInput | None:
+    with st.expander("Уточнить условия хранения"):
+        with st.form(f"storage_conditions:{request_id}"):
+            classes, sources = [], []
+            for i, (doc_id, column) in enumerate(zip(pair, st.columns(2), strict=True)):
+                with column:
+                    st.text(card_label(corpus, doc_id))
+                    classes.append(st.selectbox(
+                        "Класс хранения", [None, *sorted(VALID_CLASSES)],
+                        format_func=lambda value: value or "Не указан", key=f"storage_class:{request_id}:{i}",
+                    ))
+                    sources.append(st.text_input(
+                        "Источник класса (документ и раздел)", key=f"class_source:{request_id}:{i}",
+                    ))
+            modes = {
+                "unknown": "Не указан",
+                "non_stationary_containers": "Переносная тара",
+                "loose_bulk": "Навалом",
+            }
+            left, right = st.columns(2)
+            storage_mode = left.selectbox("Способ хранения", list(modes), format_func=modes.__getitem__)
+            quantity = right.number_input("Общая масса, кг", min_value=0.01, value=None)
+            warehouse_scope = st.checkbox("Подтверждено складское хранение, исключения TRGS проверены")
+            assessed_risk = st.checkbox("Оценка риска подтвердила увеличение опасности для этой пары")
+            risk_source = st.text_input("Источник оценки риска (документ и раздел)")
+            if not st.form_submit_button("Проверить с указанными условиями"):
+                return None
+
+    return CheckCompatibilityInput(
+        storage_class_a=classes[0],
+        storage_class_b=classes[1],
+        class_source_a=sources[0].strip() or None,
+        class_source_b=sources[1].strip() or None,
+        storage_mode=storage_mode,
+        total_quantity_kg=quantity,
+        warehouse_scope_confirmed=warehouse_scope,
+        substantial_risk_increase_confirmed=assessed_risk,
+        risk_assessment_source=risk_source.strip() or None,
+        assessment_doc_ids=pair if assessed_risk else [],
     )
 
 
@@ -125,80 +205,68 @@ def main() -> None:
             "«недостаточно данных». GHS берётся только дословно из карточки."
         )
 
-    with st.form("question_form"):
-        question = st.text_area(
-            "Ваш вопрос", placeholder="Например: какие СИЗ указаны для CAS 67-64-1?", max_chars=8000
-        )
+    task = st.radio("Задача", ("Вопрос по карточкам", "Совместное хранение"), horizontal=True)
+    joint_storage = task == "Совместное хранение"
+    picker_label = (
+        "Выбрать пару (необязательно)" if joint_storage else "Выбрать карточки веществ (необязательно)"
+    )
+    with st.form("storage_form" if joint_storage else "question_form"):
+        if joint_storage:
+            question = st.text_input(
+                "Названия веществ или вопрос",
+                placeholder="Например: можно ли хранить ацетон и этанол вместе?",
+                max_chars=8000,
+            )
+        else:
+            question = st.text_area(
+                "Ваш вопрос", placeholder="Например: какие СИЗ указаны для CAS 67-64-1?", max_chars=8000
+            )
         selected = st.multiselect(
-            "Выбрать карточки веществ (необязательно)",
+            picker_label,
             list(corpus.records),
-            format_func=lambda d: (
-                f"{corpus.records[d]['name']} · CAS {corpus.records[d]['cas']} · "
-                f"ICSC {corpus.records[d]['icsc_number']}"
-            ),
+            format_func=lambda doc_id: card_label(corpus, doc_id),
+            max_selections=2 if joint_storage else None,
         )
-        # with st.expander("Данные для проверки совместного хранения пары"):
-        #     enable_compat = st.checkbox("Проверить совместимость выбранной пары")
-        #     left, right = st.columns(2)
-        #     with left:
-        #         class_a = st.text_input("Класс хранения первого вещества")
-        #         source_a = st.text_input("Источник класса первого вещества (документ и раздел)")
-        #     with right:
-        #         class_b = st.text_input("Класс хранения второго вещества")
-        #         source_b = st.text_input("Источник класса второго вещества (документ и раздел)")
-        #     modes_storage = {
-        #         "Не указан": "unknown",
-        #         "Переносная тара": "non_stationary_containers",
-        #         "Навалом, без тары": "loose_bulk",
-        #     }
-        #     storage = st.selectbox("Способ хранения", list(modes_storage))
-        #     quantity = st.number_input(
-        #         "Общее количество опасных веществ, кг (если известно)", min_value=0.01, value=None
-        #     )
-        #     warehouse_scope = st.checkbox(
-        #         "Подтверждено обычное складское хранение; исключения TRGS проверены"
-        #     )
-        #     assessed_risk = st.checkbox(
-        #         "Оценка риска уже установила существенное увеличение опасности для выбранной пары"
-        #     )
-        #     assessment_source = st.text_input("Источник оценки риска (документ и раздел)")
-        #     st.caption(
-        #         "Для проверки совместного хранения выберите две карточки. "
-        #         "Оценку риска указываете вы. Правила закреплены на редакции 2013/2014."
-        #     )
-        submitted = st.form_submit_button("Найти ответ", type="primary")
-    if submitted:
+        submitted = st.form_submit_button("Проверить" if joint_storage else "Найти ответ", type="primary")
+
+    def run_question(text, doc_ids, compatibility=None):
         run_id = uuid4().hex
         tracer = Tracer(settings.paths["traces"] / f"ui-{run_id}.jsonl", run_id)
         tracer.context = {"system": mode}
-        # from chemsafety.tools.compatibility import CheckCompatibilityInput
-        # compatibility = (
-        #     CheckCompatibilityInput(
-        #         storage_class_a=class_a.strip() or None,
-        #         storage_class_b=class_b.strip() or None,
-        #         class_source_a=source_a.strip() or None,
-        #         class_source_b=source_b.strip() or None,
-        #         storage_mode=modes_storage[storage],
-        #         total_quantity_kg=quantity,
-        #         warehouse_scope_confirmed=warehouse_scope,
-        #         substantial_risk_increase_confirmed=assessed_risk,
-        #         risk_assessment_source=assessment_source.strip() or None,
-        #         assessment_doc_ids=selected if assessed_risk and len(selected) == 2 else [],
-        #     )
-        #     if enable_compat
-        #     else None
-        # )
+        agent = Agent(settings, tracer, mode=mode, corpus=corpus, index=index)
         with st.spinner("Ищу доказательства…"):
-            output = Agent(settings, tracer, mode=mode, corpus=corpus, index=index).answer(
-                question,
-                doc_ids=selected,
-                # compatibility=compatibility,
-            )
+            output = agent.answer(text, doc_ids=doc_ids, compatibility=compatibility)
         st.session_state["last_output"] = output
         st.session_state["last_mode"] = mode
-    if "last_output" in st.session_state:
-        st.caption(f"Режим последнего ответа: {st.session_state['last_mode']}")
-        render_output(st.session_state["last_output"])
+        st.session_state["last_task"] = task
+        return agent, output
+
+    if submitted and joint_storage:
+        st.session_state.pop("storage_request", None)
+        st.session_state.pop("last_output", None)
+        if len(selected) == 1 or not (selected or question.strip()):
+            st.warning("Выберите две карточки или укажите оба вещества в тексте.")
+        else:
+            text = question.strip() or "Можно ли хранить выбранные вещества вместе?"
+            agent, output = run_question(text, selected, CheckCompatibilityInput())
+            if any(entry["tool"] == "check_compatibility" for entry in output.tool_results):
+                pair = agent.resolver.resolve(text, selected).doc_ids
+                st.session_state["storage_request"] = text, pair, agent.tracer.run_id
+    elif submitted:
+        run_question(question, selected)
+
+    if joint_storage and (storage_request := st.session_state.get("storage_request")):
+        text, pair, request_id = storage_request
+        st.caption("Пара для проверки")
+        for doc_id in pair:
+            st.text(card_label(corpus, doc_id))
+        if conditions := storage_conditions(corpus, pair, request_id):
+            run_question(text, pair, conditions)
+
+    if "last_output" in st.session_state and st.session_state.get("last_task", "Вопрос по карточкам") == task:
+        if not joint_storage:
+            st.caption(f"Режим последнего ответа: {st.session_state['last_mode']}")
+        render_output(st.session_state["last_output"], storage_form_available=joint_storage)
 
 
 if __name__ == "__main__":

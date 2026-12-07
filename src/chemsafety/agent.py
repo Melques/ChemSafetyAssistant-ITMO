@@ -107,8 +107,8 @@ class Agent:
                 answer.clarification_required = True
                 return self._result(answer)
 
-        fields = requested_fields(question)
         compatibility_question = is_compatibility_question(question) or compatibility is not None
+        fields = requested_fields(question, compatibility=compatibility_question)
         document_hits: list[list[ScoredChunk]] = []
         tool_results = []
         # Search each selected document separately so other documents cannot displace its results.

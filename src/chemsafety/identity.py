@@ -111,10 +111,10 @@ def is_compatibility_question(question: str) -> bool:
     )
 
 
-def requested_fields(question: str) -> set[str] | None:
+def requested_fields(question: str, *, compatibility: bool = False) -> set[str] | None:
     """Route common intents to real CSV fields; no invented SDS section numbers."""
     q = question.lower()
-    if is_compatibility_question(q):
+    if compatibility or is_compatibility_question(q):
         return {"storage", "chemical_dangers", "specific_hazards"}
     patterns = [
         (r"кипен|кипит|boil", {"boiling_point"}),

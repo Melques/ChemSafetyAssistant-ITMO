@@ -28,6 +28,10 @@ Web interface: http://localhost:8501. Without model configuration, **search with
 it returns raw excerpts and does not simulate generation. You can select multiple cards,
 disambiguate name/CAS, download source documents and JSON output.
 
+In the **Совместное хранение** mode, select two cards or enter a question identifying both
+substances. Once the pair is identified, open **Уточнить условия хранения** to provide
+confirmed inputs for the deterministic check.
+
 For model-generated answers, copy `.env.example` to `.env` and fill in
 `LLM_BASE_URL`, `LLM_MODEL`, and optionally `LLM_API_KEY`. The key is not stored in Git.
 If the API does not support JSON Schema, set `llm.structured_output: false` in the config;

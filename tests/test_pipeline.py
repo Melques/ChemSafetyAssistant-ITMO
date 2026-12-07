@@ -8,7 +8,7 @@ import pytest
 from pydantic import ValidationError
 
 from chemsafety.agent import Agent
-from chemsafety.config import load_settings
+from chemsafety.config import ROOT, load_settings
 from chemsafety.corpus import Corpus, contained_file
 from chemsafety.guardrails.input_filter import contains_injection
 from chemsafety.identity import Resolver, is_compatibility_question, requested_fields
@@ -207,6 +207,51 @@ def test_group_storage_question_requires_a_pair(tmp_path, fixture_corpus):
     assert result.answer.clarification_required
     assert fake.calls == 0
     assert all(entry["tool"] != "check_compatibility" for entry in result.tool_results)
+
+
+def test_storage_ui_accepts_text_and_card_selection(tmp_path, fixture_corpus, monkeypatch):
+    from streamlit.testing.v1 import AppTest
+
+    corpus, csv, _ = fixture_corpus
+    settings = load_settings()
+    settings = replace(
+        settings,
+        llm=replace(settings.llm, base_url="", model=""),
+        paths={**settings.paths, "substances": csv, "raw_sds": tmp_path, "traces": tmp_path / "traces"},
+    )
+    monkeypatch.setattr("chemsafety.config.load_settings", lambda: settings)
+    monkeypatch.setattr(Corpus, "load", lambda *args: corpus)
+    app = AppTest.from_file(ROOT / "src/chemsafety/app.py").run()
+    app.radio[0].set_value("Совместное хранение").run()
+    assert not app.exception
+    assert not app.expander
+
+    app.button[0].click().run()
+    assert app.warning and "storage_request" not in app.session_state
+    app.text_input[0].set_value("Тестовое вещество альфа и тестовое вещество бета")
+    app.button[0].click().run()
+    assert not app.exception
+    assert app.session_state["storage_request"][1] == ["test_1", "test_2"]
+    result = app.session_state["last_output"]
+    assert result.answer.verdict == Verdict.INSUFFICIENT_DATA
+    assert {c.field for c in result.retrieved} == {"storage"}
+    assert any("Класс хранения первого вещества" in message.value for message in app.markdown)
+    assert any("Общая масса, кг" in message.value for message in app.markdown)
+    assert all("storage_class_a" not in message.value for message in app.text)
+    assert any("Откройте «Уточнить условия хранения»" in message.value for message in app.info)
+
+    app.text_input[0].set_value("")
+    app.multiselect[0].set_value(["test_2", "test_3"])
+    app.button[0].click().run()
+    assert not app.exception
+    assert app.session_state["storage_request"][1] == ["test_2", "test_3"]
+    next(widget for widget in app.selectbox if widget.label == "Способ хранения").set_value("loose_bulk")
+    next(widget for widget in app.button if widget.label == "Проверить с указанными условиями").click().run()
+    assert not app.exception
+    result = app.session_state["last_output"]
+    assert result.answer.verdict == Verdict.INSUFFICIENT_DATA
+    assert result.answer.citations[0].field == "scope:1(4):3"
+    assert any("Хранение навалом исключено" in message.value for message in app.text)
 
 
 def test_field_filters_do_not_substitute_missing_information(tmp_path, fixture_corpus):

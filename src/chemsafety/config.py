@@ -1,4 +1,4 @@
-"""Настройки: configs/default.yaml плюс секреты и цены из .env."""
+"""Load project settings from YAML and read credentials and tariffs from .env."""
 
 import os
 from dataclasses import dataclass

@@ -1,4 +1,4 @@
-"""Промпты. Примеры из golden set сюда не попадают: few-shot берите только из golden/dev_pool.jsonl."""
+"""Model prompts. Use golden/dev_pool.jsonl as the source for any few-shot examples."""
 
 import json
 

@@ -1,8 +1,4 @@
-"""Блок 5: инструменты агента.
-
-У каждого инструмента явный контракт: Pydantic-модели входа и выхода, ошибки в виде ToolError
-и описанные в docstring побочные эффекты. Сводная таблица контрактов — docs/architecture.md.
-"""
+"""Agent tools with typed inputs, outputs, and errors. See docs/architecture.md."""
 
 from typing import Literal
 

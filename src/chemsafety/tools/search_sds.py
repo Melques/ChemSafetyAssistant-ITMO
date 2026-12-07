@@ -21,10 +21,7 @@ class SearchSDSOutput(BaseModel):
 
 
 def search_sds(inp: SearchSDSInput, index: BM25Index | None = None) -> SearchSDSOutput | ToolError:
-    """not_found — для указанного cas нет ни одного SDS.
-
-    Пустой hits — документы есть, но ничего не нашлось.
-    """
+    """Return not_found for an unknown CAS, or empty hits when no indexed passage matches."""
     if index is None:
         return ToolError(code="unavailable", message="Search index is not loaded")
     if inp.cas and not any(c.cas == inp.cas for c in index.chunks):

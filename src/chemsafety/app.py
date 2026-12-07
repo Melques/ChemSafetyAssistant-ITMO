@@ -9,7 +9,6 @@ from chemsafety.config import ROOT, load_settings
 from chemsafety.corpus import Corpus, contained_file
 from chemsafety.retrieval.bm25 import BM25Index
 from chemsafety.schemas import Chunk, ScoredChunk
-from chemsafety.tools.compatibility import CheckCompatibilityInput
 from chemsafety.tracing import Tracer
 
 
@@ -138,61 +137,62 @@ def main() -> None:
                 f"ICSC {corpus.records[d]['icsc_number']}"
             ),
         )
-        with st.expander("Данные для проверки совместного хранения пары"):
-            enable_compat = st.checkbox("Проверить совместимость выбранной пары")
-            left, right = st.columns(2)
-            with left:
-                class_a = st.text_input("Класс хранения первого вещества")
-                source_a = st.text_input("Источник класса первого вещества (документ и раздел)")
-            with right:
-                class_b = st.text_input("Класс хранения второго вещества")
-                source_b = st.text_input("Источник класса второго вещества (документ и раздел)")
-            modes_storage = {
-                "Не указан": "unknown",
-                "Переносная тара": "non_stationary_containers",
-                "Навалом, без тары": "loose_bulk",
-            }
-            storage = st.selectbox("Способ хранения", list(modes_storage))
-            quantity = st.number_input(
-                "Общее количество опасных веществ, кг (если известно)", min_value=0.01, value=None
-            )
-            warehouse_scope = st.checkbox(
-                "Подтверждено обычное складское хранение; исключения TRGS проверены"
-            )
-            assessed_risk = st.checkbox(
-                "Оценка риска уже установила существенное увеличение опасности для выбранной пары"
-            )
-            assessment_source = st.text_input("Источник оценки риска (документ и раздел)")
-            st.caption(
-                "Для проверки совместного хранения выберите две карточки. "
-                "Оценку риска указываете вы. Правила закреплены на редакции 2013/2014."
-            )
+        # with st.expander("Данные для проверки совместного хранения пары"):
+        #     enable_compat = st.checkbox("Проверить совместимость выбранной пары")
+        #     left, right = st.columns(2)
+        #     with left:
+        #         class_a = st.text_input("Класс хранения первого вещества")
+        #         source_a = st.text_input("Источник класса первого вещества (документ и раздел)")
+        #     with right:
+        #         class_b = st.text_input("Класс хранения второго вещества")
+        #         source_b = st.text_input("Источник класса второго вещества (документ и раздел)")
+        #     modes_storage = {
+        #         "Не указан": "unknown",
+        #         "Переносная тара": "non_stationary_containers",
+        #         "Навалом, без тары": "loose_bulk",
+        #     }
+        #     storage = st.selectbox("Способ хранения", list(modes_storage))
+        #     quantity = st.number_input(
+        #         "Общее количество опасных веществ, кг (если известно)", min_value=0.01, value=None
+        #     )
+        #     warehouse_scope = st.checkbox(
+        #         "Подтверждено обычное складское хранение; исключения TRGS проверены"
+        #     )
+        #     assessed_risk = st.checkbox(
+        #         "Оценка риска уже установила существенное увеличение опасности для выбранной пары"
+        #     )
+        #     assessment_source = st.text_input("Источник оценки риска (документ и раздел)")
+        #     st.caption(
+        #         "Для проверки совместного хранения выберите две карточки. "
+        #         "Оценку риска указываете вы. Правила закреплены на редакции 2013/2014."
+        #     )
         submitted = st.form_submit_button("Найти ответ", type="primary")
     if submitted:
         run_id = uuid4().hex
         tracer = Tracer(settings.paths["traces"] / f"ui-{run_id}.jsonl", run_id)
         tracer.context = {"system": mode}
-        compatibility = (
-            CheckCompatibilityInput(
-                storage_class_a=class_a.strip() or None,
-                storage_class_b=class_b.strip() or None,
-                class_source_a=source_a.strip() or None,
-                class_source_b=source_b.strip() or None,
-                storage_mode=modes_storage[storage],
-                total_quantity_kg=quantity,
-                warehouse_scope_confirmed=warehouse_scope,
-                substantial_risk_increase_confirmed=assessed_risk,
-                risk_assessment_source=assessment_source.strip() or None,
-                assessment_doc_ids=selected if assessed_risk and len(selected) == 2 else [],
-            )
-            if enable_compat
-            else None
-        )
+        # from chemsafety.tools.compatibility import CheckCompatibilityInput
+        # compatibility = (
+        #     CheckCompatibilityInput(
+        #         storage_class_a=class_a.strip() or None,
+        #         storage_class_b=class_b.strip() or None,
+        #         class_source_a=source_a.strip() or None,
+        #         class_source_b=source_b.strip() or None,
+        #         storage_mode=modes_storage[storage],
+        #         total_quantity_kg=quantity,
+        #         warehouse_scope_confirmed=warehouse_scope,
+        #         substantial_risk_increase_confirmed=assessed_risk,
+        #         risk_assessment_source=assessment_source.strip() or None,
+        #         assessment_doc_ids=selected if assessed_risk and len(selected) == 2 else [],
+        #     )
+        #     if enable_compat
+        #     else None
+        # )
         with st.spinner("Ищу доказательства…"):
             output = Agent(settings, tracer, mode=mode, corpus=corpus, index=index).answer(
                 question,
                 doc_ids=selected,
-                compatibility=compatibility,
+                # compatibility=compatibility,
             )
         st.session_state["last_output"] = output
         st.session_state["last_mode"] = mode

@@ -150,7 +150,6 @@ class CardHTMLParser(HTMLParser):
             self.emit(re.sub(r"\s+", " ", data))
 
 
-# Literal section labels seen in the saved cards, with English equivalents.
 SECTION_LABELS = {
     "spillage_disposal": ("ЛИКВИДАЦИЯ УТЕЧЕК", "SPILLAGE DISPOSAL"),
     "storage": ("ХРАНЕНИЕ", "STORAGE"),

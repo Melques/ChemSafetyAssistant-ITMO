@@ -1,1 +1,1 @@
-"""Блок 7: фильтры на входе и выходе. Модель угроз — docs/threat_model.md."""
+"""Input and output safeguards documented in docs/threat_model.md."""

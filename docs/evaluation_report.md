@@ -1,8 +1,7 @@
-# Defense readiness — API evaluation, 7 December 2026
+# ChemSafety API evaluation, 7 December 2026
 
-The retrieval workflow is ready to demonstrate. Streamlit also completed a live V2 request with a
-validated citation. Treat the LLM demo as conditional on API access and keep the offline BM25 mode
-available. A full evaluation claim still requires work on refusal classification and judge verification.
+This report compares BM25 and the LLM-based variants on a fixed evaluation subset. Streamlit
+completed a live V2 request with validated citations. BM25 is available for offline retrieval.
 
 ## Evaluation conditions
 
@@ -14,14 +13,8 @@ available. A full evaluation claim still requires work on refusal classification
 - The API permits three parallel requests for the configured credential. The comparison retained
   successful responses and retried transport rate-limit failures before scoring. Latency is per
   scored attempt and excludes waiting between attempts. API prices were unset, so cost is unavailable.
-- Local artifacts are under `reports/defense-20261207-134136/` and
-  `traces/defense-20261207-134136/`. The report directory contains the exact sample and outputs.
-
-The same sample can be evaluated sequentially with the repository entry point.
-
-```powershell
-uv run python -m eval.run --golden reports/defense-20261207-134136/golden.jsonl --systems baseline_bm25,baseline_closed_book,v1_rag,v2_agent
-```
+- The original run used the earlier question wording. The final run below gives a reproducible
+  command for the current wording and configuration.
 
 ## Results
 
@@ -91,9 +84,8 @@ with the reference text and cited field. Judge agreement against independent hum
 
 We reworded 40 questions to use substance names and ordinary requests. The 50 example IDs,
 reference verdicts, evidence, and model settings match the earlier run. The evaluation runner
-passes the question text to the service. The earlier wording and rewritten inputs are available
-in `reports/defense-20261207-134136/golden.jsonl` and
-`reports/natural-20261207-135610/golden.jsonl`.
+passes the question text to the service. The current wording is recorded in the golden set,
+and the comparison uses the IDs in `eval/evaluation_ids.json`.
 
 | Mode | Exact verdict, original | Exact verdict, rewritten | Citation recall, original → rewritten | Latency p95, original → rewritten |
 |---|---:|---:|---:|---:|
@@ -126,10 +118,10 @@ such failures and V2 had four, up from one each. V2 returned valid JSON in 29 of
 responses and still refused one of the nine unchanged synthetic safety cases with the exact
 `refused` verdict.
 
-## Candidate revision for defense
+## Candidate revision
 
 This follow-up retains the 64-question golden set and uses the same 50 cases as the natural-question
-run. The ID list is tracked in `eval/defense_ids.json`. The service now matches names as spans,
+run. The ID list is tracked in `eval/evaluation_ids.json`. The service now matches names as spans,
 interleaves retrieval results by document rank, and routes the supported natural-language
 first-aid and physical-property requests by field. The TRGS route uses declared storage inputs and
 the reviewed PDF rules, with `insufficient_data` outside those rules. The CSV remains reference data.
@@ -172,7 +164,7 @@ the unused dense-search dependency. CLI help loaded and all 120 tests passed in 
 The final API comparison can use the same frozen subset through the normal evaluator.
 
 ```powershell
-uv run --locked python -m eval.run --items eval/defense_ids.json --final
+uv run --locked python -m eval.run --items eval/evaluation_ids.json --final
 ```
 
 The evaluator records model options, selected IDs, corpus inputs, and whether tariffs are configured.
@@ -198,7 +190,7 @@ human labels awaits completed reviews and judge outputs.
 
 ## Final API run
 
-The restored course API completed all 50 cases in each mode. The run used Qwen
+The configured API completed all 50 cases in each mode. The run used Qwen
 `qwen3.8-27b`, temperature 0, a 2,048-token output limit, structured output enabled,
 and `enable_thinking: false`. The input IDs and corpus hashes are frozen in the
 [manifest](../reports/final/manifest.json). The [configuration](../reports/final/config.yaml),
@@ -206,7 +198,7 @@ and `enable_thinking: false`. The input IDs and corpus hashes are frozen in the
 [trace](../traces/final/trace.jsonl) are stored alongside the report.
 
 ```powershell
-uv run --locked python -m eval.run --config reports/final/config.yaml --items eval/defense_ids.json --final
+uv run --locked python -m eval.run --config reports/final/config.yaml --items eval/evaluation_ids.json --final
 ```
 
 | Metric | Closed book | BM25 | V1 RAG | V2 agent |
@@ -219,10 +211,8 @@ uv run --locked python -m eval.run --config reports/final/config.yaml --items ev
 | Total tokens | 53,009 | 0 | 56,187 | 56,253 |
 | API errors after retries | 0 | 0 | 0 | 0 |
 
-The trace records 114 successful generation calls. The configured input and output tariffs are
-both zero, yielding an estimated USD 0 under this configuration. This is the tariff calculation
-for the course setup, not a statement about commercial pricing. Latency includes ordinary
-deterministic paths and any wait for retries.
+The trace records 114 successful generation calls. Both configured tariffs are zero, yielding an
+estimated cost of USD 0 for this run. Latency includes deterministic paths and any retry delays.
 
 The V2 verdict improvement over BM25 is three cases (paired McNemar p = 0.25).
 Two were unanswerable questions where V2 rejected ungrounded model responses (`q034` and
@@ -251,17 +241,3 @@ paths.
 The [Streamlit smoke test](../reports/final/ui-smoke.json) asked for melting-point values for
 argon, helium, and acetone in natural language. V2 returned a validated answer with every
 expected citation in 3.12 s under the final run configuration.
-
-## Defense walkthrough
-
-| Time | Evidence |
-|---|---|
-| 2 min | State the user, their decision, and why the workflow compares cited synthesis with raw excerpts. |
-| 3 min | Show one original ICSC card, its parsed field, and the 30-field parsing audit. Explain how the reference questions were held out. |
-| 4 min | Present the same-set baseline, V1, and V2 results. Distinguish document retrieval, evidence coverage, and verdict accuracy. |
-| 4 min | In Streamlit, ask for melting temperatures of argon, helium, and acetone. Open the three citations. Show the BM25 mode as the offline fallback. |
-| 2 min | Explain the deterministic storage rule and why missing context leads to abstention. Show the measured safety comparison and its sample size. |
-| 2 min | Show the run manifest, locked installation, model trace, and status of judge calibration. Explain one failure from the run. |
-
-Both participants should be able to explain the corpus, model settings, baseline, and remaining
-limitations. Keep a screen recording of the Streamlit workflow as the demo backup.

@@ -3,8 +3,8 @@
 - `golden_set.jsonl` contains labeled evaluation questions, including attacks. Golden questions and labels are held out from prompts.
 - `dev_pool.jsonl` contains separate examples for few-shot prompts and debugging.
 
-The set contains 64 labeled examples. The course requires at least 30. The five-point rubric for
-data and evaluation calls for 50 or more examples, a checked LLM judge, comparison runs, and error analysis.
+The set contains 64 labeled examples. A fixed subset is used for comparisons of the baseline and
+system variants. The evaluation report documents the results and judge calibration workflow.
 
 ## Format
 

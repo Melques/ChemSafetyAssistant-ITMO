@@ -1,4 +1,4 @@
-"""Клиент курсовой модели через OpenAI-совместимый API. Каждый вызов попадает в трейс."""
+"""Call the configured model through an OpenAI-compatible API and trace each request."""
 
 from dataclasses import dataclass
 from typing import Any

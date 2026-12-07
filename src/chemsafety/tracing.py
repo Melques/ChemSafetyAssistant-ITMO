@@ -1,8 +1,4 @@
-"""Трейсинг: каждый вызов модели и инструмента пишется строкой в JSONL.
-
-Формат простой и без зависимостей. Если подключите Langfuse или Arize Phoenix,
-сохраните этот интерфейс и отправляйте те же поля туда.
-"""
+"""Record model and tool calls as one JSONL event per call."""
 
 import json
 import time
@@ -17,7 +13,7 @@ class Tracer:
     def __init__(self, path: Path, run_id: str):
         self.path = path
         self.run_id = run_id
-        self.context: dict[str, Any] = {}  # eval.run кладёт сюда system и item_id
+        self.context: dict[str, Any] = {}
         path.parent.mkdir(parents=True, exist_ok=True)
 
     def log(self, kind: str, name: str, **fields: Any) -> None:
@@ -34,7 +30,7 @@ class Tracer:
 
     @contextmanager
     def span(self, kind: str, name: str, **fields: Any) -> Iterator[dict[str, Any]]:
-        """Замеряет длительность. Результат вызова допишите в возвращённый словарь."""
+        """Measure elapsed time and expose a dictionary for additional event fields."""
         start = time.perf_counter()
         extra: dict[str, Any] = {}
         try:

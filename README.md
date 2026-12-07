@@ -1,7 +1,7 @@
 # ChemSafetyAssistant-ITMO
 
-Chemical safety assistant based on ILO/ICSC safety cards: storage, hazards, PPE,
-physical properties, and classification. Course project "ML in Industry 2026", ITMO University.
+ChemSafety answers questions about storage, hazards, PPE, physical properties, and classification
+using ILO/ICSC safety cards.
 
 Working pipeline: question → document selection → BM25 over card fields → deterministic
 tools → model answer → evidence verification. CLI, Streamlit, and version comparison
@@ -81,7 +81,7 @@ uv run pytest -q
 uv run python -m eval.run --systems baseline_closed_book,v1_rag,v2_agent
 ```
 
-The recorded comparison subset is selected by `--items eval/defense_ids.json`. For a final run,
+The recorded comparison subset is selected by `--items eval/evaluation_ids.json`. For a final run,
 add `--final` and inspect its manifest, answers and traces before including them in the submission.
 The [judge workflow](docs/evaluation_report.md#judge-calibration-workflow) prepares an independent
 human review sample and compares its labels with model judgments.
@@ -111,4 +111,4 @@ More: [architecture](docs/architecture.md), [checks and limits](docs/threat_mode
 | Contributor | Contribution |
 |---|---|
 | Bulay Firushin | Architecture development: ideas, technical implementation, tool preparation |
-| Natalia Barabanova | Document collection; Data post-processing; Security, guardrails; Presentation preparation |
+| Natalia Barabanova | Document collection, data post-processing, and security guardrails |

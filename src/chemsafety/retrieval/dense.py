@@ -1,7 +1,4 @@
-"""Плотный поиск по эмбеддингам. Модель — retrieval.embedding_model в configs/default.yaml.
-
-Кандидаты: sentence-transformers для эмбеддингов, Qdrant, Chroma или FAISS для хранения векторов.
-"""
+"""Dense retrieval placeholder for embedding-based search."""
 
 from chemsafety.schemas import Chunk, ScoredChunk
 

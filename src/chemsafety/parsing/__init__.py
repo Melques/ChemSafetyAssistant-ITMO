@@ -1,1 +1,1 @@
-"""Блок 3: PDF → страницы → 16 разделов SDS → чанки с метаданными."""
+"""Parse source documents into pages, sections, and chunks with metadata."""

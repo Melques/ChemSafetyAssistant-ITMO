@@ -212,7 +212,6 @@ class Agent:
                 tool_results,
             )
         if self.mode == "baseline_bm25":
-            # Explicitly extractive baseline, never masquerading as a model response.
             answer = Answer(
                 answerable=True,
                 verdict=Verdict.NOT_APPLICABLE,
@@ -268,7 +267,6 @@ class Agent:
             answer = insufficient("Модель выдала вердикт совместимости без подтверждения инструмента.")
             error = "unsupported_compatibility_verdict"
         elif guarded:
-            # Extract verdicts from check_compatibility tool results
             tool_verdicts: list[Verdict] = []
             for tr in tool_results:
                 if tr.get("tool") == "check_compatibility":

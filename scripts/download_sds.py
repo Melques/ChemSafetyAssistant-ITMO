@@ -1,9 +1,7 @@
-"""Заготовка скачивания SDS поставщиков (не реализована).
+"""Placeholder for downloading supplier safety data sheets.
 
-Текущий data/processed/substances.csv содержит извлечённые карточки ILO, а не реестр PDF.
-Для его пересборки используйте scripts/parse_ilo_cards.py.
-
-Запуск: uv run python scripts/download_sds.py
+Use scripts/parse_ilo_cards.py to rebuild the ILO card CSV.
+Run uv run python scripts/download_sds.py.
 """
 
 

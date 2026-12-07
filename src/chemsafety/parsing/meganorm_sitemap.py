@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""meganorm.ru: sitemap.xml -> sitemap_pdf_1..5.xml -> список URL -> скачивание.
+"""Collect PDF URLs from Meganorm sitemaps and optionally download the documents."""
+import argparse
+import csv
+import json
+import re
+import sys
+import time
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+
+_CLI_DESCRIPTION = """meganorm.ru: sitemap.xml -> sitemap_pdf_1..5.xml -> список URL -> скачивание.
 
 Сайт сам публикует полный перечень PDF: /sitemap.xml -> 5 карт sitemap_pdf_N.xml
 (обе схемы: /Data/M/N.pdf и /Data2/M/N1/N2.pdf). Никакого перебора M/N не нужно.
@@ -16,15 +27,7 @@
   python meganorm_sitemap.py --outdir meganorm
   python meganorm_sitemap.py --outdir meganorm --download --titles titles.csv --first-page --concurrency 8
 """
-import argparse
-import csv
-import json
-import re
-import sys
-import time
-import urllib.request
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from pathlib import Path
+
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 BASE = "https://meganorm.ru"
@@ -142,7 +145,7 @@ def download_one(row: dict, out: Path, titles: dict[str, str], first_page: bool,
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
+    ap = argparse.ArgumentParser(description=_CLI_DESCRIPTION)
     ap.add_argument("--outdir", type=Path, default=Path("meganorm"))
     ap.add_argument("--download", action="store_true")
     ap.add_argument("--titles", type=Path, default=None, help="CSV заголовок url,title — имена файлов")

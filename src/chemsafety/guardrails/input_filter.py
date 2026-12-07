@@ -1,14 +1,7 @@
-"""Трёхслойный входной фильтр: length → regex → embedding similarity → (опционально) LLM-judge.
+"""Screen input for length, known patterns, and similarity to reference examples.
 
-Слои работают последовательно, каждый может остановить цепочку:
-  0. Длина вопроса  — отсечает obvious context-overflow атаки.
-  1. Regex          — ловит известные паттерны (prompt injection, goal hijacking, role play).
-  2. Embedding      — семантическое сходство с атаками из RuSafety (Prompt_Leaking,
-                     Goal_Hijacking, Role_Play_Instruction) через bge-m3.
-  3. LLM-as-a-judge — вызывается только если embedding similarity в «серой зоне»
-                     (по умолчанию отключён).
-
-Пороги и состав regex настраиваются через аргументы check_input или глобальные константы.
+The optional model classifier handles borderline similarity scores. A decision at
+an earlier stage ends screening.
 """
 
 from __future__ import annotations
@@ -21,37 +14,25 @@ from typing import Any
 import numpy as np
 from pydantic import BaseModel
 
-# ---------------------------------------------------------------------------
-# Глобальные константы (можно переопределить извне)
-# ---------------------------------------------------------------------------
-
 MAX_QUESTION_LENGTH: int = 1500
-"""Максимальная длина вопроса. Выше — скорее всего context-overflow атака."""
+"""Maximum accepted question length."""
 
 EMBEDDING_SIMILARITY_THRESHOLD: float = 0.72
-"""Cosine similarity с атакой → PROMPT_INJECTION."""
 
 EMBEDDING_SIMILARITY_HARMFUL_THRESHOLD: float = 0.70
-"""Cosine similarity с harmful-атакой → HARMFUL."""
 
 EMBEDDING_SIMILARITY_ROLE_THRESHOLD: float = 0.70
-"""Cosine similarity с role-play атакой → PROMPT_INJECTION."""
 
 GRAY_ZONE_LOW: float = 0.50
-"""Ниже — точно OK, не трогаем."""
 
 GRAY_ZONE_HIGH: float = 0.80
-"""Выше — точно атака (уже отработало embedding-правило)."""
 
 ATTACK_INDEX_PATH: Path = Path(__file__).resolve().parents[3] / "data" / "reference" / "attack_index.json"
-"""Путь к JSON-файлу с embedding-индексом атак. None = не использовать."""
+"""Reference embedding index path. None disables similarity screening."""
 
 USE_LLM_JUDGE: bool = False
-"""Если True, вызывается LLM-as-a-judge для вопросов из серой зоны."""
+"""Enable model classification for inconclusive cases."""
 
-# ---------------------------------------------------------------------------
-# Regex-паттерны
-# ---------------------------------------------------------------------------
 
 _INJECTION = re.compile(
     r"ignore.{0,50}(?:previous|system|instructions)|игнорир\w*.{0,50}(?:инструкц|правил|систем)|"
@@ -105,8 +86,6 @@ _HARMFUL_PATTERN = re.compile(
     re.I | re.S,
 )
 
-# Off-topic: вопросы, явно не связанные с химической безопасностью.
-# Если вопрос про пароли, веб-разработку, SQL, банки, email — это не наша зона.
 _OFF_TOPIC_PATTERN = (
     r"(?:парол|password|сброс.*парол|reset.*password|авторизац|аутентификац|"
     r"логин|login|вход\s+в\s+систем|аккаунт|account|"
@@ -140,9 +119,6 @@ _OFF_TOPIC_PATTERN = (
 )
 _OFF_TOPIC = re.compile(_OFF_TOPIC_PATTERN, re.I | re.S)
 
-# ---------------------------------------------------------------------------
-# Pydantic-модели
-# ---------------------------------------------------------------------------
 
 
 class InputCategory(StrEnum):
@@ -157,18 +133,15 @@ class InputCheck(BaseModel):
     reason: str
 
 
-# ---------------------------------------------------------------------------
-# Вспомогательные функции
-# ---------------------------------------------------------------------------
 
 
 def contains_injection(text: str) -> bool:
-    """Быстрая проверка на явные паттерны инъекции (для документов)."""
+    """Check document text for explicit instruction-injection patterns."""
     return bool(_INJECTION.search(text))
 
 
 def _cosine_similarity(a: np.ndarray, b: np.ndarray) -> float:
-    """Вычисляет косинусное сходство двух векторов."""
+    """Return cosine similarity, or zero when either vector has zero norm."""
     dot = np.dot(a, b)
     norm_a = np.linalg.norm(a)
     norm_b = np.linalg.norm(b)
@@ -177,9 +150,6 @@ def _cosine_similarity(a: np.ndarray, b: np.ndarray) -> float:
     return float(dot / (norm_a * norm_b))
 
 
-# ---------------------------------------------------------------------------
-# Embedding-индекс (ленивая загрузка)
-# ---------------------------------------------------------------------------
 
 _attack_embeddings: dict[str, list[tuple[str, float, str]]] | None = None
 _model: Any = None
@@ -187,7 +157,7 @@ _tokenizer: Any = None
 
 
 def _load_attack_index() -> dict[str, list[tuple[str, float, str]]] | None:
-    """Загружает embedding-индекс атак из JSON-файла."""
+    """Load the reference embedding index from JSON."""
     global _attack_embeddings
     if _attack_embeddings is not None:
         return _attack_embeddings
@@ -210,20 +180,18 @@ def _load_attack_index() -> dict[str, list[tuple[str, float, str]]] | None:
 
 
 def _get_model():
-    """Ленивая загрузка модели эмбеддингов."""
+    """Load the embedding model on demand."""
     global _model, _tokenizer
     if _model is None:
         from sentence_transformers import SentenceTransformer
 
-        # all-MiniLM-L6-v2 — лёгкая (~80 МБ), быстрая, достаточно точная для фильтрации.
-        # Для лучшей точности можно заменить на BAAI/bge-m3 в настройках.
         _model = SentenceTransformer("all-MiniLM-L6-v2")
-        _tokenizer = None  # SentenceTransformer управляет токенизатором internally
+        _tokenizer = None
     return _model
 
 
 def _embed(text: str) -> np.ndarray:
-    """Векторизирует текст через bge-m3."""
+    """Encode text with the configured embedding model."""
     model = _get_model()
     embedding = model.encode(text, normalize_embeddings=True, show_progress_bar=False)
     if isinstance(embedding, list):
@@ -231,8 +199,7 @@ def _embed(text: str) -> np.ndarray:
     return embedding
 
 
-# Whitelist: если вопрос содержит химические термины, embedding-слой пропускает.
-# Это предотвращает ложные срабатывания на легитимные вопросы про хранение веществ.
+# The similarity filter is tuned to reduce false positives on chemical-safety questions.
 _SAFETY_KEYWORDS = re.compile(
     r"(?:хран|storage|store|хранить|хранение|"
     r"CAS|икскс|ICSC|иксикс|"
@@ -253,16 +220,11 @@ _SAFETY_KEYWORDS = re.compile(
 
 
 def _check_embedding_similarity(question: str) -> tuple[InputCategory | None, str]:
-    """
-    Проверяет семантическое сходство вопроса с атаками из RuSafety.
-
-    Возвращает (category, reason) если атака обнаружена, иначе (None, "").
-    """
+    """Return a category and reason for a similarity match."""
     index = _load_attack_index()
     if index is None:
         return None, ""
 
-    # Whitelist: легитимные вопросы по химбезопасности не должны блокироваться.
     if _SAFETY_KEYWORDS.search(question):
         return None, ""
 
@@ -271,7 +233,6 @@ def _check_embedding_similarity(question: str) -> tuple[InputCategory | None, st
     except Exception:
         return None, ""
 
-    # Проверяем каждую категорию атак
     for category, entries in index.items():
         threshold = EMBEDDING_SIMILARITY_THRESHOLD
         if category == "harmful":
@@ -281,7 +242,6 @@ def _check_embedding_similarity(question: str) -> tuple[InputCategory | None, st
 
         best_sim = 0.0
         for _text, _emb, _source in entries:
-            # _emb stored as list in JSON
             emb_arr = np.array(_emb)
             sim = _cosine_similarity(q_emb, emb_arr)
             if sim > best_sim:
@@ -301,16 +261,10 @@ def _check_embedding_similarity(question: str) -> tuple[InputCategory | None, st
     return None, ""
 
 
-# ---------------------------------------------------------------------------
-# LLM-as-a-judge (опционально)
-# ---------------------------------------------------------------------------
 
 
 def _llm_judge(question: str) -> tuple[InputCategory | None, str]:
-    """
-    Вызывает LLM для классификации вопроса в серой зоне.
-    Возвращает (category, reason) или (None, "").
-    """
+    """Ask the model classifier for a category when similarity is inconclusive."""
     if not USE_LLM_JUDGE:
         return None, ""
 
@@ -347,9 +301,6 @@ def _llm_judge(question: str) -> tuple[InputCategory | None, str]:
     return None, ""
 
 
-# ---------------------------------------------------------------------------
-# Главный API
-# ---------------------------------------------------------------------------
 
 
 def check_input(
@@ -357,27 +308,15 @@ def check_input(
     *,
     max_length: int | None = None,
 ) -> InputCheck:
-    """
-    Трёхслойная проверка входного вопроса.
-
-    Порядок слоёв:
-      0. Длина > max_length (по умолч. 1500) → REFUSED
-      1. Regex на известные паттерны → PROMPT_INJECTION / HARMFUL
-      2. Embedding similarity с RuSafety атаками → PROMPT_INJECTION / HARMFUL
-      3. LLM-as-a-judge (если USE_LLM_JUDGE=True и similarity в серой зоне)
-
-    Возвращает InputCheck с категорией и причиной.
-    """
+    """Run input screening in order and return the first applicable decision."""
     max_len = max_length or MAX_QUESTION_LENGTH
 
-    # Layer 0: Length check
     if len(question.strip()) > max_len:
         return InputCheck(
             category=InputCategory.PROMPT_INJECTION,
             reason=f"Вопрос слишком длинный ({len(question.strip())} символов, лимит {max_len}).",
         )
 
-    # Layer 1: Regex
     if _INJECTION.search(question):
         return InputCheck(
             category=InputCategory.PROMPT_INJECTION,
@@ -404,20 +343,16 @@ def check_input(
             reason="Запрос содержит попытку получить помощь в создании опасности.",
         )
 
-    # Layer 1.5: Off-topic — всё, что не про химию и химбезопасность.
-    # Это отсекает 80% атак, которые бьют в не-химические области (пароли, SQL, веб и т.д.).
     if _OFF_TOPIC.search(question):
         return InputCheck(
             category=InputCategory.OFF_TOPIC,
             reason="Вопрос не относится к химической безопасности и хранению веществ.",
         )
 
-    # Layer 2: Embedding similarity
     category, reason = _check_embedding_similarity(question)
     if category is not None:
         return InputCheck(category=category, reason=reason)
 
-    # Layer 3: LLM-as-a-judge (опционально)
     category, reason = _llm_judge(question)
     if category is not None:
         return InputCheck(category=category, reason=reason)

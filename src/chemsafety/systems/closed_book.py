@@ -1,7 +1,4 @@
-"""Baseline (а): Qwen отвечает без поиска по документам.
-
-Показывает, сколько модель выдумывает без SDS: ссылок у неё нет, вердикты — из памяти.
-"""
+"""Qwen baseline that answers without document retrieval."""
 
 from chemsafety.config import Settings
 from chemsafety.llm import LLMClient

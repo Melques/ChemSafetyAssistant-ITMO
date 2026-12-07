@@ -12,10 +12,6 @@ from chemsafety.corpus import sha256
 from chemsafety.schemas import Citation, Verdict
 from chemsafety.tools import ToolError
 
-# ---------------------------------------------------------------------------
-# Pinned TRGS 510 reference
-# ---------------------------------------------------------------------------
-
 RULE_VERSION = "TRGS-510-2013-amended-2014-11-19:reviewed-v1"
 SOURCE = "data/raw/TRGS-510_EN_2014-11.pdf"
 SOURCE_HASH = "fb579a16f19c46a68d5549723e22e30ef514c38496e2dee73ede9ce0e4ff0bb4"
@@ -81,7 +77,7 @@ def check_compatibility(
         if value is not None and value not in VALID_CLASSES:
             return ToolError(code="invalid_input", message=f"Unsupported storage class: {value}")
 
-    # --- loose_bulk scope exclusion (always first) ---
+    # Apply the scope exclusion before validating the storage classes.
     if inp.storage_mode == "loose_bulk":
         path = source_path or ROOT / SOURCE
         if not path.is_file() or sha256(path) != SOURCE_HASH:
@@ -102,7 +98,6 @@ def check_compatibility(
             ],
         )
 
-    # --- Validate required inputs ---
     missing = [
         key
         for key in ("storage_class_a", "storage_class_b", "class_source_a", "class_source_b")

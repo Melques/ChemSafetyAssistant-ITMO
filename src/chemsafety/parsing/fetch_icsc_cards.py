@@ -1,9 +1,4 @@
-# scripts/fetch_icsc_cards.py
-"""Скачивает все ICSC-карты со https://chemicalsafety.ilo.org/.
-
-Использование:
-    uv run python scripts/fetch_icsc_cards.py data/raw/icsc/
-"""
+"""Download ICSC cards from the ILO chemical-safety site."""
 
 from __future__ import annotations
 
@@ -17,7 +12,14 @@ from urllib.parse import urljoin, urlparse, parse_qs
 import requests
 from bs4 import BeautifulSoup
 
-UA = "ChemSafetyAssistant/0.1 (course project)"
+_CLI_DESCRIPTION = """Скачивает все ICSC-карты со https://chemicalsafety.ilo.org/.
+
+Использование:
+    uv run python scripts/fetch_icsc_cards.py data/raw/icsc/
+"""
+
+
+UA = "ChemSafetyAssistant/0.1"
 
 
 def safe_name(text: str, maxlen: int = 120) -> str:
@@ -42,7 +44,6 @@ def collect_cards(html: str, page_url: str) -> list[dict]:
         tds = tr.find_all("td")
         if len(tds) < 2:
             continue
-        # название: весь текст второй ячейки, переводы строк -> пробел
         title = tds[1].get_text(" ", strip=True)
         cards.append({
             "url": urljoin(page_url, href),
@@ -53,7 +54,7 @@ def collect_cards(html: str, page_url: str) -> list[dict]:
 
 
 def main() -> None:
-    p = argparse.ArgumentParser(description=__doc__)
+    p = argparse.ArgumentParser(description=_CLI_DESCRIPTION)
     p.add_argument("out_dir", type=Path)
     p.add_argument("--delay", type=float, default=1.0)
     p.add_argument("--limit", type=int, default=None)
@@ -77,7 +78,6 @@ def main() -> None:
 
     index_rows: list[dict] = []
     for i, card in enumerate(cards, 1):
-        # имя файла — по номеру карты, название — в index.csv
         fname = f"{card['card_id'] or 'unknown'}.html"
         out = args.out_dir / fname
         if out.exists():

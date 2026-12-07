@@ -1,848 +1,850 @@
 #!/bin/bash
 # Auto-generated rename script (845 files)
 
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/'Ц РЕАКТИВЫ I» СПИРТ ИЗОБУТИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/'Ц РЕАКТИВЫ I» СПИРТ ИЗОБУТИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/1 ОБЛАСТЬ ПРИМЕНЕНИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/1 ОБЛАСТЬ ПРИМЕНЕНИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/10749.14-80.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/10749.14-80.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/11ЕРИКЛАЗ Э ЛЕК ТРО ТЕХ Н И ЧЕСК И Й.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/11ЕРИКЛАЗ Э ЛЕК ТРО ТЕХ Н И ЧЕСК И Й.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/11ЕРИКЛАЗ ЭЛ ЕКТРО ТЕХН И Ч ЕСКИ Й.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/11ЕРИКЛАЗ ЭЛ ЕКТРО ТЕХН И Ч ЕСКИ Й.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/11ЕРИКЛАЗ ЭЛЕКТРОТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/11ЕРИКЛАЗ ЭЛЕКТРОТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/11ЕРИКЛАЗ ЭЛЕКТРОТЕХНИЧЕСКИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/11ЕРИКЛАЗ ЭЛЕКТРОТЕХНИЧЕСКИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/12730.1 —.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/12730.1 —.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. АППАРАТУРА, МАТЕРИАЛЫ, РЕАКТИВЫ И РАСТВОРЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. АППАРАТУРА, МАТЕРИАЛЫ, РЕАКТИВЫ И РАСТВОРЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. АППАРАТУРА, РЕАКТИВЫ И РАСТВОРЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. АППАРАТУРА, РЕАКТИВЫ И РАСТВОРЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. АППАРАТУРА, РЕАКТИВЫ И РАСТВОРЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. АППАРАТУРА, РЕАКТИВЫ И РАСТВОРЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. П РИ БО РЫ , ПОСУДА, РЕАКТИВЫ И РАСТВОРЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. П РИ БО РЫ , ПОСУДА, РЕАКТИВЫ И РАСТВОРЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. ПОСУДА, РЕАКТИВЫ И РАСТВОРЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2. ПОСУДА, РЕАКТИВЫ И РАСТВОРЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2.НЕЙТРОННО-АКТИВАЦИОННЫЙ МЕТОД ОПРЕДЕЛЕНИЯ КИСЛОРОДА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/2.НЕЙТРОННО-АКТИВАЦИОННЫЙ МЕТОД ОПРЕДЕЛЕНИЯ КИСЛОРОДА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/28687 —.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/28687 —.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/28738 —.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/28738 —.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/4 9 1 9 . 1 —.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/4 9 1 9 . 1 —.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/4517—.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/4517—.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/4919 . 2—.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/4919 . 2—.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/M КС 71.040.30.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/M КС 71.040.30.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/MKC 75.160.30.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/MKC 75.160.30.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/А М М И А КЖ И Д К И ЙТЕХ Н И Ч ЕС К И Й.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/А М М И А КЖ И Д К И ЙТЕХ Н И Ч ЕС К И Й.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/А М М И АКЖ И Д К И ЙТЕХН И Ч ЕСК И Й.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/А М М И АКЖ И Д К И ЙТЕХН И Ч ЕСК И Й.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЗОТНОКИСЛОГО КАЛЬЦИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЗОТНОКИСЛОГО КАЛЬЦИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЙ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЙ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЙ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЙ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЛЮМИНИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АНГИДРИД ФТАЛЕВЫЯ ТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АНГИДРИД ФТАЛЕВЫЯ ТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЦЕТИЛ ХЛОРИСТЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/АЦЕТИЛ ХЛОРИСТЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Б Р О Н ЗЫБ Е ЗО Л О В Я Н Н Ы Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Б Р О Н ЗЫБ Е ЗО Л О В Я Н Н Ы Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БАББИТЫ КАЛЬЦИЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БАББИТЫ КАЛЬЦИЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БАББИТЫ КАЛЬЦИЕВЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БАББИТЫ КАЛЬЦИЕВЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕНЗИНЫ АВТОМОБИЛЬНЫЕ И АВИАЦИОННЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕНЗИНЫ АВТОМОБИЛЬНЫЕ И АВИАЦИОННЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕНЗИНЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕНЗИНЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОН ЯЧЕИСТЫЙ . -.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОН ЯЧЕИСТЫЙ . -.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОН ЯЧЕИСТЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОН ЯЧЕИСТЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОН ЯЧЕИСТЫЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОН ЯЧЕИСТЫЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОНЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОНЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОНЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БЕТОНЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БИТУМЫ НЕФТЯНЫЕ РЕНТГЕНОФАЗОВЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ПАРАФИНОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БИТУМЫ НЕФТЯНЫЕ РЕНТГЕНОФАЗОВЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ПАРАФИНОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БИТУМЫ НЕФТЯНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БИТУМЫ НЕФТЯНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БИТУМЫ НЕФТЯНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БИТУМЫ НЕФТЯНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БОКСИТ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ БЕЗОЛОВЯННЫЕ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ЖАРОПРОЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ЖАРОПРОЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БРОНЗЫ ОЛОВЯННЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА И КАРТОН.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА И КАРТОН.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/БУМАГА_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВЕЩЕСТВА, МАССЫ ВУМАГИ И ВЛАГОИЗОЛИРУЮЩЕЙ СМЕСИ. ПРИХОДЯЩИХСЯ НА 1М г ВЗРЫВЧАТОГО ВЕЩЕСТВА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВЕЩЕСТВА, МАССЫ ВУМАГИ И ВЛАГОИЗОЛИРУЮЩЕЙ СМЕСИ. ПРИХОДЯЩИХСЯ НА 1М г ВЗРЫВЧАТОГО ВЕЩЕСТВА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИНА И ВИНОМАТЕРИАЛЫ, КОНЬЯКИ И КОНЬЯЧНЫЕ СПИРТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИНА И ВИНОМАТЕРИАЛЫ, КОНЬЯКИ И КОНЬЯЧНЫЕ СПИРТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИНА, ВИНОМАТЕРИАЛЫ, КОНЬЯКИ И КОНЬЯЧНЫЕ СПИРТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИНА, ВИНОМАТЕРИАЛЫ, КОНЬЯКИ И КОНЬЯЧНЫЕ СПИРТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВИСМУТ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОДА ПИТЬЕВАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОДА ПИТЬЕВАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОДА ПИТЬЕВАЯ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОДА ПИТЬЕВАЯ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОДА ПИТЬЕВАЯ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОДА ПИТЬЕВАЯ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОДЫ МИНЕРАЛЬНЫЕ ПИТЬЕВЫЕ ЛЕЧЕЕНЫЕ, ЛЕЧЕБНО-СТОЛОВЫЕ И ПРИРОДНЫЕ СТОЛОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОДЫ МИНЕРАЛЬНЫЕ ПИТЬЕВЫЕ ЛЕЧЕЕНЫЕ, ЛЕЧЕБНО-СТОЛОВЫЕ И ПРИРОДНЫЕ СТОЛОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОЛЬФРАМ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ВОЛЬФРАМ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Г О С Т КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Г О С Т КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗ ДЛЯ К О М М У Н А Л ЬНО-БЫ Т О В О ГОП О Т РЕ БЛ Е Н И Я.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗ ДЛЯ К О М М У Н А Л ЬНО-БЫ Т О В О ГОП О Т РЕ БЛ Е Н И Я.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗ СУХОЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗ СУХОЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗЫ ПРИРОДНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗЫ ПРИРОДНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗЫ УГЛЕВОДОРОДНЫЕ СЖИЖЕННЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗЫ УГЛЕВОДОРОДНЫЕ СЖИЖЕННЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗЫ УГЛЕВОДОРОДНЫЕ СЖИЖЕННЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЗЫ УГЛЕВОДОРОДНЫЕ СЖИЖЕННЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГАЛЛИЙ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГЛИНОЗЕМ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГЛИНОЗЕМ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГЛИНЫ ФОРМОВОЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГЛИНЫ ФОРМОВОЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГЛИНЫ ФОРМОВОЧНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГЛИНЫ ФОРМОВОЧНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГО С Т МРАМОР.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГО С Т МРАМОР.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_9.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРАФИТ_9.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРУНТЫ ТЕПЛИЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРУНТЫ ТЕПЛИЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРУНТЫ ТЕПЛИЧНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ГРУНТЫ ТЕПЛИЧНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ДОЛОМИТ ДЛЯ СТЕКОЛЬНОЙ ПРОМЫШЛЕННОСТИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ДОЛОМИТ ДЛЯ СТЕКОЛЬНОЙ ПРОМЫШЛЕННОСТИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ДОЛОМИТ ДЛЯ СТЕКОЛЬНОЙ ПРОМЫШЛЕННОСТИ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ДОЛОМИТ ДЛЯ СТЕКОЛЬНОЙ ПРОМЫШЛЕННОСТИ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ДРЕВЕСИНА СЛОИСТАЯ КЛЕЕНАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ДРЕВЕСИНА СЛОИСТАЯ КЛЕЕНАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Ж ЕЛАТИН ФОТОГРАФИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Ж ЕЛАТИН ФОТОГРАФИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЖМЫХИ, ШРОТЫ И ГОРЧИЧНЫЙ ПОРОШОК.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЖМЫХИ, ШРОТЫ И ГОРЧИЧНЫЙ ПОРОШОК.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЗЕРНО И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЗЕРНО И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЗЕРНО И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЗЕРНО И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЗОЛОТО.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЗОЛОТО.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЗОЛОТЫЕ СПЛАВЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЗОЛОТЫЕ СПЛАВЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/И ЗД ЕЛ И ЯО ГН ЕУПЮ РН Ы Е БАДДЕЛ ЕИТО-КОРУ НДО ВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/И ЗД ЕЛ И ЯО ГН ЕУПЮ РН Ы Е БАДДЕЛ ЕИТО-КОРУ НДО ВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/И НД И КАГОРОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/И НД И КАГОРОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/И ТЕРМОСТОЙКИЕ КЕРАМИЧЕСКИЕ 473.2—81.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/И ТЕРМОСТОЙКИЕ КЕРАМИЧЕСКИЕ 473.2—81.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗВЕСТЬ СТРОИТЕЛЬНАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗВЕСТЬ СТРОИТЕЛЬНАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ КОНДИТЕРСКИЕ АППАРАТУРА, МАТЕРИАЛЫ, РЕАКТИВЫ И ПИТАТЕЛЬНЫЕ СРЕДЫ ДЛЯ МИКРОБИОЛОГИЧЕСКИХ АНАЛИЗОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ КОНДИТЕРСКИЕ АППАРАТУРА, МАТЕРИАЛЫ, РЕАКТИВЫ И ПИТАТЕЛЬНЫЕ СРЕДЫ ДЛЯ МИКРОБИОЛОГИЧЕСКИХ АНАЛИЗОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ КОСМЕТИЧЕСКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ КОСМЕТИЧЕСКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ КОСМЕТИЧЕСКИЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ КОСМЕТИЧЕСКИЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГН ЕУПЮРН Ы Е БАДДЕЛЕИТО-КОРУНДОВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГН ЕУПЮРН Ы Е БАДДЕЛЕИТО-КОРУНДОВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУ НДОВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУ НДОВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУНДОВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУНДОВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПЮРН Ы Е БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПЮРН Ы Е БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПЮРНЫ Е БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ОГНЕУПЮРНЫ Е БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ХИМИЧЕСКИ СТОЙКИЕ Г О С Т И ТЕРМ ОСТОЙКИЕ КЕРАМИЧЕСКИЕ 4 7 3 .9 —81.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ХИМИЧЕСКИ СТОЙКИЕ Г О С Т И ТЕРМ ОСТОЙКИЕ КЕРАМИЧЕСКИЕ 4 7 3 .9 —81.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ХИМИЧЕСКИ СТОЙКИЕ ГО С Т И ТЕРМОСТОЙКИЕ КЕРАМИЧЕСКИЕ 4 7 3 .1 0 —81.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯ ХИМИЧЕСКИ СТОЙКИЕ ГО С Т И ТЕРМОСТОЙКИЕ КЕРАМИЧЕСКИЕ 4 7 3 .1 0 —81.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯПАРФЮМЕРНО-КОСМЕТИЧЕСКИЕ ГАЗОХРОМАТОГРАФИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ ЭТИЛОВОГО СПИРТА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИЗДЕЛИЯПАРФЮМЕРНО-КОСМЕТИЧЕСКИЕ ГАЗОХРОМАТОГРАФИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ ЭТИЛОВОГО СПИРТА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИНДИЙ ХИМИКО-СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ОЛОВА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИНДИЙ ХИМИКО-СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ОЛОВА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИНДИЙ ХИМИКО-СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ТАЛЛИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИНДИЙ ХИМИКО-СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ТАЛЛИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИОНИТЫ ПОДГОТОВКА К ИСПЫТАНИЮ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИОНИТЫ ПОДГОТОВКА К ИСПЫТАНИЮ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИОНИТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИОНИТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИОНИТЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИОНИТЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИОНИТЫ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИОНИТЫ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИРИДИЙ ГРАВИМЕТРИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ ПОТЕРИ МАССЫ ПРИ ПРОКАЛИВАНИИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ИРИДИЙ ГРАВИМЕТРИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ ПОТЕРИ МАССЫ ПРИ ПРОКАЛИВАНИИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/К О Н С Е Р В ЫИ П Р Е С Е Р В Ы И ЗР Ы Б ЫИ М О Р Е П Р О Д У К Т О В.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/К О Н С Е Р В ЫИ П Р Е С Е Р В Ы И ЗР Ы Б ЫИ М О Р Е П Р О Д У К Т О В.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМ ИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМ ИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАДМИЙ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАЛИЙ ЛИМОННОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАЛИЙ ЛИМОННОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_10.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_11.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_9.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_10.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_9.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАОЛИН ОБОГАЩЕННЫЙ_11.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАПРОЛАКТАМ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАПРОЛАКТАМ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАПРОЛАКТАМ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАПРОЛАКТАМ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАПРОЛАКТАМ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАПРОЛАКТАМ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАРБАМИД.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАРБАМИД.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАРБАМИД_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАРБАМИД_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАУЧУК СИНТЕТИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАУЧУК СИНТЕТИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАУЧУК СИНТЕТИЧЕСКИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАУЧУК СИНТЕТИЧЕСКИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАУЧУКИ СИНТЕТИЧЕСКИЕ СТЕРЕОРЕГУЛЯРНЫЕ БУТАДИЕНОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КАУЧУКИ СИНТЕТИЧЕСКИЕ СТЕРЕОРЕГУЛЯРНЫЕ БУТАДИЕНОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КИНОПЛЕНКА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КИНОПЛЕНКА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КИСЛОТА АЗОТНАЯ ТЕХНИЧЕСКАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КИСЛОТА АЗОТНАЯ ТЕХНИЧЕСКАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_10.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_11.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_12.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_13.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_14.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_15.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_9.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_10.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_11.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_12.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_13.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_14.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_9.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОБАЛЬТ_15.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОЖА_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОКСЫН Е Ф Т Я Н Ы ЕИ П ЕК О ВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОКСЫН Е Ф Т Я Н Ы ЕИ П ЕК О ВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОМБИКОРМ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОМБИКОРМ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОМБИКОРМ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОМБИКОРМ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОМБИКОРМА, КОМБИКОРМОВОЕ СЫРЬЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОМБИКОРМА, КОМБИКОРМОВОЕ СЫРЬЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОМБИКОРМА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОМБИКОРМА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНДИТЕРСКИЕ ИЗДЕЛИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНДИТЕРСКИЕ ИЗДЕЛИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНСЕРВЫ И ПРОДУКТЫ ИЗ РЫБЫ И НЕРЫБНЫХ ОБЪЕКТОВ ПРОМЫСЛА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНСЕРВЫ И ПРОДУКТЫ ИЗ РЫБЫ И НЕРЫБНЫХ ОБЪЕКТОВ ПРОМЫСЛА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНСЕРВЫ МОЛОЧНЫЕ ЙОДОМЕТРИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ САХАРОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНСЕРВЫ МОЛОЧНЫЕ ЙОДОМЕТРИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ САХАРОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНСЕРВЫ МОЛОЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНСЕРВЫ МОЛОЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВИСМУТОВЫЙ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВОЛЬФРАМОВЫЙ СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ЗАКИСИ МАРГАНЦА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВОЛЬФРАМОВЫЙ СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ЗАКИСИ МАРГАНЦА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВОЛЬФРАМОВЫЙ СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ОКИСИ КАЛЬЦИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ ВОЛЬФРАМОВЫЙ СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ОКИСИ КАЛЬЦИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ РУТИЛОВЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТ РУТИЛОВЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_10.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_9.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_9.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_10.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ ОЛОВЯННЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ ОЛОВЯННЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ ПИЩ ЕВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ ПИЩ ЕВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ ПИЩЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ ПИЩЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ РЕДКОМ ЕТЛЛЛИЧЕСК И Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОНЦЕНТРАТЫ РЕДКОМ ЕТЛЛЛИЧЕСК И Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА РАСТИТЕЛЬНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА РАСТИТЕЛЬНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА РАСТИТЕЛЬНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА РАСТИТЕЛЬНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА РАСТИТЕЛЬНЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА РАСТИТЕЛЬНЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА РАСТИТЕЛЬНЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА РАСТИТЕЛЬНЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА, КОМБИКОРМА, КОМБИКОРМОВОЕ СЫРЬЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КОРМА, КОМБИКОРМА, КОМБИКОРМОВОЕ СЫРЬЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРАСИТЕЛИ ДИСПЕРСНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРАСИТЕЛИ ДИСПЕРСНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРАСИТЕЛИ ОРГАНИЧЕСКИЕ И ПИГМЕНТЫ НЕОРГАНИЧЕСКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРАСИТЕЛИ ОРГАНИЧЕСКИЕ И ПИГМЕНТЫ НЕОРГАНИЧЕСКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРАСИТЕЛИ ОРГАНИЧЕСКИЕ И ПИГМЕНТЫ НЕОРГАНИЧЕСКИЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРАСИТЕЛИ ОРГАНИЧЕСКИЕ И ПИГМЕНТЫ НЕОРГАНИЧЕСКИЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРАСИТЕЛИ ОРГАНИЧЕСКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРАСИТЕЛИ ОРГАНИЧЕСКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРЕМНИИ КРИСТАЛЛИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРЕМНИИ КРИСТАЛЛИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРУПА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРУПА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРУПА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРУПА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРУПА_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРУПА_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРУПА_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/КРУПА_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЛАТЕКСЫ КАУЧУКОВЫЕ ОПРЕДЕЛЕНИЕ pH.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЛАТЕКСЫ КАУЧУКОВЫЕ ОПРЕДЕЛЕНИЕ pH.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЛИТИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЛИТИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/М ЕД Ь.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/М ЕД Ь.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/М РАМ О Р.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/М РАМ О Р.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И П РИСАДКИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И П РИСАДКИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И СМАЗКИ ПЛАСТИЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И СМАЗКИ ПЛАСТИЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И СМАЗКИ ЧАСОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И СМАЗКИ ЧАСОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И СМАЗКИ ЧАСОВЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И СМАЗКИ ЧАСОВЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И СМАЗКИ • МЕТОД ОПРЕДЕЛЕНИЯ ДАВЛЕНИЯ НАСЫЩЕННЫХ ПАРОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА И СМАЗКИ • МЕТОД ОПРЕДЕЛЕНИЯ ДАВЛЕНИЯ НАСЫЩЕННЫХ ПАРОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА МОТОРНЫЕ ОТРАБОТАННЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА МОТОРНЫЕ ОТРАБОТАННЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА МОТОРНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА МОТОРНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА МОТОРНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА МОТОРНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА Н Е Ф Т Я Н Ы Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА Н Е Ф Т Я Н Ы Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА Н ЕФ ТЯ Н Ы Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА Н ЕФ ТЯ Н Ы Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА НЕФТЯНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА НЕФТЯНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА НЕФТЯНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА НЕФТЯНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА РАСТИТЕЛЬНЫЕ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА СЕЛЕКТИВНОЙ ОЧИСТКИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА СЕЛЕКТИВНОЙ ОЧИСТКИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА СМАЗОЧНЫЕ СЕЛЕКТИВНОЙ ОЧИСТКИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА СМАЗОЧНЫЕ СЕЛЕКТИВНОЙ ОЧИСТКИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА СМАЗОЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА СМАЗОЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЧАСОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЧАСОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЭФИРНЫЕ, ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЭФИРНЫЕ, ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЭФИРНЫЕ, ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЭФИРНЫЕ, ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЭФИРНЫЕ. ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЭФИРНЫЕ. ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЭФИРНЫЕ. ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАСЛА ЭФИРНЫЕ. ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУ ПОРНЫ Е ЦИРКОНИЙСОДЕРЖАЩ ИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУ ПОРНЫ Е ЦИРКОНИЙСОДЕРЖАЩ ИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУПОРНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУПОРНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУПОРНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУПОРНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ЛАКОКРАСОЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ЛАКОКРАСОЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_10.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_11.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_12.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_13.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_14.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_15.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_16.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_17.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_9.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_10.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_11.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_12.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_13.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_14.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_15.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_16.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_9.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_17.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕДЬ ВЫСОКОЙ ЧИСТОТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕДЬ ВЫСОКОЙ ЧИСТОТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЛ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕТАНОЛ ЯД ТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕТАНОЛ ЯД ТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЕЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЛОКО.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЛОКО.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЛОКО_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЛОКО_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЛОКО_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЛОКО_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЧЕВИНА (КАРБАМИД) ТЕХНИЧЕСКАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЧЕВИНА (КАРБАМИД) ТЕХНИЧЕСКАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЧЕВИНА (КАРБАМИД)ТЕХНИЧЕСКАЯ-.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МОЧЕВИНА (КАРБАМИД)ТЕХНИЧЕСКАЯ-.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МРАМОР.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МРАМОР.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МРАМОР_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МРАМОР_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА И ОТРУБИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА И ОТРУБИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА И ОТРУБИ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА И ОТРУБИ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА И ОТРУБИ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА И ОТРУБИ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА КУКУРУЗНАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА КУКУРУЗНАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МУКА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЯСО КРОЛИКОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/МЯСО КРОЛИКОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФ ТЕП РО Д У К ТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФ ТЕП РО Д У К ТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФ ТЕП РО Д У К ТЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФ ТЕП РО Д У К ТЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФ ТЕП РО Д У К ТЫ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФ ТЕП РО Д У К ТЫ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФТЕ11 РОД У КТ Ы ОТРАБОТАН Н Ы Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФТЕ11 РОД У КТ Ы ОТРАБОТАН Н Ы Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФТЕГI РОДУ К ГЫ СВЕТЯ Ы Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФТЕГI РОДУ К ГЫ СВЕТЯ Ы Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФТЕП РОД У КТ Ы ОТРАБОТАН Н Ы Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФТЕП РОД У КТ Ы ОТРАБОТАН Н Ы Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФТЕП РОДУКТЫ ОТРАБОТАН Н Ы Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/Н ЕФТЕП РОДУКТЫ ОТРАБОТАН Н Ы Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НАПИТКИ БЕЗАЛКОГОЛЬНЫЕ И КВАСЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НАПИТКИ БЕЗАЛКОГОЛЬНЫЕ И КВАСЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕ11 РОДУКТЫ СВЕТЛЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕ11 РОДУКТЫ СВЕТЛЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ ОТРАБОТАНН ЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ ОТРАБОТАНН ЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ СВЕТЛЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ СВЕТЛЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЕПРОДУКТЫ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ И НЕФТЕПРОДУКТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ И НЕФТЕПРОДУКТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ И НЕФТЕПРОДУКТЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ И НЕФТЕПРОДУКТЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ И НЕФТЕПРОДУКТЫ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ И НЕФТЕПРОДУКТЫ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ И НЕФТЕПРОДУКТЫ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ И НЕФТЕПРОДУКТЫ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НЕФТЬ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИКЕЛЬ, СПЛАВЫ НИКЕЛЕВЫЕ ИМЕДНО-НИКЕЛЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИКЕЛЬ, СПЛАВЫ НИКЕЛЕВЫЕ ИМЕДНО-НИКЕЛЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИОБИИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИОБИИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИОБИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИОБИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИТРОАМИНОВ (ГЕКСОГЕНА).txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИТРОАМИНОВ (ГЕКСОГЕНА).txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИТРОЭФИРОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/НИТРОЭФИРОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/О БЩ И Е МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/О БЩ И Е МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/О БЩ И Е МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/О БЩ И Е МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОБЩИЕ МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОБЩИЕ МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОБЩИЕ МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОБЩИЕ МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОКП 17 2532.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОКП 17 2532.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОКП 19 61C0.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОКП 19 61C0.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОПРЕДЕЛЕНИЯ ПРИМ ЕСЕЙ ХИМИЧЕСКИХ ЭЛЕМЕНТОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОПРЕДЕЛЕНИЯ ПРИМ ЕСЕЙ ХИМИЧЕСКИХ ЭЛЕМЕНТОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОХРАНА ПРИРОДЫ АТМОСФЕРА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ОХРАНА ПРИРОДЫ АТМОСФЕРА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/П РО ДУ К ТЫХ И М И Ч Е С К И ЕО РГА Н И Ч Е С К И Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/П РО ДУ К ТЫХ И М И Ч Е С К И ЕО РГА Н И Ч Е С К И Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПАРАФИНЫ НЕФТЯНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПАРАФИНЫ НЕФТЯНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЛОДЫ ЭФИРНОМАСЛИЧНЫХ КУЛЬТУР ПРОМЫШЛЕННОЕ СЫРЬЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПЛОДЫ ЭФИРНОМАСЛИЧНЫХ КУЛЬТУР ПРОМЫШЛЕННОЕ СЫРЬЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПОДСОЛНЕЧНИК.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПОДСОЛНЕЧНИК.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПОРОХА ДЫМНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПОРОХА ДЫМНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПОРОШОК ЖЕЛЕЗНЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПОРОШОК ЖЕЛЕЗНЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПОРОШОК ЖЕЛЕЗНЫЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПОРОШОК ЖЕЛЕЗНЫЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРЕМИКСЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРЕМИКСЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРИПОИОЛОВЯННО-СВИНЦОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРИПОИОЛОВЯННО-СВИНЦОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРИСАДКИ И МАСЛА С ПРИСАДКАМИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРИСАДКИ И МАСЛА С ПРИСАДКАМИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ И НАПИТКИ ПИЩЕВЫЕ И ВКУСОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ И НАПИТКИ ПИЩЕВЫЕ И ВКУСОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ КРЕМНИ ЙОРГАНИЧЕС КИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ КРЕМНИ ЙОРГАНИЧЕС КИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ КРЕМНИЙОРГАНИЧЕСКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ КРЕМНИЙОРГАНИЧЕСКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ КРЕМНИЙОРГАНИЧЕСКМЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ КРЕМНИЙОРГАНИЧЕСКМЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ КРЕМНИЯОРГАНИЧЕСКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ КРЕМНИЯОРГАНИЧЕСКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ЛЕСОХИМИЧЕСКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ЛЕСОХИМИЧЕСКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ПЕРЕРАБОТКИ ПЛОДОВ И ОВОЩЕЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ПЕРЕРАБОТКИ ПЛОДОВ И ОВОЩЕЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ПИЩЕВЫЕ И ВКУСОВЫЕ ПОДГОТОВКА ПРОБ ДЛЯ МИКРОБИОЛОГИЧЕСКИХ АНАЛИЗОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ПИЩЕВЫЕ И ВКУСОВЫЕ ПОДГОТОВКА ПРОБ ДЛЯ МИКРОБИОЛОГИЧЕСКИХ АНАЛИЗОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ПИЩЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ПИЩЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ПИЩЕВЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ПИЩЕВЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ФЕНОЛЬНЫЕ КАМЕННОУГОЛЬНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ФЕНОЛЬНЫЕ КАМЕННОУГОЛЬНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ЖИДКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ЖИДКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РАСТВОРОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РАСТВОРОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ #% ГИ Д РО КСИ Л АМ И НСЕРНОКИСЛЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ #% ГИ Д РО КСИ Л АМ И НСЕРНОКИСЛЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ )-ГЛЮКОЗА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ )-ГЛЮКОЗА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ 1,4-ДИОКСАН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ 1,4-ДИОКСАН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ^-ДИМ ЕТИЛАНИЛИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ^-ДИМ ЕТИЛАНИЛИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЛЮМИНИЙ АЗОТНО-КИСЛЫЙ 9-ВОДНЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЛЮМИНИЙ АЗОТНО-КИСЛЫЙ 9-ВОДНЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЛЮМИНИЙ СЕРНОКИСЛЫЙ 18-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЛЮМИНИЙ СЕРНОКИСЛЫЙ 18-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЛЮМИНИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЛЮМИНИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММИАК ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММИАК ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ДВУХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ДВУХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ МОЛИБДЕНОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ МОЛИБДЕНОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ НАДСЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ НАДСЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ УКСУСНОКИСЛЫЙ Т Е Х Н И Ч Е С К И ЕУСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ УКСУСНОКИСЛЫЙ Т Е Х Н И Ч Е С К И ЕУСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ФОСФОРНОКИСЛЫЙ 3-ВОД НЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ФОСФОРНОКИСЛЫЙ 3-ВОД НЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ФТОРИСТЫЙ кислый ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ФТОРИСТЫЙ кислый ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ЩАВЕЛЕВОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙ ЩАВЕЛЕВОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙВАНАДИЕВО-КИСЛЫЙ МЕТА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙВАНАДИЕВО-КИСЛЫЙ МЕТА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙФОСФОРНО-КИСЛЫЙ ОДНОЗАМЕПДЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АММОНИЙФОСФОРНО-КИСЛЫЙ ОДНОЗАМЕПДЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АНГИДРИД ФТАЛЕВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АНГИДРИД ФТАЛЕВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АНИЛИН ГИДРОХЛОРИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АНИЛИН ГИДРОХЛОРИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АНИЛИН СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АНИЛИН СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АНИЛИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АНИЛИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЦЕТИЛАЦЕТОН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЦЕТИЛАЦЕТОН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЦЕТОН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ АЦЕТОН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ Б Р О М ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ Б Р О М ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ Б У Т А Н ОЛ-1 ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ Б У Т А Н ОЛ-1 ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ ХЛОРИД 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЙ ХЛОРИД 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЯ ГИДРООКИСЬ 8-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БАРИЯ ГИДРООКИСЬ 8-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БЕНЗОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ БЕНЗОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ВИСМУТ (III) АЗОТНОКИСЛЫЙ 5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ВИСМУТ (III) АЗОТНОКИСЛЫЙ 5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ВИСМУТА (III) ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ВИСМУТА (III) ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ВОДОРОДА ПЕРОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ВОДОРОДА ПЕРОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ГИДРАЗИН СЕРНОКИСЛЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ГИДРАЗИН СЕРНОКИСЛЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ГЛИЦЕРИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ГЛИЦЕРИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ДИМЕТИЛГЛИОКСИМ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ДИМЕТИЛГЛИОКСИМ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ДИМЕТИЛФОРМАМИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ДИМЕТИЛФОРМАМИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ Ж ЕЛЕЗО (III)СЕРНО-КИСЛОЕ 9-ВОДНОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ Ж ЕЛЕЗО (III)СЕРНО-КИСЛОЕ 9-ВОДНОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЖЕЛЕЗО (II) СЕРНО КИСЛОЕ 7-ВОДНОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЖЕЛЕЗО (II) СЕРНО КИСЛОЕ 7-ВОДНОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЖЕЛЕЗО (III) ХЛОРИД 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЖЕЛЕЗО (III) ХЛОРИД 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА КОЛОМЕТРИЧЕСКИЕ МЕТОДЫ ОПРЕДЕЛЕНИЯ СОДЕРЖАНИЯ ПРИМЕСИ ЖЕЛЕЗА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА КОЛОМЕТРИЧЕСКИЕ МЕТОДЫ ОПРЕДЕЛЕНИЯ СОДЕРЖАНИЯ ПРИМЕСИ ЖЕЛЕЗА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА КОМПЛЕКСОНОМЕТРИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА КОМПЛЕКСОНОМЕТРИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ К А Л И ЙБ Р О М Н О В А ТО-К И С Л Ы Й ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ К А Л И ЙБ Р О М Н О В А ТО-К И С Л Ы Й ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ АЗОТНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ АЗОТНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ ЙОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ ЙОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ ХЛОРИСТЫЙ 2,5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЙ ХЛОРИСТЫЙ 2,5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЯ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАДМИЯ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ АЗОТИСТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ АЗОТИСТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ДВУХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ДВУХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ДИЦИАНОАУРАТ (I) ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ДИЦИАНОАУРАТ (I) ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЖЕЛЕЗИСТОСИНЕРОДИСТЫЙ 3-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЖЕЛЕЗИСТОСИНЕРОДИСТЫЙ 3-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЖЕЛЕЗОСИНЕРОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЖЕЛЕЗОСИНЕРОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЙОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЙОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЙОДНОВАТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЙОДНОВАТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ МАРГАНЦОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ МАРГАНЦОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ НАДСЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ НАДСЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ СЕРНОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ СЕРНОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 3-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 3-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФТОРИСТЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФТОРИСТЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФТОРИСТЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ФТОРИСТЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЩАВЕЛЕВОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ ЩАВЕЛЕВОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ-НАТРИЙ ВИННОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙ-НАТРИЙ ВИННОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙУГЛЕКИСЛЫЙ- НАТРИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙУГЛЕКИСЛЫЙ- НАТРИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙУКСУСНО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙУКСУСНО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙХРОМОВО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЙХРОМОВО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИИ УКСУСНОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИИ УКСУСНОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЙ АЗОТНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЙ АЗОТНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЙФОСФОРНО-КИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЙФОСФОРНО-КИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЯ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАЛЬЦИЯ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАРБАМИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КАРБАМИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КВАСЦЫ АЛЮМОАММОНИЙНЫЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КВАСЦЫ АЛЮМОАММОНИЙНЫЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КВАСЦЫ ХРОМОКАЛИЕВЫЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КВАСЦЫ ХРОМОКАЛИЕВЫЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА АЗОТНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА АЗОТНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА АМИНОУКСУСНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА АМИНОУКСУСНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА БЕНЗОЙНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА БЕНЗОЙНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА БОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА БОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА БРОМ ИСТОВОДОРОДНАЯ ТЕХ Н И Ч ЕС КИ Е УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА БРОМ ИСТОВОДОРОДНАЯ ТЕХ Н И Ч ЕС КИ Е УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ЙОДИСТОВОДОРОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ЙОДИСТОВОДОРОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА КРЕМНЕВАЯ ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА КРЕМНЕВАЯ ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ЛИМОННАЯ МОНОГИДРАТ И БЕЗВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ЛИМОННАЯ МОНОГИДРАТ И БЕЗВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА МАЛЕИНОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА МАЛЕИНОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА МЕТАФОСФОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА МЕТАФОСФОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА МУРАВЬИНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА МУРАВЬИНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ОРТОФОСФОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ОРТОФОСФОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СЕРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СЕРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СОЛЯНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СОЛЯНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СТЕАРИНОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СТЕАРИНОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СУЛЬФАНИЛОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СУЛЬФАНИЛОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СУЛЬФОСАЛИЦИЛОВАЯ 2-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА СУЛЬФОСАЛИЦИЛОВАЯ 2-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА УКСУСНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА УКСУСНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ФТАЛЕВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ФТАЛЕВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ФТОРИСТОВОДОРОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ФТОРИСТОВОДОРОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ЯНТАРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КИСЛОТА ЯНТАРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ (II) АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ (II) АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ (II) УКСУСНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ (II) УКСУСНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ (II)СЕРНО-КИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ (II)СЕРНО-КИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ (И, III) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ (И, III) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КОБАЛЬТ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КРАХМАЛ РАСТВОРИМЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КРАХМАЛ РАСТВОРИМЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КРЕМНИЙ (IV) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ КРЕМНИЙ (IV) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ Л-ФЕНИЛЕНДИАМИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ Л-ФЕНИЛЕНДИАМИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ СЕРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ СЕРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ УГЛЕКИСЛЫЙ ОСНОВНОЙ водный ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ УГЛЕКИСЛЫЙ ОСНОВНОЙ водный ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАГНИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАРГАНЕЦ (II) УГЛЕКИСЛЫЙ ОСНОВ­ НОЙ, ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАРГАНЕЦ (II) УГЛЕКИСЛЫЙ ОСНОВ­ НОЙ, ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАРГАНЕЦ (II) УКСУСНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАРГАНЕЦ (II) УКСУСНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАРГАНЕЦ (II) ХЛОРИСТЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАРГАНЕЦ (II) ХЛОРИСТЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАРГАНЦА (IV) ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МАРГАНЦА (IV) ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ (I) ХЛОРИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ (I) ХЛОРИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ (II) СЕРНОКИСЛАЯ 5-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ (II) СЕРНОКИСЛАЯ 5-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ (II) УГЛЕКИСЛАЯ ОСНОВНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ (II) УГЛЕКИСЛАЯ ОСНОВНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ (II)УКСУСНО-КИСЛАЯ I-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ (II)УКСУСНО-КИСЛАЯ I-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ ДВУХЛОРИСТАЯ 2-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕДЬ ДВУХЛОРИСТАЯ 2-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ВОЛЬФРАМОВОКИСЛЫЙ 2-ВОД НЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ВОЛЬФРАМОВОКИСЛЫЙ 2-ВОД НЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ДВУХРОМОВОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ДВУХРОМОВОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ДИФОСФАТЮ-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ДИФОСФАТЮ-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ЙОДИСТЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ЙОДИСТЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ЛИМОННОКИСЛЫЙ 5,5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ЛИМОННОКИСЛЫЙ 5,5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ МОЛИБДЕНОВОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ МОЛИБДЕНОВОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНИСТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНИСТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНИСТЫЙ 9-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНИСТЫЙ 9-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНОВАТИСТОКИСЛЫЙ (НАТРИЯ ТИОСУЛЬФАТ) 5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНОВАТИСТОКИСЛЫЙ (НАТРИЯ ТИОСУЛЬФАТ) 5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ТЕТРАБОРНОКИСЛЫЙ 10-ВОДНЫЙ ТЕХН И ЧЕСКИ Е УСЛО ВИ Я.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ТЕТРАБОРНОКИСЛЫЙ 10-ВОДНЫЙ ТЕХН И ЧЕСКИ Е УСЛО ВИ Я.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ УГЛЕКИСЛЫЙ 10-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ УГЛЕКИСЛЫЙ 10-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ УКСУСНОКИСЛЫЙ з -в о д н ы й ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ УКСУСНОКИСЛЫЙ з -в о д н ы й ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ФОСФОРНОКИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ФОСФОРНОКИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ-АММОНИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 4-ВОДНЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙ-АММОНИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 4-ВОДНЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙАЗОТИСТО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙАЗОТИСТО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙФОСФОРНО-КИСЛЫЙ 12-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙФОСФОРНО-КИСЛЫЙ 12-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙФОСФОРНО-КИСЛЫЙ ДВУЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙФОСФОРНО-КИСЛЫЙ ДВУЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙЩАВЕЛЕВО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЙЩАВЕЛЕВО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЯ N, N-ДИЭТИЛДИТИОКАРБАМАТ 3-ВОДНЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЯ N, N-ДИЭТИЛДИТИОКАРБАМАТ 3-ВОДНЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЯ СУЛЬФАТЮ-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НАТРИЯ СУЛЬФАТЮ-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЬ (II) АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЬ (II) АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЬ (II) СЕРНОКИСЛЫЙ 7-ВОДНЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЬ (II) СЕРНОКИСЛЫЙ 7-ВОДНЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЬ (II) УГЛЕКИСЛЫЙ ОСНОВНОЙ водный ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЬ (II) УГЛЕКИСЛЫЙ ОСНОВНОЙ водный ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЬ (II) ХЛОРИД 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЬ (II) ХЛОРИД 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЯ ОКИСЬ ЧЕРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ НИКЕЛЯ ОКИСЬ ЧЕРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ОЛОВО (IV) о к с и д ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ОЛОВО (IV) о к с и д ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ОПРЕДЕЛЕНИЕ НЕЛЕТУЧЕГО ОСТАТКА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ОПРЕДЕЛЕНИЕ НЕЛЕТУЧЕГО ОСТАТКА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ОПРЕДЕЛЕНИЕ ОСТАТКА ПОСЛЕ ПРОКАЛИВАНИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ОПРЕДЕЛЕНИЕ ОСТАТКА ПОСЛЕ ПРОКАЛИВАНИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ПИРИДИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ПИРИДИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ РТУТИ ОКИСЬ ЖЕЛТАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ РТУТИ ОКИСЬ ЖЕЛТАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ РТУТЬ (II) АЗОТНОКИСЛАЯ 1-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ РТУТЬ (II) АЗОТНОКИСЛАЯ 1-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ САХАРОЗА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ САХАРОЗА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) УГЛЕКИСЛЫЙ ОСНОВНОЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) УГЛЕКИСЛЫЙ ОСНОВНОЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) УКСУСНОКИСЛЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СВИНЕЦ (II) УКСУСНОКИСЛЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СЕМИКАРБАЗИД ГИДРОХЛОРИД.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СЕМИКАРБАЗИД ГИДРОХЛОРИД.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СЕРЕБРО АЗОТНОКИСЛОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СЕРЕБРО АЗОТНОКИСЛОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СОЕДИНЕНИЯ ЦИНКА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СОЕДИНЕНИЯ ЦИНКА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СОЛЬ ДИНАТРИЕВАЯ ЭТИЛЕНДИАМИН-N, N, N', N - ТЕТРАУКСУСНОЙ КИСЛОТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СОЛЬ ДИНАТРИЕВАЯ ЭТИЛЕНДИАМИН-N, N, N', N - ТЕТРАУКСУСНОЙ КИСЛОТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СОЛЬ ЗАКИСИ ЖЕЛЕЗА И АММОНИЯ ДВОЙНАЯ СЕРНОКИСЛАЯ (СОЛЬ МОРА) ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СОЛЬ ЗАКИСИ ЖЕЛЕЗА И АММОНИЯ ДВОЙНАЯ СЕРНОКИСЛАЯ (СОЛЬ МОРА) ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СПИРТ ИЗОАМИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СПИРТ ИЗОАМИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СТРОНЦИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СТРОНЦИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СТРОНЦИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ СТРОНЦИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ТИОМОЧЕВИНА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ТИОМОЧЕВИНА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ТОЛУОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ТОЛУОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ТРИБРОММЕТАН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ТРИБРОММЕТАН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ УГЛЕРОД ЧЕТЫРЕХХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ УГЛЕРОД ЧЕТЫРЕХХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ФЕНИЛГИДРАЗИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ФЕНИЛГИДРАЗИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ФУРФУРОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ФУРФУРОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ХРОМ (III) АЗОТНОКИСЛЫЙ 9-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ХРОМ (III) АЗОТНОКИСЛЫЙ 9-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ХРОМ (III) СЕРНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ХРОМ (III) СЕРНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ХРОМА (VI) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ХРОМА (VI) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНК АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНК АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНК СЕРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНК СЕРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНК УКСУСНОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНК УКСУСНОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНК ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНК ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНКА ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ ЦИНКА ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. АНГИДРИД ^ УКСУСНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. АНГИДРИД ^ УКСУСНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. ГИДРАЗИН СОЛЯНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. ГИДРАЗИН СОЛЯНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. КАЛИЙ ЙОДНОВАТОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. КАЛИЙ ЙОДНОВАТОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. КОБАЛЬТ УГЛЕКИСЛЫЙ ОСНОВНОЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. КОБАЛЬТ УГЛЕКИСЛЫЙ ОСНОВНОЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. НАТРИЙФОСФОРНО-КИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 12-ВОДНЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. НАТРИЙФОСФОРНО-КИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 12-ВОДНЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. СПИРТ БЕНЗИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ. СПИРТ БЕНЗИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_10.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_11.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_12.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_13.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_14.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_15.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_16.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_17.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_9.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_18.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_10.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_19.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_11.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_12.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_20.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_13.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_21.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_14.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_22.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_15.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_23.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_16.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_24.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_17.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_25.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_18.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_26.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_19.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_27.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_20.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_28.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_21.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_29.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_22.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_23.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_30.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_24.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_31.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_25.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_32.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_26.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_33.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_27.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_34.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_28.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_35.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_29.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_36.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_30.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_37.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_31.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_38.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_32.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_39.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_33.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_34.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_40.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_35.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_41.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_36.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_37.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_38.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_39.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_40.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_9.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕАКТИВЫ_41.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕЗИНЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РЕЗИНЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РИС И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РИС И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РИС.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РИС.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РИС_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РИС_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РТУТЬ 1) АЗОТНОКИСЛАЯ 2-ВОДНАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РТУТЬ 1) АЗОТНОКИСЛАЯ 2-ВОДНАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ МАРГАНЦЕВЫЕ И КОНЦЕНТРАТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ МАРГАНЦЕВЫЕ И КОНЦЕНТРАТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ТИТАНОМАГНЕТИТОВЫЕ. КОНЦЕНТРАТЫ. АГЛОМЕРАТЫ И ОКАТЫШИ ЖЕЛЕЗОВАНАДИЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ТИТАНОМАГНЕТИТОВЫЕ. КОНЦЕНТРАТЫ. АГЛОМЕРАТЫ И ОКАТЫШИ ЖЕЛЕЗОВАНАДИЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ХРОМОВЫЕ И КОНЦЕНПРЛТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ХРОМОВЫЕ И КОНЦЕНПРЛТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУТЕНИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/РУТЕНИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/С И Л УМ И НВ Ч УШ КА Х.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/С И Л УМ И НВ Ч УШ КА Х.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/С О К) 3 А С С Р РЕАКТИВЫ АММОНИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/С О К) 3 А С С Р РЕАКТИВЫ АММОНИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/С П И РТЭТИЛОВЫ Й ТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/С П И РТЭТИЛОВЫ Й ТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/САХАР.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/САХАР.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/САХАР_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/САХАР_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СВИНЕЦ ВЫСОКОЙ ЧИСТОТЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СВИНЕЦ ВЫСОКОЙ ЧИСТОТЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СВИНЕЦ ВЫСОКОЙ ЧИСТОТЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СВИНЕЦ ВЫСОКОЙ ЧИСТОТЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СВИНЕЦ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СВИНЕЦ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЕЛЕН ТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЕЛЕН ТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЕМЕНА МАСЛИЧНЫЕ 10856-64.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЕМЕНА МАСЛИЧНЫЕ 10856-64.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЕМЕНА СЕЛЬСКОХОЗЯЙСТВЕННЫХ КУЛЬТУР.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЕМЕНА СЕЛЬСКОХОЗЯЙСТВЕННЫХ КУЛЬТУР.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЕМЕНА ХЛОПЧАТНИКА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЕМЕНА ХЛОПЧАТНИКА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СИЛИКОКАЛЬЦИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СИЛИКОКАЛЬЦИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СИЛЙКОКАЛЬЦИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СИЛЙКОКАЛЬЦИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СИЛУМИН В ЧУШКАХ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СИЛУМИН В ЧУШКАХ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СИЛУМИН В ЧУШКАХ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СИЛУМИН В ЧУШКАХ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМ АЗКИ ПЛА СТИ ЧНЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМ АЗКИ ПЛА СТИ ЧНЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ 11ЛАСТИЧ НЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ 11ЛАСТИЧ НЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМАЗКИ ПЛАСТИЧНЫЕ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМЕСИ ФОРМОВОЧНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМЕСИ ФОРМОВОЧНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМОЛЫ ФЕНОЛО-ФОРМАЛЬДЕГИДНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМОЛЫ ФЕНОЛО-ФОРМАЛЬДЕГИДНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМОЛЫ ЭПОКСИДНЫЕ ДЛЯ САМОЗАТУХАЮЩИХ СЛОИСТЫХ ПЛАСТИКОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМОЛЫ ЭПОКСИДНЫЕ ДЛЯ САМОЗАТУХАЮЩИХ СЛОИСТЫХ ПЛАСТИКОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМОЛЫ ЭПОКСИДНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СМОЛЫ ЭПОКСИДНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СОДЕРЖАНИЯ ПАРАФИНА В ДИНАФТАЛИТЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СОДЕРЖАНИЯ ПАРАФИНА В ДИНАФТАЛИТЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СОДЕРЖАНИЯ ХЛОРИСТЫХ СОЛЕЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СОДЕРЖАНИЯ ХЛОРИСТЫХ СОЛЕЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СОЛИ КАРБОКСИМЕТИЛЦЕЛЛЮЛОЗЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СОЛИ КАРБОКСИМЕТИЛЦЕЛЛЮЛОЗЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СОЮЗ А С С Р Р Е А К Т И В Ы КИСЛОТА ВИННАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СОЮЗ А С С Р Р Е А К Т И В Ы КИСЛОТА ВИННАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЕРМА БЫКОВ НЕРАЗБАВЛЕННАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЕРМА БЫКОВ НЕРАЗБАВЛЕННАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВТИТАН-НИКЕЛЬ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВТИТАН-НИКЕЛЬ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕЙНЫЕ И ДЕФОРМИРУЕМЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕЙНЫЕ И ДЕФОРМИРУЕМЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕЙНЫЕ И ДЕФОРМИРУЕМЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕЙНЫЕ И ДЕФОРМИРУЕМЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ И ЛИГАТУРЫ НА ОСНОВЕ ВАНАДИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ И ЛИГАТУРЫ НА ОСНОВЕ ВАНАДИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ И ЛИГАТУРЫ РЕДКИХ МЕТАЛЛОВ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ И ЛИГАТУРЫ РЕДКИХ МЕТАЛЛОВ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_10.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_11.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_12.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_13.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_14.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_15.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_16.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_17.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_9.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_18.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_10.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_11.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_12.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_13.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_14.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_15.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_16.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_17.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_9.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МАГНИЕВЫЕ_18.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МЕДНО-ЦИНКОВЫ Е.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ МЕДНО-ЦИНКОВЫ Е.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ТИТАНОВЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫ ЦИНКОВЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫЗОЛОТО-ПЛАТИНОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫЗОЛОТО-ПЛАТИНОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫМЕДНО-ЦИНКОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫМЕДНО-ЦИНКОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫПАЛЛАДИЕВО-ИРИДИЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫПАЛЛАДИЕВО-ИРИДИЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫПЛАТИНО-ИРИДИЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫПЛАТИНО-ИРИДИЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫПЛАТИНО-МЕДНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫПЛАТИНО-МЕДНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫПЛАТИНО-ПАЛЛАДИЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫПЛАТИНО-ПАЛЛАДИЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫСВИНЦОВО-СУРЬМЯНИСТЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫСВИНЦОВО-СУРЬМЯНИСТЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫСВИНЦОВО-СУРЬМЯНИСТЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫСВИНЦОВО-СУРЬМЯНИСТЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫСЕРЕБРЯНО-ПЛАТИНОВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СПЛАВЫСЕРЕБРЯНО-ПЛАТИНОВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СРЕДСТВА ЗАШ ИТЫ РУК.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СРЕДСТВА ЗАШ ИТЫ РУК.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СРЕДСТВА МОЮЩИЕ СИНТЕТИЧЕСКИЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СРЕДСТВА МОЮЩИЕ СИНТЕТИЧЕСКИЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СТАЛЬ УГЛЕРОДИСТАЯ И ЧУГУН НЕЛЕГИРОВАННЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СТАЛЬ УГЛЕРОДИСТАЯ И ЧУГУН НЕЛЕГИРОВАННЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СУРЬМА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СУРЬМА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СУРЬМА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СУРЬМА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СУРЬМА_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СУРЬМА_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЫРЬЕ И ПРОДУКТЫ ПИЩЕВЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/СЫРЬЕ И ПРОДУКТЫ ПИЩЕВЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЛИЙ ОБЩ ИЕ ТРЕБОВАНИЯ К МЕТОДАМ АНАЛИЗА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЛИЙ ОБЩ ИЕ ТРЕБОВАНИЯ К МЕТОДАМ АНАЛИЗА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_10.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_5.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_5.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_6.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_6.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_7.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_7.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_8.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_8.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_9.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_9.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_10.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАРА СТЕКЛЯННАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТАРА СТЕКЛЯННАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТЕЛЛУР ТЕХНИЧЕСКИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТЕЛЛУР ТЕХНИЧЕСКИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТЕЛЛУР ТЕХНИЧЕСКИЙ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТЕЛЛУР ТЕХНИЧЕСКИЙ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТИТАН ГУБЧАТЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТИТАН ГУБЧАТЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТКАНИ С ПЛАСТМАССОВЫМ ПОКРЫТИЕМ ПОЛИВИНИЛХЛОРИДНОЕ ПОКРЫТИЕ ЭКСПРЕСС-МЕТОД ОПРЕДЕЛЕНИЯ СТЕПЕНИ ГОМОГЕНИЗАЦИИ (ЖЕЛИРОВАНИЯ).txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТКАНИ С ПЛАСТМАССОВЫМ ПОКРЫТИЕМ ПОЛИВИНИЛХЛОРИДНОЕ ПОКРЫТИЕ ЭКСПРЕСС-МЕТОД ОПРЕДЕЛЕНИЯ СТЕПЕНИ ГОМОГЕНИЗАЦИИ (ЖЕЛИРОВАНИЯ).txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОВАРЫ БЫТОВОЙ ХИМИИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОВАРЫ БЫТОВОЙ ХИМИИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОПЛИВО ДЛЯ ДВИГАТЕЛЕЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОПЛИВО ДЛЯ ДВИГАТЕЛЕЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОПЛИВО ТВЕРДОЕ МИНЕРАЛЬНОЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОПЛИВО ТВЕРДОЕ МИНЕРАЛЬНОЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕРОД ТЕХНИЧЕСКИЙ Д Л ЯПРОИЗВОДСТВА РЕЗИНЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕРОД ТЕХНИЧЕСКИЙ Д Л ЯПРОИЗВОДСТВА РЕЗИНЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕРОД ТЕХНИЧЕСКИЙ ДЛЯ ПРОИЗВОДСТВА РЕЗИНЫ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕРОД ТЕХНИЧЕСКИЙ ДЛЯ ПРОИЗВОДСТВА РЕЗИНЫ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕРОД ТЕХНИЧЕСКИЙ ДЛЯ ПРОИЗВОДСТВА РЕЗИНЫ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛЕРОД ТЕХНИЧЕСКИЙ ДЛЯ ПРОИЗВОДСТВА РЕЗИНЫ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛИ КАМЕННЫЕ ПЕТРОГРАФИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ СТЕПЕНИ ОБОГАТИМОСТИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УГЛИ КАМЕННЫЕ ПЕТРОГРАФИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ СТЕПЕНИ ОБОГАТИМОСТИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УСТАНОВКИ Д МСТИЛ Л Я ЦП О Н Н Ы Е ОНРЕСНИТЕЛЬНЫЕ СТАДИОНАРНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УСТАНОВКИ Д МСТИЛ Л Я ЦП О Н Н Ы Е ОНРЕСНИТЕЛЬНЫЕ СТАДИОНАРНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УСТАНОВКИ ДИСТИЛЛЯЦИОННЬПЕ ОНРЕСН И ТЕЛЬН Ы Е СТАДИОНАРНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/УСТАНОВКИ ДИСТИЛЛЯЦИОННЬПЕ ОНРЕСН И ТЕЛЬН Ы Е СТАДИОНАРНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОВАНАДИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОВАНАДИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОВАНАДИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОВАНАДИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОВАНАДИЯ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОВАНАДИЯ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОНИОБИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОНИОБИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОТИТАН.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЕРРОТИТАН.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЛЮСЫ СВАРОЧНЫЕ ПЛАВЛЕНЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФЛЮСЫ СВАРОЧНЫЕ ПЛАВЛЕНЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФОСФОР И НЕОРГАНИЧЕСКИЕ СОЕДИНЕНИЯ ФОСФОРА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФОСФОР И НЕОРГАНИЧЕСКИЕ СОЕДИНЕНИЯ ФОСФОРА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФОСФОР И НЕОРГАНИЧЕСКИЕ СОЕДИНЕНИЯ ФОСФОРА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ФОСФОР И НЕОРГАНИЧЕСКИЕ СОЕДИНЕНИЯ ФОСФОРА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ХРОМ ( I I I ) ХЛО РИД 6-ВОД НЫ Я.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ХРОМ ( I I I ) ХЛО РИД 6-ВОД НЫ Я.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЦЕЛЛЮЛОЗА ДЛЯ ХИМИЧЕСКОЙ ПЕРЕРАБОТКИ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЦЕЛЛЮЛОЗА ДЛЯ ХИМИЧЕСКОЙ ПЕРЕРАБОТКИ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЦЕЛЛЮЛОЗА ДЛЯ ХИМИЧЕСКОЙ ПЕРЕРАБОТКИ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЦЕЛЛЮЛОЗА ДЛЯ ХИМИЧЕСКОЙ ПЕРЕРАБОТКИ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЦЕЛЛЮЛОЗА.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЦЕЛЛЮЛОЗА.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЦЕЛЛЮЛОЗА_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЦЕЛЛЮЛОЗА_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЧАЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЧАЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЧУГУН ЛЕГИРОВАННЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЧУГУН ЛЕГИРОВАННЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_1.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_1.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_2.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_2.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_3.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_3.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_4.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_4.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШПОН ЛУЩЕНЫЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ШПОН ЛУЩЕНЫЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЭТИЛЕНГЛИКОЛЬ ГО С Т.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/ЭТИЛЕНГЛИКОЛЬ ГО С Т.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/г ( У AJ ДО 01.97. 1987 г..txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/г ( У AJ ДО 01.97. 1987 г..txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/♦ЕРРОНИОБИЙ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/♦ЕРРОНИОБИЙ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/♦ЕРРОНИОБИЯ.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/♦ЕРРОНИОБИЯ.txt"
-mv "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/♦ЕРРОТИТАН.txt" "/home/chrome/UNIVER/ML in Industry/ChemSafetyAssistant-ITMO/data/raw/meganorm/♦ЕРРОТИТАН.txt"
+script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)" || exit 1
+
+mv -- "$script_dir/"''"'"'Ц РЕАКТИВЫ I» СПИРТ ИЗОБУТИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"''"'"'Ц РЕАКТИВЫ I» СПИРТ ИЗОБУТИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'1 ОБЛАСТЬ ПРИМЕНЕНИЯ.txt' "$script_dir/"'1 ОБЛАСТЬ ПРИМЕНЕНИЯ.txt'
+mv -- "$script_dir/"10749.14-80.txt "$script_dir/"10749.14-80.txt
+mv -- "$script_dir/"'11ЕРИКЛАЗ Э ЛЕК ТРО ТЕХ Н И ЧЕСК И Й.txt' "$script_dir/"'11ЕРИКЛАЗ Э ЛЕК ТРО ТЕХ Н И ЧЕСК И Й.txt'
+mv -- "$script_dir/"'11ЕРИКЛАЗ ЭЛ ЕКТРО ТЕХН И Ч ЕСКИ Й.txt' "$script_dir/"'11ЕРИКЛАЗ ЭЛ ЕКТРО ТЕХН И Ч ЕСКИ Й.txt'
+mv -- "$script_dir/"'11ЕРИКЛАЗ ЭЛЕКТРОТЕХНИЧЕСКИЙ.txt' "$script_dir/"'11ЕРИКЛАЗ ЭЛЕКТРОТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'11ЕРИКЛАЗ ЭЛЕКТРОТЕХНИЧЕСКИЙ_1.txt' "$script_dir/"'11ЕРИКЛАЗ ЭЛЕКТРОТЕХНИЧЕСКИЙ_1.txt'
+mv -- "$script_dir/"'12730.1 —.txt' "$script_dir/"'12730.1 —.txt'
+mv -- "$script_dir/"'2. АППАРАТУРА, МАТЕРИАЛЫ, РЕАКТИВЫ И РАСТВОРЫ.txt' "$script_dir/"'2. АППАРАТУРА, МАТЕРИАЛЫ, РЕАКТИВЫ И РАСТВОРЫ.txt'
+mv -- "$script_dir/"'2. АППАРАТУРА, РЕАКТИВЫ И РАСТВОРЫ.txt' "$script_dir/"'2. АППАРАТУРА, РЕАКТИВЫ И РАСТВОРЫ.txt'
+mv -- "$script_dir/"'2. АППАРАТУРА, РЕАКТИВЫ И РАСТВОРЫ_1.txt' "$script_dir/"'2. АППАРАТУРА, РЕАКТИВЫ И РАСТВОРЫ_1.txt'
+mv -- "$script_dir/"'2. П РИ БО РЫ , ПОСУДА, РЕАКТИВЫ И РАСТВОРЫ.txt' "$script_dir/"'2. П РИ БО РЫ , ПОСУДА, РЕАКТИВЫ И РАСТВОРЫ.txt'
+mv -- "$script_dir/"'2. ПОСУДА, РЕАКТИВЫ И РАСТВОРЫ.txt' "$script_dir/"'2. ПОСУДА, РЕАКТИВЫ И РАСТВОРЫ.txt'
+mv -- "$script_dir/"'2.НЕЙТРОННО-АКТИВАЦИОННЫЙ МЕТОД ОПРЕДЕЛЕНИЯ КИСЛОРОДА.txt' "$script_dir/"'2.НЕЙТРОННО-АКТИВАЦИОННЫЙ МЕТОД ОПРЕДЕЛЕНИЯ КИСЛОРОДА.txt'
+mv -- "$script_dir/"'28687 —.txt' "$script_dir/"'28687 —.txt'
+mv -- "$script_dir/"'28738 —.txt' "$script_dir/"'28738 —.txt'
+mv -- "$script_dir/"'4 9 1 9 . 1 —.txt' "$script_dir/"'4 9 1 9 . 1 —.txt'
+mv -- "$script_dir/"'4517—.txt' "$script_dir/"'4517—.txt'
+mv -- "$script_dir/"'4919 . 2—.txt' "$script_dir/"'4919 . 2—.txt'
+mv -- "$script_dir/"'M КС 71.040.30.txt' "$script_dir/"'M КС 71.040.30.txt'
+mv -- "$script_dir/"'MKC 75.160.30.txt' "$script_dir/"'MKC 75.160.30.txt'
+mv -- "$script_dir/"'А М М И А КЖ И Д К И ЙТЕХ Н И Ч ЕС К И Й.txt' "$script_dir/"'А М М И А КЖ И Д К И ЙТЕХ Н И Ч ЕС К И Й.txt'
+mv -- "$script_dir/"'А М М И АКЖ И Д К И ЙТЕХН И Ч ЕСК И Й.txt' "$script_dir/"'А М М И АКЖ И Д К И ЙТЕХН И Ч ЕСК И Й.txt'
+mv -- "$script_dir/"'АЗОТНОКИСЛОГО КАЛЬЦИЯ.txt' "$script_dir/"'АЗОТНОКИСЛОГО КАЛЬЦИЯ.txt'
+mv -- "$script_dir/"'АЛЮМИНИЙ.txt' "$script_dir/"'АЛЮМИНИЙ.txt'
+mv -- "$script_dir/"'АЛЮМИНИЙ_1.txt' "$script_dir/"'АЛЮМИНИЙ_1.txt'
+mv -- "$script_dir/"'АЛЮМИНИЙ_2.txt' "$script_dir/"'АЛЮМИНИЙ_2.txt'
+mv -- "$script_dir/"'АЛЮМИНИЙ_3.txt' "$script_dir/"'АЛЮМИНИЙ_3.txt'
+mv -- "$script_dir/"'АЛЮМИНИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'АЛЮМИНИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ.txt' "$script_dir/"'АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ_1.txt' "$script_dir/"'АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ_1.txt'
+mv -- "$script_dir/"'АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ_2.txt' "$script_dir/"'АММИАК ЖИДКИЙ ТЕХНИЧЕСКИЙ_2.txt'
+mv -- "$script_dir/"'АНГИДРИД ФТАЛЕВЫЯ ТЕХНИЧЕСКИЙ.txt' "$script_dir/"'АНГИДРИД ФТАЛЕВЫЯ ТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'АЦЕТИЛ ХЛОРИСТЫЙ.txt' "$script_dir/"'АЦЕТИЛ ХЛОРИСТЫЙ.txt'
+mv -- "$script_dir/"'Б Р О Н ЗЫБ Е ЗО Л О В Я Н Н Ы Е.txt' "$script_dir/"'Б Р О Н ЗЫБ Е ЗО Л О В Я Н Н Ы Е.txt'
+mv -- "$script_dir/"'БАББИТЫ КАЛЬЦИЕВЫЕ.txt' "$script_dir/"'БАББИТЫ КАЛЬЦИЕВЫЕ.txt'
+mv -- "$script_dir/"'БАББИТЫ КАЛЬЦИЕВЫЕ_1.txt' "$script_dir/"'БАББИТЫ КАЛЬЦИЕВЫЕ_1.txt'
+mv -- "$script_dir/"'БЕНЗИНЫ АВТОМОБИЛЬНЫЕ И АВИАЦИОННЫЕ.txt' "$script_dir/"'БЕНЗИНЫ АВТОМОБИЛЬНЫЕ И АВИАЦИОННЫЕ.txt'
+mv -- "$script_dir/"'БЕНЗИНЫ.txt' "$script_dir/"'БЕНЗИНЫ.txt'
+mv -- "$script_dir/"'БЕТОН ЯЧЕИСТЫЙ . -.txt' "$script_dir/"'БЕТОН ЯЧЕИСТЫЙ . -.txt'
+mv -- "$script_dir/"'БЕТОН ЯЧЕИСТЫЙ.txt' "$script_dir/"'БЕТОН ЯЧЕИСТЫЙ.txt'
+mv -- "$script_dir/"'БЕТОН ЯЧЕИСТЫЙ_1.txt' "$script_dir/"'БЕТОН ЯЧЕИСТЫЙ_1.txt'
+mv -- "$script_dir/"'БЕТОНЫ.txt' "$script_dir/"'БЕТОНЫ.txt'
+mv -- "$script_dir/"'БЕТОНЫ_1.txt' "$script_dir/"'БЕТОНЫ_1.txt'
+mv -- "$script_dir/"'БИТУМЫ НЕФТЯНЫЕ РЕНТГЕНОФАЗОВЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ПАРАФИНОВ.txt' "$script_dir/"'БИТУМЫ НЕФТЯНЫЕ РЕНТГЕНОФАЗОВЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ПАРАФИНОВ.txt'
+mv -- "$script_dir/"'БИТУМЫ НЕФТЯНЫЕ.txt' "$script_dir/"'БИТУМЫ НЕФТЯНЫЕ.txt'
+mv -- "$script_dir/"'БИТУМЫ НЕФТЯНЫЕ_1.txt' "$script_dir/"'БИТУМЫ НЕФТЯНЫЕ_1.txt'
+mv -- "$script_dir/"'БОКСИТ.txt' "$script_dir/"'БОКСИТ.txt'
+mv -- "$script_dir/"'БОКСИТ_1.txt' "$script_dir/"'БОКСИТ_1.txt'
+mv -- "$script_dir/"'БОКСИТ_2.txt' "$script_dir/"'БОКСИТ_2.txt'
+mv -- "$script_dir/"'БОКСИТ_3.txt' "$script_dir/"'БОКСИТ_3.txt'
+mv -- "$script_dir/"'БОКСИТ_4.txt' "$script_dir/"'БОКСИТ_4.txt'
+mv -- "$script_dir/"'БОКСИТ_5.txt' "$script_dir/"'БОКСИТ_5.txt'
+mv -- "$script_dir/"'БОКСИТ_6.txt' "$script_dir/"'БОКСИТ_6.txt'
+mv -- "$script_dir/"'БОКСИТ_7.txt' "$script_dir/"'БОКСИТ_7.txt'
+mv -- "$script_dir/"'БОКСИТ_8.txt' "$script_dir/"'БОКСИТ_8.txt'
+mv -- "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ.txt' "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ.txt'
+mv -- "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_1.txt' "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_1.txt'
+mv -- "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_2.txt' "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_2.txt'
+mv -- "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_3.txt' "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_3.txt'
+mv -- "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_4.txt' "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_4.txt'
+mv -- "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_5.txt' "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_5.txt'
+mv -- "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_6.txt' "$script_dir/"'БРОНЗЫ БЕЗОЛОВЯННЫЕ_6.txt'
+mv -- "$script_dir/"'БРОНЗЫ ЖАРОПРОЧНЫЕ.txt' "$script_dir/"'БРОНЗЫ ЖАРОПРОЧНЫЕ.txt'
+mv -- "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ.txt' "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ.txt'
+mv -- "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ_1.txt' "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ_1.txt'
+mv -- "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ_2.txt' "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ_2.txt'
+mv -- "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ_3.txt' "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ_3.txt'
+mv -- "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ_4.txt' "$script_dir/"'БРОНЗЫ ОЛОВЯННЫЕ_4.txt'
+mv -- "$script_dir/"'БУМАГА И КАРТОН.txt' "$script_dir/"'БУМАГА И КАРТОН.txt'
+mv -- "$script_dir/"'БУМАГА.txt' "$script_dir/"'БУМАГА.txt'
+mv -- "$script_dir/"'БУМАГА_1.txt' "$script_dir/"'БУМАГА_1.txt'
+mv -- "$script_dir/"'БУМАГА_2.txt' "$script_dir/"'БУМАГА_2.txt'
+mv -- "$script_dir/"'БУМАГА_3.txt' "$script_dir/"'БУМАГА_3.txt'
+mv -- "$script_dir/"'ВЕЩЕСТВА, МАССЫ ВУМАГИ И ВЛАГОИЗОЛИРУЮЩЕЙ СМЕСИ. ПРИХОДЯЩИХСЯ НА 1М г ВЗРЫВЧАТОГО ВЕЩЕСТВА.txt' "$script_dir/"'ВЕЩЕСТВА, МАССЫ ВУМАГИ И ВЛАГОИЗОЛИРУЮЩЕЙ СМЕСИ. ПРИХОДЯЩИХСЯ НА 1М г ВЗРЫВЧАТОГО ВЕЩЕСТВА.txt'
+mv -- "$script_dir/"'ВИНА И ВИНОМАТЕРИАЛЫ, КОНЬЯКИ И КОНЬЯЧНЫЕ СПИРТЫ.txt' "$script_dir/"'ВИНА И ВИНОМАТЕРИАЛЫ, КОНЬЯКИ И КОНЬЯЧНЫЕ СПИРТЫ.txt'
+mv -- "$script_dir/"'ВИНА, ВИНОМАТЕРИАЛЫ, КОНЬЯКИ И КОНЬЯЧНЫЕ СПИРТЫ.txt' "$script_dir/"'ВИНА, ВИНОМАТЕРИАЛЫ, КОНЬЯКИ И КОНЬЯЧНЫЕ СПИРТЫ.txt'
+mv -- "$script_dir/"'ВИСМУТ.txt' "$script_dir/"'ВИСМУТ.txt'
+mv -- "$script_dir/"'ВИСМУТ_1.txt' "$script_dir/"'ВИСМУТ_1.txt'
+mv -- "$script_dir/"'ВИСМУТ_2.txt' "$script_dir/"'ВИСМУТ_2.txt'
+mv -- "$script_dir/"'ВИСМУТ_3.txt' "$script_dir/"'ВИСМУТ_3.txt'
+mv -- "$script_dir/"'ВИСМУТ_4.txt' "$script_dir/"'ВИСМУТ_4.txt'
+mv -- "$script_dir/"'ВИСМУТ_5.txt' "$script_dir/"'ВИСМУТ_5.txt'
+mv -- "$script_dir/"'ВИСМУТ_6.txt' "$script_dir/"'ВИСМУТ_6.txt'
+mv -- "$script_dir/"'ВИСМУТ_7.txt' "$script_dir/"'ВИСМУТ_7.txt'
+mv -- "$script_dir/"'ВОДА ПИТЬЕВАЯ.txt' "$script_dir/"'ВОДА ПИТЬЕВАЯ.txt'
+mv -- "$script_dir/"'ВОДА ПИТЬЕВАЯ_1.txt' "$script_dir/"'ВОДА ПИТЬЕВАЯ_1.txt'
+mv -- "$script_dir/"'ВОДА ПИТЬЕВАЯ_2.txt' "$script_dir/"'ВОДА ПИТЬЕВАЯ_2.txt'
+mv -- "$script_dir/"'ВОДЫ МИНЕРАЛЬНЫЕ ПИТЬЕВЫЕ ЛЕЧЕЕНЫЕ, ЛЕЧЕБНО-СТОЛОВЫЕ И ПРИРОДНЫЕ СТОЛОВЫЕ.txt' "$script_dir/"'ВОДЫ МИНЕРАЛЬНЫЕ ПИТЬЕВЫЕ ЛЕЧЕЕНЫЕ, ЛЕЧЕБНО-СТОЛОВЫЕ И ПРИРОДНЫЕ СТОЛОВЫЕ.txt'
+mv -- "$script_dir/"'ВОЛЬФРАМ.txt' "$script_dir/"'ВОЛЬФРАМ.txt'
+mv -- "$script_dir/"'Г О С Т КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ.txt' "$script_dir/"'Г О С Т КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ.txt'
+mv -- "$script_dir/"'ГАЗ ДЛЯ К О М М У Н А Л ЬНО-БЫ Т О В О ГОП О Т РЕ БЛ Е Н И Я.txt' "$script_dir/"'ГАЗ ДЛЯ К О М М У Н А Л ЬНО-БЫ Т О В О ГОП О Т РЕ БЛ Е Н И Я.txt'
+mv -- "$script_dir/"'ГАЗ СУХОЙ.txt' "$script_dir/"'ГАЗ СУХОЙ.txt'
+mv -- "$script_dir/"'ГАЗЫ ПРИРОДНЫЕ.txt' "$script_dir/"'ГАЗЫ ПРИРОДНЫЕ.txt'
+mv -- "$script_dir/"'ГАЗЫ УГЛЕВОДОРОДНЫЕ СЖИЖЕННЫЕ.txt' "$script_dir/"'ГАЗЫ УГЛЕВОДОРОДНЫЕ СЖИЖЕННЫЕ.txt'
+mv -- "$script_dir/"'ГАЗЫ УГЛЕВОДОРОДНЫЕ СЖИЖЕННЫЕ_1.txt' "$script_dir/"'ГАЗЫ УГЛЕВОДОРОДНЫЕ СЖИЖЕННЫЕ_1.txt'
+mv -- "$script_dir/"'ГАЛЛИИ.txt' "$script_dir/"'ГАЛЛИИ.txt'
+mv -- "$script_dir/"'ГАЛЛИЙ.txt' "$script_dir/"'ГАЛЛИЙ.txt'
+mv -- "$script_dir/"'ГАЛЛИЙ_1.txt' "$script_dir/"'ГАЛЛИЙ_1.txt'
+mv -- "$script_dir/"'ГАЛЛИЙ_2.txt' "$script_dir/"'ГАЛЛИЙ_2.txt'
+mv -- "$script_dir/"'ГАЛЛИЙ_3.txt' "$script_dir/"'ГАЛЛИЙ_3.txt'
+mv -- "$script_dir/"'ГАЛЛИЙ_4.txt' "$script_dir/"'ГАЛЛИЙ_4.txt'
+mv -- "$script_dir/"'ГЛИНОЗЕМ.txt' "$script_dir/"'ГЛИНОЗЕМ.txt'
+mv -- "$script_dir/"'ГЛИНЫ ФОРМОВОЧНЫЕ.txt' "$script_dir/"'ГЛИНЫ ФОРМОВОЧНЫЕ.txt'
+mv -- "$script_dir/"'ГЛИНЫ ФОРМОВОЧНЫЕ_1.txt' "$script_dir/"'ГЛИНЫ ФОРМОВОЧНЫЕ_1.txt'
+mv -- "$script_dir/"'ГО С Т МРАМОР.txt' "$script_dir/"'ГО С Т МРАМОР.txt'
+mv -- "$script_dir/"'ГРАФИТ.txt' "$script_dir/"'ГРАФИТ.txt'
+mv -- "$script_dir/"'ГРАФИТ_1.txt' "$script_dir/"'ГРАФИТ_1.txt'
+mv -- "$script_dir/"'ГРАФИТ_2.txt' "$script_dir/"'ГРАФИТ_2.txt'
+mv -- "$script_dir/"'ГРАФИТ_3.txt' "$script_dir/"'ГРАФИТ_3.txt'
+mv -- "$script_dir/"'ГРАФИТ_4.txt' "$script_dir/"'ГРАФИТ_4.txt'
+mv -- "$script_dir/"'ГРАФИТ_5.txt' "$script_dir/"'ГРАФИТ_5.txt'
+mv -- "$script_dir/"'ГРАФИТ_6.txt' "$script_dir/"'ГРАФИТ_6.txt'
+mv -- "$script_dir/"'ГРАФИТ_7.txt' "$script_dir/"'ГРАФИТ_7.txt'
+mv -- "$script_dir/"'ГРАФИТ_8.txt' "$script_dir/"'ГРАФИТ_8.txt'
+mv -- "$script_dir/"'ГРАФИТ_9.txt' "$script_dir/"'ГРАФИТ_9.txt'
+mv -- "$script_dir/"'ГРУНТЫ ТЕПЛИЧНЫЕ.txt' "$script_dir/"'ГРУНТЫ ТЕПЛИЧНЫЕ.txt'
+mv -- "$script_dir/"'ГРУНТЫ ТЕПЛИЧНЫЕ_1.txt' "$script_dir/"'ГРУНТЫ ТЕПЛИЧНЫЕ_1.txt'
+mv -- "$script_dir/"'ДОЛОМИТ ДЛЯ СТЕКОЛЬНОЙ ПРОМЫШЛЕННОСТИ.txt' "$script_dir/"'ДОЛОМИТ ДЛЯ СТЕКОЛЬНОЙ ПРОМЫШЛЕННОСТИ.txt'
+mv -- "$script_dir/"'ДОЛОМИТ ДЛЯ СТЕКОЛЬНОЙ ПРОМЫШЛЕННОСТИ_1.txt' "$script_dir/"'ДОЛОМИТ ДЛЯ СТЕКОЛЬНОЙ ПРОМЫШЛЕННОСТИ_1.txt'
+mv -- "$script_dir/"'ДРЕВЕСИНА СЛОИСТАЯ КЛЕЕНАЯ.txt' "$script_dir/"'ДРЕВЕСИНА СЛОИСТАЯ КЛЕЕНАЯ.txt'
+mv -- "$script_dir/"'Ж ЕЛАТИН ФОТОГРАФИЧЕСКИЙ.txt' "$script_dir/"'Ж ЕЛАТИН ФОТОГРАФИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ.txt' "$script_dir/"'ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ_1.txt' "$script_dir/"'ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ_1.txt'
+mv -- "$script_dir/"'ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ_2.txt' "$script_dir/"'ЖЕЛАТИН ФОТОГРАФИЧЕСКИЙ_2.txt'
+mv -- "$script_dir/"'ЖМЫХИ, ШРОТЫ И ГОРЧИЧНЫЙ ПОРОШОК.txt' "$script_dir/"'ЖМЫХИ, ШРОТЫ И ГОРЧИЧНЫЙ ПОРОШОК.txt'
+mv -- "$script_dir/"'ЗЕРНО И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ.txt' "$script_dir/"'ЗЕРНО И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ.txt'
+mv -- "$script_dir/"'ЗЕРНО И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ_1.txt' "$script_dir/"'ЗЕРНО И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ_1.txt'
+mv -- "$script_dir/"'ЗОЛОТО.txt' "$script_dir/"'ЗОЛОТО.txt'
+mv -- "$script_dir/"'ЗОЛОТЫЕ СПЛАВЫ.txt' "$script_dir/"'ЗОЛОТЫЕ СПЛАВЫ.txt'
+mv -- "$script_dir/"'И ЗД ЕЛ И ЯО ГН ЕУПЮ РН Ы Е БАДДЕЛ ЕИТО-КОРУ НДО ВЫЕ.txt' "$script_dir/"'И ЗД ЕЛ И ЯО ГН ЕУПЮ РН Ы Е БАДДЕЛ ЕИТО-КОРУ НДО ВЫЕ.txt'
+mv -- "$script_dir/"'И НД И КАГОРОВ.txt' "$script_dir/"'И НД И КАГОРОВ.txt'
+mv -- "$script_dir/"'И ТЕРМОСТОЙКИЕ КЕРАМИЧЕСКИЕ 473.2—81.txt' "$script_dir/"'И ТЕРМОСТОЙКИЕ КЕРАМИЧЕСКИЕ 473.2—81.txt'
+mv -- "$script_dir/"'ИЗВЕСТЬ СТРОИТЕЛЬНАЯ.txt' "$script_dir/"'ИЗВЕСТЬ СТРОИТЕЛЬНАЯ.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ КОНДИТЕРСКИЕ АППАРАТУРА, МАТЕРИАЛЫ, РЕАКТИВЫ И ПИТАТЕЛЬНЫЕ СРЕДЫ ДЛЯ МИКРОБИОЛОГИЧЕСКИХ АНАЛИЗОВ.txt' "$script_dir/"'ИЗДЕЛИЯ КОНДИТЕРСКИЕ АППАРАТУРА, МАТЕРИАЛЫ, РЕАКТИВЫ И ПИТАТЕЛЬНЫЕ СРЕДЫ ДЛЯ МИКРОБИОЛОГИЧЕСКИХ АНАЛИЗОВ.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ КОСМЕТИЧЕСКИЕ.txt' "$script_dir/"'ИЗДЕЛИЯ КОСМЕТИЧЕСКИЕ.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ КОСМЕТИЧЕСКИЕ_1.txt' "$script_dir/"'ИЗДЕЛИЯ КОСМЕТИЧЕСКИЕ_1.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ ОГН ЕУПЮРН Ы Е БАДДЕЛЕИТО-КОРУНДОВЫ Е.txt' "$script_dir/"'ИЗДЕЛИЯ ОГН ЕУПЮРН Ы Е БАДДЕЛЕИТО-КОРУНДОВЫ Е.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt' "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУ НДОВЫ Е.txt' "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУ НДОВЫ Е.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУНДОВЫ Е.txt' "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПОРНЫЕ БАДДЕЛЕИТО-КОРУНДОВЫ Е.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПЮРН Ы Е БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt' "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПЮРН Ы Е БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПЮРНЫ Е БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt' "$script_dir/"'ИЗДЕЛИЯ ОГНЕУПЮРНЫ Е БАДДЕЛЕИТО-КОРУ Н ДОВЫ Е.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ ХИМИЧЕСКИ СТОЙКИЕ Г О С Т И ТЕРМ ОСТОЙКИЕ КЕРАМИЧЕСКИЕ 4 7 3 .9 —81.txt' "$script_dir/"'ИЗДЕЛИЯ ХИМИЧЕСКИ СТОЙКИЕ Г О С Т И ТЕРМ ОСТОЙКИЕ КЕРАМИЧЕСКИЕ 4 7 3 .9 —81.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯ ХИМИЧЕСКИ СТОЙКИЕ ГО С Т И ТЕРМОСТОЙКИЕ КЕРАМИЧЕСКИЕ 4 7 3 .1 0 —81.txt' "$script_dir/"'ИЗДЕЛИЯ ХИМИЧЕСКИ СТОЙКИЕ ГО С Т И ТЕРМОСТОЙКИЕ КЕРАМИЧЕСКИЕ 4 7 3 .1 0 —81.txt'
+mv -- "$script_dir/"'ИЗДЕЛИЯПАРФЮМЕРНО-КОСМЕТИЧЕСКИЕ ГАЗОХРОМАТОГРАФИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ ЭТИЛОВОГО СПИРТА.txt' "$script_dir/"'ИЗДЕЛИЯПАРФЮМЕРНО-КОСМЕТИЧЕСКИЕ ГАЗОХРОМАТОГРАФИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ ЭТИЛОВОГО СПИРТА.txt'
+mv -- "$script_dir/"'ИНДИЙ ХИМИКО-СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ОЛОВА.txt' "$script_dir/"'ИНДИЙ ХИМИКО-СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ОЛОВА.txt'
+mv -- "$script_dir/"'ИНДИЙ ХИМИКО-СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ТАЛЛИЯ.txt' "$script_dir/"'ИНДИЙ ХИМИКО-СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ТАЛЛИЯ.txt'
+mv -- "$script_dir/"'ИОНИТЫ ПОДГОТОВКА К ИСПЫТАНИЮ.txt' "$script_dir/"'ИОНИТЫ ПОДГОТОВКА К ИСПЫТАНИЮ.txt'
+mv -- "$script_dir/"'ИОНИТЫ.txt' "$script_dir/"'ИОНИТЫ.txt'
+mv -- "$script_dir/"'ИОНИТЫ_1.txt' "$script_dir/"'ИОНИТЫ_1.txt'
+mv -- "$script_dir/"'ИОНИТЫ_2.txt' "$script_dir/"'ИОНИТЫ_2.txt'
+mv -- "$script_dir/"'ИРИДИЙ ГРАВИМЕТРИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ ПОТЕРИ МАССЫ ПРИ ПРОКАЛИВАНИИ.txt' "$script_dir/"'ИРИДИЙ ГРАВИМЕТРИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ ПОТЕРИ МАССЫ ПРИ ПРОКАЛИВАНИИ.txt'
+mv -- "$script_dir/"'К О Н С Е Р В ЫИ П Р Е С Е Р В Ы И ЗР Ы Б ЫИ М О Р Е П Р О Д У К Т О В.txt' "$script_dir/"'К О Н С Е Р В ЫИ П Р Е С Е Р В Ы И ЗР Ы Б ЫИ М О Р Е П Р О Д У К Т О В.txt'
+mv -- "$script_dir/"'КАДМ ИЙ.txt' "$script_dir/"'КАДМ ИЙ.txt'
+mv -- "$script_dir/"'КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ.txt' "$script_dir/"'КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ.txt'
+mv -- "$script_dir/"'КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_1.txt' "$script_dir/"'КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_1.txt'
+mv -- "$script_dir/"'КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_2.txt' "$script_dir/"'КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_2.txt'
+mv -- "$script_dir/"'КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_3.txt' "$script_dir/"'КАДМИЙ ВЫСОКОЙ ЧИСТОТЫ_3.txt'
+mv -- "$script_dir/"'КАДМИЙ.txt' "$script_dir/"'КАДМИЙ.txt'
+mv -- "$script_dir/"'КАДМИЙ_1.txt' "$script_dir/"'КАДМИЙ_1.txt'
+mv -- "$script_dir/"'КАДМИЙ_2.txt' "$script_dir/"'КАДМИЙ_2.txt'
+mv -- "$script_dir/"'КАДМИЙ_3.txt' "$script_dir/"'КАДМИЙ_3.txt'
+mv -- "$script_dir/"'КАДМИЙ_4.txt' "$script_dir/"'КАДМИЙ_4.txt'
+mv -- "$script_dir/"'КАДМИЙ_5.txt' "$script_dir/"'КАДМИЙ_5.txt'
+mv -- "$script_dir/"'КАДМИЙ_6.txt' "$script_dir/"'КАДМИЙ_6.txt'
+mv -- "$script_dir/"'КАДМИЙ_7.txt' "$script_dir/"'КАДМИЙ_7.txt'
+mv -- "$script_dir/"'КАЛИЙ ЛИМОННОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'КАЛИЙ ЛИМОННОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_1.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_1.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_10.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_2.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_11.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_3.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_2.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_4.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_3.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_5.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_4.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_6.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_5.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_7.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_6.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_8.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_7.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_9.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_8.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_10.txt'
+mv -- "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_9.txt' "$script_dir/"'КАОЛИН ОБОГАЩЕННЫЙ_11.txt'
+mv -- "$script_dir/"'КАПРОЛАКТАМ.txt' "$script_dir/"'КАПРОЛАКТАМ.txt'
+mv -- "$script_dir/"'КАПРОЛАКТАМ_1.txt' "$script_dir/"'КАПРОЛАКТАМ_1.txt'
+mv -- "$script_dir/"'КАПРОЛАКТАМ_2.txt' "$script_dir/"'КАПРОЛАКТАМ_2.txt'
+mv -- "$script_dir/"'КАРБАМИД.txt' "$script_dir/"'КАРБАМИД.txt'
+mv -- "$script_dir/"'КАРБАМИД_1.txt' "$script_dir/"'КАРБАМИД_1.txt'
+mv -- "$script_dir/"'КАУЧУК СИНТЕТИЧЕСКИЙ.txt' "$script_dir/"'КАУЧУК СИНТЕТИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'КАУЧУК СИНТЕТИЧЕСКИЙ_1.txt' "$script_dir/"'КАУЧУК СИНТЕТИЧЕСКИЙ_1.txt'
+mv -- "$script_dir/"'КАУЧУКИ СИНТЕТИЧЕСКИЕ СТЕРЕОРЕГУЛЯРНЫЕ БУТАДИЕНОВЫЕ.txt' "$script_dir/"'КАУЧУКИ СИНТЕТИЧЕСКИЕ СТЕРЕОРЕГУЛЯРНЫЕ БУТАДИЕНОВЫЕ.txt'
+mv -- "$script_dir/"'КИНОПЛЕНКА.txt' "$script_dir/"'КИНОПЛЕНКА.txt'
+mv -- "$script_dir/"'КИСЛОТА АЗОТНАЯ ТЕХНИЧЕСКАЯ.txt' "$script_dir/"'КИСЛОТА АЗОТНАЯ ТЕХНИЧЕСКАЯ.txt'
+mv -- "$script_dir/"'КОБАЛЬТ.txt' "$script_dir/"'КОБАЛЬТ.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_1.txt' "$script_dir/"'КОБАЛЬТ_1.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_10.txt' "$script_dir/"'КОБАЛЬТ_2.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_11.txt' "$script_dir/"'КОБАЛЬТ_3.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_12.txt' "$script_dir/"'КОБАЛЬТ_4.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_13.txt' "$script_dir/"'КОБАЛЬТ_5.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_14.txt' "$script_dir/"'КОБАЛЬТ_6.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_15.txt' "$script_dir/"'КОБАЛЬТ_7.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_2.txt' "$script_dir/"'КОБАЛЬТ_8.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_3.txt' "$script_dir/"'КОБАЛЬТ_9.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_4.txt' "$script_dir/"'КОБАЛЬТ_10.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_5.txt' "$script_dir/"'КОБАЛЬТ_11.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_6.txt' "$script_dir/"'КОБАЛЬТ_12.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_7.txt' "$script_dir/"'КОБАЛЬТ_13.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_8.txt' "$script_dir/"'КОБАЛЬТ_14.txt'
+mv -- "$script_dir/"'КОБАЛЬТ_9.txt' "$script_dir/"'КОБАЛЬТ_15.txt'
+mv -- "$script_dir/"'КОЖА.txt' "$script_dir/"'КОЖА.txt'
+mv -- "$script_dir/"'КОЖА_1.txt' "$script_dir/"'КОЖА_1.txt'
+mv -- "$script_dir/"'КОЖА_2.txt' "$script_dir/"'КОЖА_2.txt'
+mv -- "$script_dir/"'КОЖА_3.txt' "$script_dir/"'КОЖА_3.txt'
+mv -- "$script_dir/"'КОЖА_4.txt' "$script_dir/"'КОЖА_4.txt'
+mv -- "$script_dir/"'КОЖА_5.txt' "$script_dir/"'КОЖА_5.txt'
+mv -- "$script_dir/"'КОЖА_6.txt' "$script_dir/"'КОЖА_6.txt'
+mv -- "$script_dir/"'КОКСЫН Е Ф Т Я Н Ы ЕИ П ЕК О ВЫ Е.txt' "$script_dir/"'КОКСЫН Е Ф Т Я Н Ы ЕИ П ЕК О ВЫ Е.txt'
+mv -- "$script_dir/"'КОМБИКОРМ.txt' "$script_dir/"'КОМБИКОРМ.txt'
+mv -- "$script_dir/"'КОМБИКОРМ_1.txt' "$script_dir/"'КОМБИКОРМ_1.txt'
+mv -- "$script_dir/"'КОМБИКОРМА, КОМБИКОРМОВОЕ СЫРЬЕ.txt' "$script_dir/"'КОМБИКОРМА, КОМБИКОРМОВОЕ СЫРЬЕ.txt'
+mv -- "$script_dir/"'КОМБИКОРМА.txt' "$script_dir/"'КОМБИКОРМА.txt'
+mv -- "$script_dir/"'КОНДИТЕРСКИЕ ИЗДЕЛИЯ.txt' "$script_dir/"'КОНДИТЕРСКИЕ ИЗДЕЛИЯ.txt'
+mv -- "$script_dir/"'КОНСЕРВЫ И ПРОДУКТЫ ИЗ РЫБЫ И НЕРЫБНЫХ ОБЪЕКТОВ ПРОМЫСЛА.txt' "$script_dir/"'КОНСЕРВЫ И ПРОДУКТЫ ИЗ РЫБЫ И НЕРЫБНЫХ ОБЪЕКТОВ ПРОМЫСЛА.txt'
+mv -- "$script_dir/"'КОНСЕРВЫ МОЛОЧНЫЕ ЙОДОМЕТРИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ САХАРОВ.txt' "$script_dir/"'КОНСЕРВЫ МОЛОЧНЫЕ ЙОДОМЕТРИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ САХАРОВ.txt'
+mv -- "$script_dir/"'КОНСЕРВЫ МОЛОЧНЫЕ.txt' "$script_dir/"'КОНСЕРВЫ МОЛОЧНЫЕ.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ.txt' "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_1.txt' "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_1.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_2.txt' "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_2.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_3.txt' "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_3.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_4.txt' "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_4.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_5.txt' "$script_dir/"'КОНЦЕНТРАТ ВИСМУТОВЫЙ_5.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ ВОЛЬФРАМОВЫЙ СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ЗАКИСИ МАРГАНЦА.txt' "$script_dir/"'КОНЦЕНТРАТ ВОЛЬФРАМОВЫЙ СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ЗАКИСИ МАРГАНЦА.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ ВОЛЬФРАМОВЫЙ СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ОКИСИ КАЛЬЦИЯ.txt' "$script_dir/"'КОНЦЕНТРАТ ВОЛЬФРАМОВЫЙ СПЕКТРАЛЬНЫЙ МЕТОД ОПРЕДЕЛЕНИЯ ОКИСИ КАЛЬЦИЯ.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТ РУТИЛОВЫЙ.txt' "$script_dir/"'КОНЦЕНТРАТ РУТИЛОВЫЙ.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_1.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_1.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_10.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_2.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_2.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_3.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_3.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_4.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_4.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_5.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_5.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_6.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_6.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_7.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_7.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_8.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_8.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_9.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_9.txt' "$script_dir/"'КОНЦЕНТРАТЫ МОЛИБДЕНОВЫЕ_10.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ ОЛОВЯННЫЕ.txt' "$script_dir/"'КОНЦЕНТРАТЫ ОЛОВЯННЫЕ.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ ПИЩ ЕВЫ Е.txt' "$script_dir/"'КОНЦЕНТРАТЫ ПИЩ ЕВЫ Е.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ ПИЩЕВЫЕ.txt' "$script_dir/"'КОНЦЕНТРАТЫ ПИЩЕВЫЕ.txt'
+mv -- "$script_dir/"'КОНЦЕНТРАТЫ РЕДКОМ ЕТЛЛЛИЧЕСК И Е.txt' "$script_dir/"'КОНЦЕНТРАТЫ РЕДКОМ ЕТЛЛЛИЧЕСК И Е.txt'
+mv -- "$script_dir/"'КОРМА РАСТИТЕЛЬНЫЕ.txt' "$script_dir/"'КОРМА РАСТИТЕЛЬНЫЕ.txt'
+mv -- "$script_dir/"'КОРМА РАСТИТЕЛЬНЫЕ_1.txt' "$script_dir/"'КОРМА РАСТИТЕЛЬНЫЕ_1.txt'
+mv -- "$script_dir/"'КОРМА РАСТИТЕЛЬНЫЕ_2.txt' "$script_dir/"'КОРМА РАСТИТЕЛЬНЫЕ_2.txt'
+mv -- "$script_dir/"'КОРМА РАСТИТЕЛЬНЫЕ_3.txt' "$script_dir/"'КОРМА РАСТИТЕЛЬНЫЕ_3.txt'
+mv -- "$script_dir/"'КОРМА, КОМБИКОРМА, КОМБИКОРМОВОЕ СЫРЬЕ.txt' "$script_dir/"'КОРМА, КОМБИКОРМА, КОМБИКОРМОВОЕ СЫРЬЕ.txt'
+mv -- "$script_dir/"'КРАСИТЕЛИ ДИСПЕРСНЫЕ.txt' "$script_dir/"'КРАСИТЕЛИ ДИСПЕРСНЫЕ.txt'
+mv -- "$script_dir/"'КРАСИТЕЛИ ОРГАНИЧЕСКИЕ И ПИГМЕНТЫ НЕОРГАНИЧЕСКИЕ.txt' "$script_dir/"'КРАСИТЕЛИ ОРГАНИЧЕСКИЕ И ПИГМЕНТЫ НЕОРГАНИЧЕСКИЕ.txt'
+mv -- "$script_dir/"'КРАСИТЕЛИ ОРГАНИЧЕСКИЕ И ПИГМЕНТЫ НЕОРГАНИЧЕСКИЕ_1.txt' "$script_dir/"'КРАСИТЕЛИ ОРГАНИЧЕСКИЕ И ПИГМЕНТЫ НЕОРГАНИЧЕСКИЕ_1.txt'
+mv -- "$script_dir/"'КРАСИТЕЛИ ОРГАНИЧЕСКИЕ.txt' "$script_dir/"'КРАСИТЕЛИ ОРГАНИЧЕСКИЕ.txt'
+mv -- "$script_dir/"'КРЕМНИИ КРИСТАЛЛИЧЕСКИЙ.txt' "$script_dir/"'КРЕМНИИ КРИСТАЛЛИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'КРУПА.txt' "$script_dir/"'КРУПА.txt'
+mv -- "$script_dir/"'КРУПА_1.txt' "$script_dir/"'КРУПА_1.txt'
+mv -- "$script_dir/"'КРУПА_2.txt' "$script_dir/"'КРУПА_2.txt'
+mv -- "$script_dir/"'КРУПА_3.txt' "$script_dir/"'КРУПА_3.txt'
+mv -- "$script_dir/"'ЛАТЕКСЫ КАУЧУКОВЫЕ ОПРЕДЕЛЕНИЕ pH.txt' "$script_dir/"'ЛАТЕКСЫ КАУЧУКОВЫЕ ОПРЕДЕЛЕНИЕ pH.txt'
+mv -- "$script_dir/"'ЛИТИЙ.txt' "$script_dir/"'ЛИТИЙ.txt'
+mv -- "$script_dir/"'М ЕД Ь.txt' "$script_dir/"'М ЕД Ь.txt'
+mv -- "$script_dir/"'М РАМ О Р.txt' "$script_dir/"'М РАМ О Р.txt'
+mv -- "$script_dir/"'МАСЛА И П РИСАДКИ.txt' "$script_dir/"'МАСЛА И П РИСАДКИ.txt'
+mv -- "$script_dir/"'МАСЛА И СМАЗКИ ПЛАСТИЧНЫЕ.txt' "$script_dir/"'МАСЛА И СМАЗКИ ПЛАСТИЧНЫЕ.txt'
+mv -- "$script_dir/"'МАСЛА И СМАЗКИ ЧАСОВЫЕ.txt' "$script_dir/"'МАСЛА И СМАЗКИ ЧАСОВЫЕ.txt'
+mv -- "$script_dir/"'МАСЛА И СМАЗКИ ЧАСОВЫЕ_1.txt' "$script_dir/"'МАСЛА И СМАЗКИ ЧАСОВЫЕ_1.txt'
+mv -- "$script_dir/"'МАСЛА И СМАЗКИ • МЕТОД ОПРЕДЕЛЕНИЯ ДАВЛЕНИЯ НАСЫЩЕННЫХ ПАРОВ.txt' "$script_dir/"'МАСЛА И СМАЗКИ • МЕТОД ОПРЕДЕЛЕНИЯ ДАВЛЕНИЯ НАСЫЩЕННЫХ ПАРОВ.txt'
+mv -- "$script_dir/"'МАСЛА МОТОРНЫЕ ОТРАБОТАННЫЕ.txt' "$script_dir/"'МАСЛА МОТОРНЫЕ ОТРАБОТАННЫЕ.txt'
+mv -- "$script_dir/"'МАСЛА МОТОРНЫЕ.txt' "$script_dir/"'МАСЛА МОТОРНЫЕ.txt'
+mv -- "$script_dir/"'МАСЛА МОТОРНЫЕ_1.txt' "$script_dir/"'МАСЛА МОТОРНЫЕ_1.txt'
+mv -- "$script_dir/"'МАСЛА Н Е Ф Т Я Н Ы Е.txt' "$script_dir/"'МАСЛА Н Е Ф Т Я Н Ы Е.txt'
+mv -- "$script_dir/"'МАСЛА Н ЕФ ТЯ Н Ы Е.txt' "$script_dir/"'МАСЛА Н ЕФ ТЯ Н Ы Е.txt'
+mv -- "$script_dir/"'МАСЛА НЕФТЯНЫЕ.txt' "$script_dir/"'МАСЛА НЕФТЯНЫЕ.txt'
+mv -- "$script_dir/"'МАСЛА НЕФТЯНЫЕ_1.txt' "$script_dir/"'МАСЛА НЕФТЯНЫЕ_1.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ_1.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ_1.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ_2.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ И НАТУРАЛЬНЫЕ ЖИРНЫЕ КИСЛОТЫ_2.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_1.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_1.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_2.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_2.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_3.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_3.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_4.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_4.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_5.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_5.txt'
+mv -- "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_6.txt' "$script_dir/"'МАСЛА РАСТИТЕЛЬНЫЕ_6.txt'
+mv -- "$script_dir/"'МАСЛА СЕЛЕКТИВНОЙ ОЧИСТКИ.txt' "$script_dir/"'МАСЛА СЕЛЕКТИВНОЙ ОЧИСТКИ.txt'
+mv -- "$script_dir/"'МАСЛА СМАЗОЧНЫЕ СЕЛЕКТИВНОЙ ОЧИСТКИ.txt' "$script_dir/"'МАСЛА СМАЗОЧНЫЕ СЕЛЕКТИВНОЙ ОЧИСТКИ.txt'
+mv -- "$script_dir/"'МАСЛА СМАЗОЧНЫЕ.txt' "$script_dir/"'МАСЛА СМАЗОЧНЫЕ.txt'
+mv -- "$script_dir/"'МАСЛА ЧАСОВЫЕ.txt' "$script_dir/"'МАСЛА ЧАСОВЫЕ.txt'
+mv -- "$script_dir/"'МАСЛА ЭФИРНЫЕ, ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА.txt' "$script_dir/"'МАСЛА ЭФИРНЫЕ, ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА.txt'
+mv -- "$script_dir/"'МАСЛА ЭФИРНЫЕ, ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА_1.txt' "$script_dir/"'МАСЛА ЭФИРНЫЕ, ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА_1.txt'
+mv -- "$script_dir/"'МАСЛА ЭФИРНЫЕ. ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА.txt' "$script_dir/"'МАСЛА ЭФИРНЫЕ. ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА.txt'
+mv -- "$script_dir/"'МАСЛА ЭФИРНЫЕ. ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА_1.txt' "$script_dir/"'МАСЛА ЭФИРНЫЕ. ВЕЩЕСТВА ДУШИСТЫЕ И ПОЛУПРОДУКТЫ ИХ СИНТЕЗА_1.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУ ПОРНЫ Е ЦИРКОНИЙСОДЕРЖАЩ ИЕ.txt' "$script_dir/"'МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУ ПОРНЫ Е ЦИРКОНИЙСОДЕРЖАЩ ИЕ.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУПОРНЫЕ.txt' "$script_dir/"'МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУПОРНЫЕ.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУПОРНЫЕ_1.txt' "$script_dir/"'МАТЕРИАЛЫ И ИЗДЕЛИЯ ОГНЕУПОРНЫЕ_1.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ЛАКОКРАСОЧНЫЕ.txt' "$script_dir/"'МАТЕРИАЛЫ ЛАКОКРАСОЧНЫЕ.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ.txt' "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_1.txt' "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_1.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_2.txt' "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_2.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_3.txt' "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_3.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_4.txt' "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_4.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_5.txt' "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_5.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_6.txt' "$script_dir/"'МАТЕРИАЛЫ НЕМЕТАЛЛОРУДНЫЕ_6.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_1.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_1.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_10.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_2.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_11.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_3.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_12.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_4.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_13.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_5.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_14.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_6.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_15.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_7.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_16.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_8.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_17.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_9.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_2.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_10.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_3.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_11.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_4.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_12.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_5.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_13.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_6.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_14.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_7.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_15.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_8.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_16.txt'
+mv -- "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_9.txt' "$script_dir/"'МАТЕРИАЛЫ ТЕКСТИЛЬНЫЕ_17.txt'
+mv -- "$script_dir/"'МЕДЬ ВЫСОКОЙ ЧИСТОТЫ.txt' "$script_dir/"'МЕДЬ ВЫСОКОЙ ЧИСТОТЫ.txt'
+mv -- "$script_dir/"'МЕЛ.txt' "$script_dir/"'МЕЛ.txt'
+mv -- "$script_dir/"'МЕЛ_1.txt' "$script_dir/"'МЕЛ_1.txt'
+mv -- "$script_dir/"'МЕЛ_2.txt' "$script_dir/"'МЕЛ_2.txt'
+mv -- "$script_dir/"'МЕЛ_3.txt' "$script_dir/"'МЕЛ_3.txt'
+mv -- "$script_dir/"'МЕЛ_4.txt' "$script_dir/"'МЕЛ_4.txt'
+mv -- "$script_dir/"'МЕТАНОЛ ЯД ТЕХНИЧЕСКИЙ.txt' "$script_dir/"'МЕТАНОЛ ЯД ТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЙ.txt' "$script_dir/"'МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЙ_1.txt' "$script_dir/"'МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЙ_1.txt'
+mv -- "$script_dir/"'МЕЯ.txt' "$script_dir/"'МЕЯ.txt'
+mv -- "$script_dir/"'МОЛОКО.txt' "$script_dir/"'МОЛОКО.txt'
+mv -- "$script_dir/"'МОЛОКО_1.txt' "$script_dir/"'МОЛОКО_1.txt'
+mv -- "$script_dir/"'МОЛОКО_2.txt' "$script_dir/"'МОЛОКО_2.txt'
+mv -- "$script_dir/"'МОЧЕВИНА (КАРБАМИД) ТЕХНИЧЕСКАЯ.txt' "$script_dir/"'МОЧЕВИНА (КАРБАМИД) ТЕХНИЧЕСКАЯ.txt'
+mv -- "$script_dir/"'МОЧЕВИНА (КАРБАМИД)ТЕХНИЧЕСКАЯ-.txt' "$script_dir/"'МОЧЕВИНА (КАРБАМИД)ТЕХНИЧЕСКАЯ-.txt'
+mv -- "$script_dir/"'МРАМОР.txt' "$script_dir/"'МРАМОР.txt'
+mv -- "$script_dir/"'МРАМОР_1.txt' "$script_dir/"'МРАМОР_1.txt'
+mv -- "$script_dir/"'МУКА И ОТРУБИ.txt' "$script_dir/"'МУКА И ОТРУБИ.txt'
+mv -- "$script_dir/"'МУКА И ОТРУБИ_1.txt' "$script_dir/"'МУКА И ОТРУБИ_1.txt'
+mv -- "$script_dir/"'МУКА И ОТРУБИ_2.txt' "$script_dir/"'МУКА И ОТРУБИ_2.txt'
+mv -- "$script_dir/"'МУКА КУКУРУЗНАЯ.txt' "$script_dir/"'МУКА КУКУРУЗНАЯ.txt'
+mv -- "$script_dir/"'МУКА.txt' "$script_dir/"'МУКА.txt'
+mv -- "$script_dir/"'МЯСО КРОЛИКОВ.txt' "$script_dir/"'МЯСО КРОЛИКОВ.txt'
+mv -- "$script_dir/"'Н ЕФ ТЕП РО Д У К ТЫ.txt' "$script_dir/"'Н ЕФ ТЕП РО Д У К ТЫ.txt'
+mv -- "$script_dir/"'Н ЕФ ТЕП РО Д У К ТЫ_1.txt' "$script_dir/"'Н ЕФ ТЕП РО Д У К ТЫ_1.txt'
+mv -- "$script_dir/"'Н ЕФ ТЕП РО Д У К ТЫ_2.txt' "$script_dir/"'Н ЕФ ТЕП РО Д У К ТЫ_2.txt'
+mv -- "$script_dir/"'Н ЕФТЕ11 РОД У КТ Ы ОТРАБОТАН Н Ы Е.txt' "$script_dir/"'Н ЕФТЕ11 РОД У КТ Ы ОТРАБОТАН Н Ы Е.txt'
+mv -- "$script_dir/"'Н ЕФТЕГI РОДУ К ГЫ СВЕТЯ Ы Е.txt' "$script_dir/"'Н ЕФТЕГI РОДУ К ГЫ СВЕТЯ Ы Е.txt'
+mv -- "$script_dir/"'Н ЕФТЕП РОД У КТ Ы ОТРАБОТАН Н Ы Е.txt' "$script_dir/"'Н ЕФТЕП РОД У КТ Ы ОТРАБОТАН Н Ы Е.txt'
+mv -- "$script_dir/"'Н ЕФТЕП РОДУКТЫ ОТРАБОТАН Н Ы Е.txt' "$script_dir/"'Н ЕФТЕП РОДУКТЫ ОТРАБОТАН Н Ы Е.txt'
+mv -- "$script_dir/"'НАПИТКИ БЕЗАЛКОГОЛЬНЫЕ И КВАСЫ.txt' "$script_dir/"'НАПИТКИ БЕЗАЛКОГОЛЬНЫЕ И КВАСЫ.txt'
+mv -- "$script_dir/"'НЕФТЕ11 РОДУКТЫ СВЕТЛЫ Е.txt' "$script_dir/"'НЕФТЕ11 РОДУКТЫ СВЕТЛЫ Е.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ ОТРАБОТАНН ЫЕ.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ ОТРАБОТАНН ЫЕ.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ СВЕТЛЫЕ.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ СВЕТЛЫЕ.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ_1.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ_1.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ_2.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ_2.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ_3.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ_3.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ_4.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ_4.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ_5.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ_5.txt'
+mv -- "$script_dir/"'НЕФТЕПРОДУКТЫ_6.txt' "$script_dir/"'НЕФТЕПРОДУКТЫ_6.txt'
+mv -- "$script_dir/"'НЕФТЬ И НЕФТЕПРОДУКТЫ.txt' "$script_dir/"'НЕФТЬ И НЕФТЕПРОДУКТЫ.txt'
+mv -- "$script_dir/"'НЕФТЬ И НЕФТЕПРОДУКТЫ_1.txt' "$script_dir/"'НЕФТЬ И НЕФТЕПРОДУКТЫ_1.txt'
+mv -- "$script_dir/"'НЕФТЬ И НЕФТЕПРОДУКТЫ_2.txt' "$script_dir/"'НЕФТЬ И НЕФТЕПРОДУКТЫ_2.txt'
+mv -- "$script_dir/"'НЕФТЬ И НЕФТЕПРОДУКТЫ_3.txt' "$script_dir/"'НЕФТЬ И НЕФТЕПРОДУКТЫ_3.txt'
+mv -- "$script_dir/"'НЕФТЬ.txt' "$script_dir/"'НЕФТЬ.txt'
+mv -- "$script_dir/"'НЕФТЬ_1.txt' "$script_dir/"'НЕФТЬ_1.txt'
+mv -- "$script_dir/"'НИКЕЛЬ, СПЛАВЫ НИКЕЛЕВЫЕ ИМЕДНО-НИКЕЛЕВЫЕ.txt' "$script_dir/"'НИКЕЛЬ, СПЛАВЫ НИКЕЛЕВЫЕ ИМЕДНО-НИКЕЛЕВЫЕ.txt'
+mv -- "$script_dir/"'НИОБИИ.txt' "$script_dir/"'НИОБИИ.txt'
+mv -- "$script_dir/"'НИОБИЙ.txt' "$script_dir/"'НИОБИЙ.txt'
+mv -- "$script_dir/"'НИТРОАМИНОВ (ГЕКСОГЕНА).txt' "$script_dir/"'НИТРОАМИНОВ (ГЕКСОГЕНА).txt'
+mv -- "$script_dir/"'НИТРОЭФИРОВ.txt' "$script_dir/"'НИТРОЭФИРОВ.txt'
+mv -- "$script_dir/"'О БЩ И Е МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ.txt' "$script_dir/"'О БЩ И Е МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ.txt'
+mv -- "$script_dir/"'О БЩ И Е МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ_1.txt' "$script_dir/"'О БЩ И Е МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ_1.txt'
+mv -- "$script_dir/"'ОБЩИЕ МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ.txt' "$script_dir/"'ОБЩИЕ МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ.txt'
+mv -- "$script_dir/"'ОБЩИЕ МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ_1.txt' "$script_dir/"'ОБЩИЕ МЕТОДЫ ИСПЫТАНИЙ ПИГМЕНТОВ И НАПОЛНИТЕЛЕЙ_1.txt'
+mv -- "$script_dir/"'ОКП 17 2532.txt' "$script_dir/"'ОКП 17 2532.txt'
+mv -- "$script_dir/"'ОКП 19 61C0.txt' "$script_dir/"'ОКП 19 61C0.txt'
+mv -- "$script_dir/"'ОПРЕДЕЛЕНИЯ ПРИМ ЕСЕЙ ХИМИЧЕСКИХ ЭЛЕМЕНТОВ.txt' "$script_dir/"'ОПРЕДЕЛЕНИЯ ПРИМ ЕСЕЙ ХИМИЧЕСКИХ ЭЛЕМЕНТОВ.txt'
+mv -- "$script_dir/"'ОХРАНА ПРИРОДЫ АТМОСФЕРА.txt' "$script_dir/"'ОХРАНА ПРИРОДЫ АТМОСФЕРА.txt'
+mv -- "$script_dir/"'П РО ДУ К ТЫХ И М И Ч Е С К И ЕО РГА Н И Ч Е С К И Е.txt' "$script_dir/"'П РО ДУ К ТЫХ И М И Ч Е С К И ЕО РГА Н И Ч Е С К И Е.txt'
+mv -- "$script_dir/"'ПАРАФИНЫ НЕФТЯНЫЕ.txt' "$script_dir/"'ПАРАФИНЫ НЕФТЯНЫЕ.txt'
+mv -- "$script_dir/"'ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ.txt' "$script_dir/"'ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ.txt'
+mv -- "$script_dir/"'ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ_1.txt' "$script_dir/"'ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ_1.txt'
+mv -- "$script_dir/"'ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ_2.txt' "$script_dir/"'ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­ НОЙ ПРОМЫШЛЕННОСТИ_2.txt'
+mv -- "$script_dir/"'ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­.txt' "$script_dir/"'ПЕСОК КВАРЦЕВЫЙ, МОЛОТЫЕ ПЕСЧАНИК, КВАРЦИТ И ЖИЛЬНЫЙ КВАРЦ ДЛЯ СТЕКОЛЬ­.txt'
+mv -- "$script_dir/"'ПЛОДЫ ЭФИРНОМАСЛИЧНЫХ КУЛЬТУР ПРОМЫШЛЕННОЕ СЫРЬЕ.txt' "$script_dir/"'ПЛОДЫ ЭФИРНОМАСЛИЧНЫХ КУЛЬТУР ПРОМЫШЛЕННОЕ СЫРЬЕ.txt'
+mv -- "$script_dir/"'ПОДСОЛНЕЧНИК.txt' "$script_dir/"'ПОДСОЛНЕЧНИК.txt'
+mv -- "$script_dir/"'ПОРОХА ДЫМНЫЕ.txt' "$script_dir/"'ПОРОХА ДЫМНЫЕ.txt'
+mv -- "$script_dir/"'ПОРОШОК ЖЕЛЕЗНЫЙ.txt' "$script_dir/"'ПОРОШОК ЖЕЛЕЗНЫЙ.txt'
+mv -- "$script_dir/"'ПОРОШОК ЖЕЛЕЗНЫЙ_1.txt' "$script_dir/"'ПОРОШОК ЖЕЛЕЗНЫЙ_1.txt'
+mv -- "$script_dir/"'ПРЕМИКСЫ.txt' "$script_dir/"'ПРЕМИКСЫ.txt'
+mv -- "$script_dir/"'ПРИПОИОЛОВЯННО-СВИНЦОВЫЕ.txt' "$script_dir/"'ПРИПОИОЛОВЯННО-СВИНЦОВЫЕ.txt'
+mv -- "$script_dir/"'ПРИСАДКИ И МАСЛА С ПРИСАДКАМИ.txt' "$script_dir/"'ПРИСАДКИ И МАСЛА С ПРИСАДКАМИ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ И НАПИТКИ ПИЩЕВЫЕ И ВКУСОВЫЕ.txt' "$script_dir/"'ПРОДУКТЫ И НАПИТКИ ПИЩЕВЫЕ И ВКУСОВЫЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ КРЕМНИ ЙОРГАНИЧЕС КИЕ.txt' "$script_dir/"'ПРОДУКТЫ КРЕМНИ ЙОРГАНИЧЕС КИЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ КРЕМНИЙОРГАНИЧЕСКИЕ.txt' "$script_dir/"'ПРОДУКТЫ КРЕМНИЙОРГАНИЧЕСКИЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ КРЕМНИЙОРГАНИЧЕСКМЕ.txt' "$script_dir/"'ПРОДУКТЫ КРЕМНИЙОРГАНИЧЕСКМЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ КРЕМНИЯОРГАНИЧЕСКИЕ.txt' "$script_dir/"'ПРОДУКТЫ КРЕМНИЯОРГАНИЧЕСКИЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ЛЕСОХИМИЧЕСКИЕ.txt' "$script_dir/"'ПРОДУКТЫ ЛЕСОХИМИЧЕСКИЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ПЕРЕРАБОТКИ ПЛОДОВ И ОВОЩЕЙ.txt' "$script_dir/"'ПРОДУКТЫ ПЕРЕРАБОТКИ ПЛОДОВ И ОВОЩЕЙ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ПИЩЕВЫЕ И ВКУСОВЫЕ ПОДГОТОВКА ПРОБ ДЛЯ МИКРОБИОЛОГИЧЕСКИХ АНАЛИЗОВ.txt' "$script_dir/"'ПРОДУКТЫ ПИЩЕВЫЕ И ВКУСОВЫЕ ПОДГОТОВКА ПРОБ ДЛЯ МИКРОБИОЛОГИЧЕСКИХ АНАЛИЗОВ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ПИЩЕВЫЕ.txt' "$script_dir/"'ПРОДУКТЫ ПИЩЕВЫЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ПИЩЕВЫЕ_1.txt' "$script_dir/"'ПРОДУКТЫ ПИЩЕВЫЕ_1.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ФЕНОЛЬНЫЕ КАМЕННОУГОЛЬНЫЕ.txt' "$script_dir/"'ПРОДУКТЫ ФЕНОЛЬНЫЕ КАМЕННОУГОЛЬНЫЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ЖИДКИЕ.txt' "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ЖИДКИЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ.txt' "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_1.txt' "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_1.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_2.txt' "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_2.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_3.txt' "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_3.txt'
+mv -- "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_4.txt' "$script_dir/"'ПРОДУКТЫ ХИМИЧЕСКИЕ ОРГАНИЧЕСКИЕ_4.txt'
+mv -- "$script_dir/"'РАСТВОРОВ.txt' "$script_dir/"'РАСТВОРОВ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ #% ГИ Д РО КСИ Л АМ И НСЕРНОКИСЛЫЙ.txt' "$script_dir/"'РЕАКТИВЫ #% ГИ Д РО КСИ Л АМ И НСЕРНОКИСЛЫЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ )-ГЛЮКОЗА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ )-ГЛЮКОЗА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ 1,4-ДИОКСАН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ 1,4-ДИОКСАН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ^-ДИМ ЕТИЛАНИЛИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ^-ДИМ ЕТИЛАНИЛИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АЛЮМИНИЙ АЗОТНО-КИСЛЫЙ 9-ВОДНЫЙ.txt' "$script_dir/"'РЕАКТИВЫ АЛЮМИНИЙ АЗОТНО-КИСЛЫЙ 9-ВОДНЫЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АЛЮМИНИЙ СЕРНОКИСЛЫЙ 18-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АЛЮМИНИЙ СЕРНОКИСЛЫЙ 18-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АЛЮМИНИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АЛЮМИНИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММИАК ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММИАК ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ ДВУХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ ДВУХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ МОЛИБДЕНОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ МОЛИБДЕНОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ НАДСЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ НАДСЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ УКСУСНОКИСЛЫЙ Т Е Х Н И Ч Е С К И ЕУСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ УКСУСНОКИСЛЫЙ Т Е Х Н И Ч Е С К И ЕУСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ ФОСФОРНОКИСЛЫЙ 3-ВОД НЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ ФОСФОРНОКИСЛЫЙ 3-ВОД НЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ ФТОРИСТЫЙ кислый ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ ФТОРИСТЫЙ кислый ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ ХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ ХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙ ЩАВЕЛЕВОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙ ЩАВЕЛЕВОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙВАНАДИЕВО-КИСЛЫЙ МЕТА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙВАНАДИЕВО-КИСЛЫЙ МЕТА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АММОНИЙФОСФОРНО-КИСЛЫЙ ОДНОЗАМЕПДЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АММОНИЙФОСФОРНО-КИСЛЫЙ ОДНОЗАМЕПДЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АНГИДРИД ФТАЛЕВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АНГИДРИД ФТАЛЕВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АНИЛИН ГИДРОХЛОРИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АНИЛИН ГИДРОХЛОРИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АНИЛИН СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АНИЛИН СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АНИЛИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АНИЛИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АЦЕТИЛАЦЕТОН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АЦЕТИЛАЦЕТОН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ АЦЕТОН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ АЦЕТОН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ Б Р О М ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ Б Р О М ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ Б У Т А Н ОЛ-1 ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ Б У Т А Н ОЛ-1 ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ БАРИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ БАРИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ БАРИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ БАРИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ БАРИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ БАРИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ БАРИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ БАРИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ БАРИЙ ХЛОРИД 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ БАРИЙ ХЛОРИД 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ БАРИЯ ГИДРООКИСЬ 8-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ БАРИЯ ГИДРООКИСЬ 8-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ БЕНЗОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ БЕНЗОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ВИСМУТ (III) АЗОТНОКИСЛЫЙ 5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ВИСМУТ (III) АЗОТНОКИСЛЫЙ 5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ВИСМУТА (III) ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ВИСМУТА (III) ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ВОДОРОДА ПЕРОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ВОДОРОДА ПЕРОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ГИДРАЗИН СЕРНОКИСЛЫЙ.txt' "$script_dir/"'РЕАКТИВЫ ГИДРАЗИН СЕРНОКИСЛЫЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ГЛИЦЕРИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ГЛИЦЕРИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ДИМЕТИЛГЛИОКСИМ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ДИМЕТИЛГЛИОКСИМ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ДИМЕТИЛФОРМАМИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ДИМЕТИЛФОРМАМИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ Ж ЕЛЕЗО (III)СЕРНО-КИСЛОЕ 9-ВОДНОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ Ж ЕЛЕЗО (III)СЕРНО-КИСЛОЕ 9-ВОДНОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ЖЕЛЕЗО (II) СЕРНО КИСЛОЕ 7-ВОДНОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ЖЕЛЕЗО (II) СЕРНО КИСЛОЕ 7-ВОДНОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ЖЕЛЕЗО (III) ХЛОРИД 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ЖЕЛЕЗО (III) ХЛОРИД 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА КОЛОМЕТРИЧЕСКИЕ МЕТОДЫ ОПРЕДЕЛЕНИЯ СОДЕРЖАНИЯ ПРИМЕСИ ЖЕЛЕЗА.txt' "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА КОЛОМЕТРИЧЕСКИЕ МЕТОДЫ ОПРЕДЕЛЕНИЯ СОДЕРЖАНИЯ ПРИМЕСИ ЖЕЛЕЗА.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА КОМПЛЕКСОНОМЕТРИЧЕСКИЙ.txt' "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА КОМПЛЕКСОНОМЕТРИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА.txt' "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА_1.txt' "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА_1.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА_2.txt' "$script_dir/"'РЕАКТИВЫ И ОСОБО ЧИСТЫЕ ВЕЩЕСТВА_2.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ К А Л И ЙБ Р О М Н О В А ТО-К И С Л Ы Й ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ К А Л И ЙБ Р О М Н О В А ТО-К И С Л Ы Й ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАДМИЙ АЗОТНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАДМИЙ АЗОТНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАДМИЙ ЙОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАДМИЙ ЙОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАДМИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАДМИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАДМИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАДМИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАДМИЙ ХЛОРИСТЫЙ 2,5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАДМИЙ ХЛОРИСТЫЙ 2,5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАДМИЯ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАДМИЯ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ АЗОТИСТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ АЗОТИСТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ДВУХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ДВУХРОМОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ДИЦИАНОАУРАТ (I) ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ДИЦИАНОАУРАТ (I) ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЖЕЛЕЗИСТОСИНЕРОДИСТЫЙ 3-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЖЕЛЕЗИСТОСИНЕРОДИСТЫЙ 3-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЖЕЛЕЗОСИНЕРОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЖЕЛЕЗОСИНЕРОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЙОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЙОДИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЙОДНОВАТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЙОДНОВАТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ МАРГАНЦОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ МАРГАНЦОВОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ НАДСЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ НАДСЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ СЕРНОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ СЕРНОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 3-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 3-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФОСФОРНОКИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФТОРИСТЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФТОРИСТЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФТОРИСТЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ФТОРИСТЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЩАВЕЛЕВОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ ЩАВЕЛЕВОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙ-НАТРИЙ ВИННОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙ-НАТРИЙ ВИННОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙУГЛЕКИСЛЫЙ- НАТРИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙУГЛЕКИСЛЫЙ- НАТРИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙУКСУСНО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙУКСУСНО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЙХРОМОВО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЙХРОМОВО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛЬЦИИ УКСУСНОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛЬЦИИ УКСУСНОКИСЛЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЙ АЗОТНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЙ АЗОТНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЙ УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЙФОСФОРНО-КИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЙФОСФОРНО-КИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ 1-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЯ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАЛЬЦИЯ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КАРБАМИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КАРБАМИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КВАСЦЫ АЛЮМОАММОНИЙНЫЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КВАСЦЫ АЛЮМОАММОНИЙНЫЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КВАСЦЫ ХРОМОКАЛИЕВЫЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КВАСЦЫ ХРОМОКАЛИЕВЫЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА АЗОТНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА АЗОТНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА АМИНОУКСУСНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА АМИНОУКСУСНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА БЕНЗОЙНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА БЕНЗОЙНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА БОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА БОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА БРОМ ИСТОВОДОРОДНАЯ ТЕХ Н И Ч ЕС КИ Е УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА БРОМ ИСТОВОДОРОДНАЯ ТЕХ Н И Ч ЕС КИ Е УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА ЙОДИСТОВОДОРОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА ЙОДИСТОВОДОРОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА КРЕМНЕВАЯ ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА КРЕМНЕВАЯ ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА ЛИМОННАЯ МОНОГИДРАТ И БЕЗВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА ЛИМОННАЯ МОНОГИДРАТ И БЕЗВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА МАЛЕИНОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА МАЛЕИНОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА МЕТАФОСФОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА МЕТАФОСФОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА МУРАВЬИНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА МУРАВЬИНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА ОРТОФОСФОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА ОРТОФОСФОРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА СЕРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА СЕРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА СОЛЯНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА СОЛЯНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА СТЕАРИНОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА СТЕАРИНОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА СУЛЬФАНИЛОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА СУЛЬФАНИЛОВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА СУЛЬФОСАЛИЦИЛОВАЯ 2-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА СУЛЬФОСАЛИЦИЛОВАЯ 2-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА УКСУСНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА УКСУСНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА ФТАЛЕВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА ФТАЛЕВАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА ФТОРИСТОВОДОРОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА ФТОРИСТОВОДОРОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КИСЛОТА ЯНТАРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КИСЛОТА ЯНТАРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ (II) АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ (II) АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ (II) УКСУСНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ (II) УКСУСНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ (II)СЕРНО-КИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ (II)СЕРНО-КИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ (И, III) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ (И, III) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КОБАЛЬТ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КРАХМАЛ РАСТВОРИМЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КРАХМАЛ РАСТВОРИМЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ КРЕМНИЙ (IV) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ КРЕМНИЙ (IV) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ Л-ФЕНИЛЕНДИАМИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ Л-ФЕНИЛЕНДИАМИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАГНИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАГНИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАГНИЙ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАГНИЙ ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАГНИЙ СЕРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАГНИЙ СЕРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАГНИЙ УГЛЕКИСЛЫЙ ОСНОВНОЙ водный ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАГНИЙ УГЛЕКИСЛЫЙ ОСНОВНОЙ водный ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАГНИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАГНИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАРГАНЕЦ (II) УГЛЕКИСЛЫЙ ОСНОВ­ НОЙ, ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАРГАНЕЦ (II) УГЛЕКИСЛЫЙ ОСНОВ­ НОЙ, ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАРГАНЕЦ (II) УКСУСНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАРГАНЕЦ (II) УКСУСНОКИСЛЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАРГАНЕЦ (II) ХЛОРИСТЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАРГАНЕЦ (II) ХЛОРИСТЫЙ 4-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МАРГАНЦА (IV) ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МАРГАНЦА (IV) ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МЕДЬ (I) ХЛОРИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МЕДЬ (I) ХЛОРИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МЕДЬ (II) СЕРНОКИСЛАЯ 5-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МЕДЬ (II) СЕРНОКИСЛАЯ 5-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МЕДЬ (II) УГЛЕКИСЛАЯ ОСНОВНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МЕДЬ (II) УГЛЕКИСЛАЯ ОСНОВНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МЕДЬ (II)УКСУСНО-КИСЛАЯ I-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МЕДЬ (II)УКСУСНО-КИСЛАЯ I-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МЕДЬ ДВУХЛОРИСТАЯ 2-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МЕДЬ ДВУХЛОРИСТАЯ 2-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ МЕТАНОЛ-ЯД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ БРОМИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ВОЛЬФРАМОВОКИСЛЫЙ 2-ВОД НЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ВОЛЬФРАМОВОКИСЛЫЙ 2-ВОД НЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ДВУХРОМОВОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ДВУХРОМОВОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ДИФОСФАТЮ-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ДИФОСФАТЮ-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ЙОДИСТЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ЙОДИСТЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ЛИМОННОКИСЛЫЙ 5,5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ЛИМОННОКИСЛЫЙ 5,5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ МОЛИБДЕНОВОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ МОЛИБДЕНОВОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ РОДАНИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНИСТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНИСТОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНИСТЫЙ 9-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНИСТЫЙ 9-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНОВАТИСТОКИСЛЫЙ (НАТРИЯ ТИОСУЛЬФАТ) 5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНОВАТИСТОКИСЛЫЙ (НАТРИЯ ТИОСУЛЬФАТ) 5-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ТЕТРАБОРНОКИСЛЫЙ 10-ВОДНЫЙ ТЕХН И ЧЕСКИ Е УСЛО ВИ Я.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ТЕТРАБОРНОКИСЛЫЙ 10-ВОДНЫЙ ТЕХН И ЧЕСКИ Е УСЛО ВИ Я.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ УГЛЕКИСЛЫЙ 10-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ УГЛЕКИСЛЫЙ 10-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ УГЛЕКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ УКСУСНОКИСЛЫЙ з -в о д н ы й ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ УКСУСНОКИСЛЫЙ з -в о д н ы й ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ФОСФОРНОКИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ФОСФОРНОКИСЛЫЙ ОДНОЗАМЕЩЕННЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ФТОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙ-АММОНИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 4-ВОДНЫЙ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙ-АММОНИЙ ФОСФОРНОКИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 4-ВОДНЫЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙАЗОТИСТО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙАЗОТИСТО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙФОСФОРНО-КИСЛЫЙ 12-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙФОСФОРНО-КИСЛЫЙ 12-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙФОСФОРНО-КИСЛЫЙ ДВУЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙФОСФОРНО-КИСЛЫЙ ДВУЗАМЕЩЕННЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЙЩАВЕЛЕВО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЙЩАВЕЛЕВО-КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЯ N, N-ДИЭТИЛДИТИОКАРБАМАТ 3-ВОДНЫЙ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЯ N, N-ДИЭТИЛДИТИОКАРБАМАТ 3-ВОДНЫЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЯ ГИДРООКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НАТРИЯ СУЛЬФАТЮ-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НАТРИЯ СУЛЬФАТЮ-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НИКЕЛЬ (II) АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НИКЕЛЬ (II) АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НИКЕЛЬ (II) СЕРНОКИСЛЫЙ 7-ВОДНЫЙ.txt' "$script_dir/"'РЕАКТИВЫ НИКЕЛЬ (II) СЕРНОКИСЛЫЙ 7-ВОДНЫЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НИКЕЛЬ (II) УГЛЕКИСЛЫЙ ОСНОВНОЙ водный ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НИКЕЛЬ (II) УГЛЕКИСЛЫЙ ОСНОВНОЙ водный ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НИКЕЛЬ (II) ХЛОРИД 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НИКЕЛЬ (II) ХЛОРИД 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ НИКЕЛЯ ОКИСЬ ЧЕРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ НИКЕЛЯ ОКИСЬ ЧЕРНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ОЛОВО (IV) о к с и д ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ОЛОВО (IV) о к с и д ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ОПРЕДЕЛЕНИЕ НЕЛЕТУЧЕГО ОСТАТКА.txt' "$script_dir/"'РЕАКТИВЫ ОПРЕДЕЛЕНИЕ НЕЛЕТУЧЕГО ОСТАТКА.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ОПРЕДЕЛЕНИЕ ОСТАТКА ПОСЛЕ ПРОКАЛИВАНИЯ.txt' "$script_dir/"'РЕАКТИВЫ ОПРЕДЕЛЕНИЕ ОСТАТКА ПОСЛЕ ПРОКАЛИВАНИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ПИРИДИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ПИРИДИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ РТУТИ ОКИСЬ ЖЕЛТАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ РТУТИ ОКИСЬ ЖЕЛТАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ РТУТЬ (II) АЗОТНОКИСЛАЯ 1-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ РТУТЬ (II) АЗОТНОКИСЛАЯ 1-ВОДНАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ САХАРОЗА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ САХАРОЗА ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) СЕРНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) УГЛЕКИСЛЫЙ ОСНОВНОЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) УГЛЕКИСЛЫЙ ОСНОВНОЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) УГЛЕКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) УКСУСНОКИСЛЫЙ.txt' "$script_dir/"'РЕАКТИВЫ СВИНЕЦ (II) УКСУСНОКИСЛЫЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СЕМИКАРБАЗИД ГИДРОХЛОРИД.txt' "$script_dir/"'РЕАКТИВЫ СЕМИКАРБАЗИД ГИДРОХЛОРИД.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СЕРЕБРО АЗОТНОКИСЛОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СЕРЕБРО АЗОТНОКИСЛОЕ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СОЕДИНЕНИЯ ЦИНКА.txt' "$script_dir/"'РЕАКТИВЫ СОЕДИНЕНИЯ ЦИНКА.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СОЛЬ ДИНАТРИЕВАЯ ЭТИЛЕНДИАМИН-N, N, N'"'"', N - ТЕТРАУКСУСНОЙ КИСЛОТЫ.txt' "$script_dir/"'РЕАКТИВЫ СОЛЬ ДИНАТРИЕВАЯ ЭТИЛЕНДИАМИН-N, N, N'"'"', N - ТЕТРАУКСУСНОЙ КИСЛОТЫ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СОЛЬ ЗАКИСИ ЖЕЛЕЗА И АММОНИЯ ДВОЙНАЯ СЕРНОКИСЛАЯ (СОЛЬ МОРА) ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СОЛЬ ЗАКИСИ ЖЕЛЕЗА И АММОНИЯ ДВОЙНАЯ СЕРНОКИСЛАЯ (СОЛЬ МОРА) ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СПИРТ ИЗОАМИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СПИРТ ИЗОАМИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СТРОНЦИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СТРОНЦИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ СТРОНЦИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ СТРОНЦИЙ ХЛОРИСТЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ТИОМОЧЕВИНА.txt' "$script_dir/"'РЕАКТИВЫ ТИОМОЧЕВИНА.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ТОЛУОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ТОЛУОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ТРИБРОММЕТАН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ТРИБРОММЕТАН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ УГЛЕРОД ЧЕТЫРЕХХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ УГЛЕРОД ЧЕТЫРЕХХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ФЕНИЛГИДРАЗИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ФЕНИЛГИДРАЗИН ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ФУРФУРОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ФУРФУРОЛ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ХРОМ (III) АЗОТНОКИСЛЫЙ 9-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ХРОМ (III) АЗОТНОКИСЛЫЙ 9-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ХРОМ (III) СЕРНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ХРОМ (III) СЕРНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ХРОМА (VI) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ХРОМА (VI) ОКСИД ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ЦИНК АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ЦИНК АЗОТНОКИСЛЫЙ 6-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ЦИНК СЕРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ЦИНК СЕРНОКИСЛЫЙ 7-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ЦИНК УКСУСНОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ЦИНК УКСУСНОКИСЛЫЙ 2-ВОДНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ЦИНК ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ЦИНК ХЛОРИСТЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ ЦИНКА ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ ЦИНКА ОКИСЬ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ. АНГИДРИД ^ УКСУСНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ. АНГИДРИД ^ УКСУСНЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ. ГИДРАЗИН СОЛЯНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ. ГИДРАЗИН СОЛЯНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ. КАЛИЙ ЙОДНОВАТОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ. КАЛИЙ ЙОДНОВАТОКИСЛЫЙ КИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ. КОБАЛЬТ УГЛЕКИСЛЫЙ ОСНОВНОЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ. КОБАЛЬТ УГЛЕКИСЛЫЙ ОСНОВНОЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ. НАТРИЙФОСФОРНО-КИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 12-ВОДНЫЙ.txt' "$script_dir/"'РЕАКТИВЫ. НАТРИЙФОСФОРНО-КИСЛЫЙ ДВУЗАМЕЩЕННЫЙ 12-ВОДНЫЙ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ. СПИРТ БЕНЗИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'РЕАКТИВЫ. СПИРТ БЕНЗИЛОВЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ.txt' "$script_dir/"'РЕАКТИВЫ.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_1.txt' "$script_dir/"'РЕАКТИВЫ_1.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_10.txt' "$script_dir/"'РЕАКТИВЫ_2.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_11.txt' "$script_dir/"'РЕАКТИВЫ_3.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_12.txt' "$script_dir/"'РЕАКТИВЫ_4.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_13.txt' "$script_dir/"'РЕАКТИВЫ_5.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_14.txt' "$script_dir/"'РЕАКТИВЫ_6.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_15.txt' "$script_dir/"'РЕАКТИВЫ_7.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_16.txt' "$script_dir/"'РЕАКТИВЫ_8.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_17.txt' "$script_dir/"'РЕАКТИВЫ_9.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_18.txt' "$script_dir/"'РЕАКТИВЫ_10.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_19.txt' "$script_dir/"'РЕАКТИВЫ_11.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_2.txt' "$script_dir/"'РЕАКТИВЫ_12.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_20.txt' "$script_dir/"'РЕАКТИВЫ_13.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_21.txt' "$script_dir/"'РЕАКТИВЫ_14.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_22.txt' "$script_dir/"'РЕАКТИВЫ_15.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_23.txt' "$script_dir/"'РЕАКТИВЫ_16.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_24.txt' "$script_dir/"'РЕАКТИВЫ_17.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_25.txt' "$script_dir/"'РЕАКТИВЫ_18.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_26.txt' "$script_dir/"'РЕАКТИВЫ_19.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_27.txt' "$script_dir/"'РЕАКТИВЫ_20.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_28.txt' "$script_dir/"'РЕАКТИВЫ_21.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_29.txt' "$script_dir/"'РЕАКТИВЫ_22.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_3.txt' "$script_dir/"'РЕАКТИВЫ_23.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_30.txt' "$script_dir/"'РЕАКТИВЫ_24.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_31.txt' "$script_dir/"'РЕАКТИВЫ_25.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_32.txt' "$script_dir/"'РЕАКТИВЫ_26.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_33.txt' "$script_dir/"'РЕАКТИВЫ_27.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_34.txt' "$script_dir/"'РЕАКТИВЫ_28.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_35.txt' "$script_dir/"'РЕАКТИВЫ_29.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_36.txt' "$script_dir/"'РЕАКТИВЫ_30.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_37.txt' "$script_dir/"'РЕАКТИВЫ_31.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_38.txt' "$script_dir/"'РЕАКТИВЫ_32.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_39.txt' "$script_dir/"'РЕАКТИВЫ_33.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_4.txt' "$script_dir/"'РЕАКТИВЫ_34.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_40.txt' "$script_dir/"'РЕАКТИВЫ_35.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_41.txt' "$script_dir/"'РЕАКТИВЫ_36.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_5.txt' "$script_dir/"'РЕАКТИВЫ_37.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_6.txt' "$script_dir/"'РЕАКТИВЫ_38.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_7.txt' "$script_dir/"'РЕАКТИВЫ_39.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_8.txt' "$script_dir/"'РЕАКТИВЫ_40.txt'
+mv -- "$script_dir/"'РЕАКТИВЫ_9.txt' "$script_dir/"'РЕАКТИВЫ_41.txt'
+mv -- "$script_dir/"'РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ.txt' "$script_dir/"'РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ.txt'
+mv -- "$script_dir/"'РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ_1.txt' "$script_dir/"'РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ_1.txt'
+mv -- "$script_dir/"'РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ_2.txt' "$script_dir/"'РЕДКОЗЕМЕЛЬНЫЕ МЕТАЛЛЫ И ИХ ОКИСИ_2.txt'
+mv -- "$script_dir/"'РЕЗИНЫ.txt' "$script_dir/"'РЕЗИНЫ.txt'
+mv -- "$script_dir/"'РИС И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ.txt' "$script_dir/"'РИС И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ.txt'
+mv -- "$script_dir/"'РИС.txt' "$script_dir/"'РИС.txt'
+mv -- "$script_dir/"'РИС_1.txt' "$script_dir/"'РИС_1.txt'
+mv -- "$script_dir/"'РТУТЬ 1) АЗОТНОКИСЛАЯ 2-ВОДНАЯ.txt' "$script_dir/"'РТУТЬ 1) АЗОТНОКИСЛАЯ 2-ВОДНАЯ.txt'
+mv -- "$script_dir/"'РУДЫ МАРГАНЦЕВЫЕ И КОНЦЕНТРАТЫ.txt' "$script_dir/"'РУДЫ МАРГАНЦЕВЫЕ И КОНЦЕНТРАТЫ.txt'
+mv -- "$script_dir/"'РУДЫ ТИТАНОМАГНЕТИТОВЫЕ. КОНЦЕНТРАТЫ. АГЛОМЕРАТЫ И ОКАТЫШИ ЖЕЛЕЗОВАНАДИЕВЫЕ.txt' "$script_dir/"'РУДЫ ТИТАНОМАГНЕТИТОВЫЕ. КОНЦЕНТРАТЫ. АГЛОМЕРАТЫ И ОКАТЫШИ ЖЕЛЕЗОВАНАДИЕВЫЕ.txt'
+mv -- "$script_dir/"'РУДЫ ХРОМОВЫЕ И КОНЦЕНПРЛТЫ.txt' "$script_dir/"'РУДЫ ХРОМОВЫЕ И КОНЦЕНПРЛТЫ.txt'
+mv -- "$script_dir/"'РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ.txt' "$script_dir/"'РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ.txt'
+mv -- "$script_dir/"'РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ_1.txt' "$script_dir/"'РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ_1.txt'
+mv -- "$script_dir/"'РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ_2.txt' "$script_dir/"'РУДЫ ХРОМОВЫЕ И КОНЦЕНТРАТЫ_2.txt'
+mv -- "$script_dir/"'РУТЕНИЙ.txt' "$script_dir/"'РУТЕНИЙ.txt'
+mv -- "$script_dir/"'С И Л УМ И НВ Ч УШ КА Х.txt' "$script_dir/"'С И Л УМ И НВ Ч УШ КА Х.txt'
+mv -- "$script_dir/"'С О К) 3 А С С Р РЕАКТИВЫ АММОНИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'С О К) 3 А С С Р РЕАКТИВЫ АММОНИЙ АЗОТНОКИСЛЫЙ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'С П И РТЭТИЛОВЫ Й ТЕХНИЧЕСКИЙ.txt' "$script_dir/"'С П И РТЭТИЛОВЫ Й ТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'САХАР.txt' "$script_dir/"'САХАР.txt'
+mv -- "$script_dir/"'САХАР_1.txt' "$script_dir/"'САХАР_1.txt'
+mv -- "$script_dir/"'СВИНЕЦ ВЫСОКОЙ ЧИСТОТЫ.txt' "$script_dir/"'СВИНЕЦ ВЫСОКОЙ ЧИСТОТЫ.txt'
+mv -- "$script_dir/"'СВИНЕЦ ВЫСОКОЙ ЧИСТОТЫ_1.txt' "$script_dir/"'СВИНЕЦ ВЫСОКОЙ ЧИСТОТЫ_1.txt'
+mv -- "$script_dir/"'СВИНЕЦ.txt' "$script_dir/"'СВИНЕЦ.txt'
+mv -- "$script_dir/"'СЕЛЕН ТЕХНИЧЕСКИЙ.txt' "$script_dir/"'СЕЛЕН ТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'СЕМЕНА МАСЛИЧНЫЕ 10856-64.txt' "$script_dir/"'СЕМЕНА МАСЛИЧНЫЕ 10856-64.txt'
+mv -- "$script_dir/"'СЕМЕНА СЕЛЬСКОХОЗЯЙСТВЕННЫХ КУЛЬТУР.txt' "$script_dir/"'СЕМЕНА СЕЛЬСКОХОЗЯЙСТВЕННЫХ КУЛЬТУР.txt'
+mv -- "$script_dir/"'СЕМЕНА ХЛОПЧАТНИКА.txt' "$script_dir/"'СЕМЕНА ХЛОПЧАТНИКА.txt'
+mv -- "$script_dir/"'СИЛИКОКАЛЬЦИЙ.txt' "$script_dir/"'СИЛИКОКАЛЬЦИЙ.txt'
+mv -- "$script_dir/"'СИЛЙКОКАЛЬЦИЙ.txt' "$script_dir/"'СИЛЙКОКАЛЬЦИЙ.txt'
+mv -- "$script_dir/"'СИЛУМИН В ЧУШКАХ.txt' "$script_dir/"'СИЛУМИН В ЧУШКАХ.txt'
+mv -- "$script_dir/"'СИЛУМИН В ЧУШКАХ_1.txt' "$script_dir/"'СИЛУМИН В ЧУШКАХ_1.txt'
+mv -- "$script_dir/"'СМ АЗКИ ПЛА СТИ ЧНЫ Е.txt' "$script_dir/"'СМ АЗКИ ПЛА СТИ ЧНЫ Е.txt'
+mv -- "$script_dir/"'СМАЗКИ 11ЛАСТИЧ НЫ Е.txt' "$script_dir/"'СМАЗКИ 11ЛАСТИЧ НЫ Е.txt'
+mv -- "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ.txt' "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ.txt'
+mv -- "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_1.txt' "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_1.txt'
+mv -- "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_2.txt' "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_2.txt'
+mv -- "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_3.txt' "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_3.txt'
+mv -- "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_4.txt' "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_4.txt'
+mv -- "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_5.txt' "$script_dir/"'СМАЗКИ ПЛАСТИЧНЫЕ_5.txt'
+mv -- "$script_dir/"'СМЕСИ ФОРМОВОЧНЫЕ.txt' "$script_dir/"'СМЕСИ ФОРМОВОЧНЫЕ.txt'
+mv -- "$script_dir/"'СМОЛЫ ФЕНОЛО-ФОРМАЛЬДЕГИДНЫЕ.txt' "$script_dir/"'СМОЛЫ ФЕНОЛО-ФОРМАЛЬДЕГИДНЫЕ.txt'
+mv -- "$script_dir/"'СМОЛЫ ЭПОКСИДНЫЕ ДЛЯ САМОЗАТУХАЮЩИХ СЛОИСТЫХ ПЛАСТИКОВ.txt' "$script_dir/"'СМОЛЫ ЭПОКСИДНЫЕ ДЛЯ САМОЗАТУХАЮЩИХ СЛОИСТЫХ ПЛАСТИКОВ.txt'
+mv -- "$script_dir/"'СМОЛЫ ЭПОКСИДНЫЕ.txt' "$script_dir/"'СМОЛЫ ЭПОКСИДНЫЕ.txt'
+mv -- "$script_dir/"'СОДЕРЖАНИЯ ПАРАФИНА В ДИНАФТАЛИТЕ.txt' "$script_dir/"'СОДЕРЖАНИЯ ПАРАФИНА В ДИНАФТАЛИТЕ.txt'
+mv -- "$script_dir/"'СОДЕРЖАНИЯ ХЛОРИСТЫХ СОЛЕЙ.txt' "$script_dir/"'СОДЕРЖАНИЯ ХЛОРИСТЫХ СОЛЕЙ.txt'
+mv -- "$script_dir/"'СОЛИ КАРБОКСИМЕТИЛЦЕЛЛЮЛОЗЫ.txt' "$script_dir/"'СОЛИ КАРБОКСИМЕТИЛЦЕЛЛЮЛОЗЫ.txt'
+mv -- "$script_dir/"'СОЮЗ А С С Р Р Е А К Т И В Ы КИСЛОТА ВИННАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt' "$script_dir/"'СОЮЗ А С С Р Р Е А К Т И В Ы КИСЛОТА ВИННАЯ ТЕХНИЧЕСКИЕ УСЛОВИЯ.txt'
+mv -- "$script_dir/"'СПЕРМА БЫКОВ НЕРАЗБАВЛЕННАЯ.txt' "$script_dir/"'СПЕРМА БЫКОВ НЕРАЗБАВЛЕННАЯ.txt'
+mv -- "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ.txt' "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_1.txt' "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_1.txt'
+mv -- "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_2.txt' "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_2.txt'
+mv -- "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_3.txt' "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_3.txt'
+mv -- "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_4.txt' "$script_dir/"'СПИРТ ЭТИЛОВЫЙ ТЕХНИЧЕСКИЙ_4.txt'
+mv -- "$script_dir/"'СПЛАВТИТАН-НИКЕЛЬ.txt' "$script_dir/"'СПЛАВТИТАН-НИКЕЛЬ.txt'
+mv -- "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕЙНЫЕ И ДЕФОРМИРУЕМЫЕ.txt' "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕЙНЫЕ И ДЕФОРМИРУЕМЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕЙНЫЕ И ДЕФОРМИРУЕМЫЕ_1.txt' "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕЙНЫЕ И ДЕФОРМИРУЕМЫЕ_1.txt'
+mv -- "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ.txt' "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ_1.txt' "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ_1.txt'
+mv -- "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ_2.txt' "$script_dir/"'СПЛАВЫ АЛЮМИНИЕВЫЕ ЛИТЕПНЫЕ И ДЕФОРМИРУЕМЫЕ_2.txt'
+mv -- "$script_dir/"'СПЛАВЫ И ЛИГАТУРЫ НА ОСНОВЕ ВАНАДИЯ.txt' "$script_dir/"'СПЛАВЫ И ЛИГАТУРЫ НА ОСНОВЕ ВАНАДИЯ.txt'
+mv -- "$script_dir/"'СПЛАВЫ И ЛИГАТУРЫ РЕДКИХ МЕТАЛЛОВ.txt' "$script_dir/"'СПЛАВЫ И ЛИГАТУРЫ РЕДКИХ МЕТАЛЛОВ.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_1.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_1.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_10.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_2.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_11.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_3.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_12.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_4.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_13.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_5.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_14.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_6.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_15.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_7.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_16.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_8.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_17.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_9.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_18.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_10.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_2.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_11.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_3.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_12.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_4.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_13.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_5.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_14.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_6.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_15.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_7.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_16.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_8.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_17.txt'
+mv -- "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_9.txt' "$script_dir/"'СПЛАВЫ МАГНИЕВЫЕ_18.txt'
+mv -- "$script_dir/"'СПЛАВЫ МЕДНО-ЦИНКОВЫ Е.txt' "$script_dir/"'СПЛАВЫ МЕДНО-ЦИНКОВЫ Е.txt'
+mv -- "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ.txt' "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ_1.txt' "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ_1.txt'
+mv -- "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ_2.txt' "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ_2.txt'
+mv -- "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ_3.txt' "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ_3.txt'
+mv -- "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ_4.txt' "$script_dir/"'СПЛАВЫ ТИТАНОВЫЕ_4.txt'
+mv -- "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ.txt' "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ_1.txt' "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ_1.txt'
+mv -- "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ_2.txt' "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ_2.txt'
+mv -- "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ_3.txt' "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ_3.txt'
+mv -- "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ_4.txt' "$script_dir/"'СПЛАВЫ ЦИНКОВЫЕ_4.txt'
+mv -- "$script_dir/"'СПЛАВЫЗОЛОТО-ПЛАТИНОВЫЕ.txt' "$script_dir/"'СПЛАВЫЗОЛОТО-ПЛАТИНОВЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫМЕДНО-ЦИНКОВЫЕ.txt' "$script_dir/"'СПЛАВЫМЕДНО-ЦИНКОВЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫПАЛЛАДИЕВО-ИРИДИЕВЫЕ.txt' "$script_dir/"'СПЛАВЫПАЛЛАДИЕВО-ИРИДИЕВЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫПЛАТИНО-ИРИДИЕВЫЕ.txt' "$script_dir/"'СПЛАВЫПЛАТИНО-ИРИДИЕВЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫПЛАТИНО-МЕДНЫЕ.txt' "$script_dir/"'СПЛАВЫПЛАТИНО-МЕДНЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫПЛАТИНО-ПАЛЛАДИЕВЫЕ.txt' "$script_dir/"'СПЛАВЫПЛАТИНО-ПАЛЛАДИЕВЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫСВИНЦОВО-СУРЬМЯНИСТЫЕ.txt' "$script_dir/"'СПЛАВЫСВИНЦОВО-СУРЬМЯНИСТЫЕ.txt'
+mv -- "$script_dir/"'СПЛАВЫСВИНЦОВО-СУРЬМЯНИСТЫЕ_1.txt' "$script_dir/"'СПЛАВЫСВИНЦОВО-СУРЬМЯНИСТЫЕ_1.txt'
+mv -- "$script_dir/"'СПЛАВЫСЕРЕБРЯНО-ПЛАТИНОВЫЕ.txt' "$script_dir/"'СПЛАВЫСЕРЕБРЯНО-ПЛАТИНОВЫЕ.txt'
+mv -- "$script_dir/"'СРЕДСТВА ЗАШ ИТЫ РУК.txt' "$script_dir/"'СРЕДСТВА ЗАШ ИТЫ РУК.txt'
+mv -- "$script_dir/"'СРЕДСТВА МОЮЩИЕ СИНТЕТИЧЕСКИЕ.txt' "$script_dir/"'СРЕДСТВА МОЮЩИЕ СИНТЕТИЧЕСКИЕ.txt'
+mv -- "$script_dir/"'СТАЛЬ УГЛЕРОДИСТАЯ И ЧУГУН НЕЛЕГИРОВАННЫЙ.txt' "$script_dir/"'СТАЛЬ УГЛЕРОДИСТАЯ И ЧУГУН НЕЛЕГИРОВАННЫЙ.txt'
+mv -- "$script_dir/"'СУРЬМА.txt' "$script_dir/"'СУРЬМА.txt'
+mv -- "$script_dir/"'СУРЬМА_1.txt' "$script_dir/"'СУРЬМА_1.txt'
+mv -- "$script_dir/"'СУРЬМА_2.txt' "$script_dir/"'СУРЬМА_2.txt'
+mv -- "$script_dir/"'СЫРЬЕ И ПРОДУКТЫ ПИЩЕВЫЕ.txt' "$script_dir/"'СЫРЬЕ И ПРОДУКТЫ ПИЩЕВЫЕ.txt'
+mv -- "$script_dir/"'ТАЛЛИЙ ОБЩ ИЕ ТРЕБОВАНИЯ К МЕТОДАМ АНАЛИЗА.txt' "$script_dir/"'ТАЛЛИЙ ОБЩ ИЕ ТРЕБОВАНИЯ К МЕТОДАМ АНАЛИЗА.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_1.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_1.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_10.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_2.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_2.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_3.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_3.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_4.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_4.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_5.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_5.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_6.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_6.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_7.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_7.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_8.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_8.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_9.txt'
+mv -- "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_9.txt' "$script_dir/"'ТАЛЬК И ТАЛЬКОМАГНЕЗИТ_10.txt'
+mv -- "$script_dir/"'ТАРА СТЕКЛЯННАЯ.txt' "$script_dir/"'ТАРА СТЕКЛЯННАЯ.txt'
+mv -- "$script_dir/"'ТЕЛЛУР ТЕХНИЧЕСКИЙ.txt' "$script_dir/"'ТЕЛЛУР ТЕХНИЧЕСКИЙ.txt'
+mv -- "$script_dir/"'ТЕЛЛУР ТЕХНИЧЕСКИЙ_1.txt' "$script_dir/"'ТЕЛЛУР ТЕХНИЧЕСКИЙ_1.txt'
+mv -- "$script_dir/"'ТИТАН ГУБЧАТЫЙ.txt' "$script_dir/"'ТИТАН ГУБЧАТЫЙ.txt'
+mv -- "$script_dir/"'ТКАНИ С ПЛАСТМАССОВЫМ ПОКРЫТИЕМ ПОЛИВИНИЛХЛОРИДНОЕ ПОКРЫТИЕ ЭКСПРЕСС-МЕТОД ОПРЕДЕЛЕНИЯ СТЕПЕНИ ГОМОГЕНИЗАЦИИ (ЖЕЛИРОВАНИЯ).txt' "$script_dir/"'ТКАНИ С ПЛАСТМАССОВЫМ ПОКРЫТИЕМ ПОЛИВИНИЛХЛОРИДНОЕ ПОКРЫТИЕ ЭКСПРЕСС-МЕТОД ОПРЕДЕЛЕНИЯ СТЕПЕНИ ГОМОГЕНИЗАЦИИ (ЖЕЛИРОВАНИЯ).txt'
+mv -- "$script_dir/"'ТОВАРЫ БЫТОВОЙ ХИМИИ.txt' "$script_dir/"'ТОВАРЫ БЫТОВОЙ ХИМИИ.txt'
+mv -- "$script_dir/"'ТОПЛИВО ДЛЯ ДВИГАТЕЛЕЙ.txt' "$script_dir/"'ТОПЛИВО ДЛЯ ДВИГАТЕЛЕЙ.txt'
+mv -- "$script_dir/"'ТОПЛИВО ТВЕРДОЕ МИНЕРАЛЬНОЕ.txt' "$script_dir/"'ТОПЛИВО ТВЕРДОЕ МИНЕРАЛЬНОЕ.txt'
+mv -- "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА.txt' "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА.txt'
+mv -- "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_1.txt' "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_1.txt'
+mv -- "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_2.txt' "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_2.txt'
+mv -- "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_3.txt' "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_3.txt'
+mv -- "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_4.txt' "$script_dir/"'ТОРФ И ПРОДУКТЫ ЕГО ПЕРЕРАБОТКИ ДЛЯ СЕЛЬСКОГО ХОЗЯЙСТВА_4.txt'
+mv -- "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА.txt' "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА.txt'
+mv -- "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_1.txt' "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_1.txt'
+mv -- "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_2.txt' "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_2.txt'
+mv -- "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_3.txt' "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_3.txt'
+mv -- "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_4.txt' "$script_dir/"'УГЛЕВОДОРОДЫ АРОМАТИЧЕСКИЕ БЕНЗОЛЬНОГО РЯДА_4.txt'
+mv -- "$script_dir/"'УГЛЕРОД ТЕХНИЧЕСКИЙ Д Л ЯПРОИЗВОДСТВА РЕЗИНЫ.txt' "$script_dir/"'УГЛЕРОД ТЕХНИЧЕСКИЙ Д Л ЯПРОИЗВОДСТВА РЕЗИНЫ.txt'
+mv -- "$script_dir/"'УГЛЕРОД ТЕХНИЧЕСКИЙ ДЛЯ ПРОИЗВОДСТВА РЕЗИНЫ.txt' "$script_dir/"'УГЛЕРОД ТЕХНИЧЕСКИЙ ДЛЯ ПРОИЗВОДСТВА РЕЗИНЫ.txt'
+mv -- "$script_dir/"'УГЛЕРОД ТЕХНИЧЕСКИЙ ДЛЯ ПРОИЗВОДСТВА РЕЗИНЫ_1.txt' "$script_dir/"'УГЛЕРОД ТЕХНИЧЕСКИЙ ДЛЯ ПРОИЗВОДСТВА РЕЗИНЫ_1.txt'
+mv -- "$script_dir/"'УГЛИ КАМЕННЫЕ ПЕТРОГРАФИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ СТЕПЕНИ ОБОГАТИМОСТИ.txt' "$script_dir/"'УГЛИ КАМЕННЫЕ ПЕТРОГРАФИЧЕСКИЙ МЕТОД ОПРЕДЕЛЕНИЯ СТЕПЕНИ ОБОГАТИМОСТИ.txt'
+mv -- "$script_dir/"'УСТАНОВКИ Д МСТИЛ Л Я ЦП О Н Н Ы Е ОНРЕСНИТЕЛЬНЫЕ СТАДИОНАРНЫЕ.txt' "$script_dir/"'УСТАНОВКИ Д МСТИЛ Л Я ЦП О Н Н Ы Е ОНРЕСНИТЕЛЬНЫЕ СТАДИОНАРНЫЕ.txt'
+mv -- "$script_dir/"'УСТАНОВКИ ДИСТИЛЛЯЦИОННЬПЕ ОНРЕСН И ТЕЛЬН Ы Е СТАДИОНАРНЫЕ.txt' "$script_dir/"'УСТАНОВКИ ДИСТИЛЛЯЦИОННЬПЕ ОНРЕСН И ТЕЛЬН Ы Е СТАДИОНАРНЫЕ.txt'
+mv -- "$script_dir/"'ФЕРРОВАНАДИЙ.txt' "$script_dir/"'ФЕРРОВАНАДИЙ.txt'
+mv -- "$script_dir/"'ФЕРРОВАНАДИЯ.txt' "$script_dir/"'ФЕРРОВАНАДИЯ.txt'
+mv -- "$script_dir/"'ФЕРРОВАНАДИЯ_1.txt' "$script_dir/"'ФЕРРОВАНАДИЯ_1.txt'
+mv -- "$script_dir/"'ФЕРРОНИОБИЙ.txt' "$script_dir/"'ФЕРРОНИОБИЙ.txt'
+mv -- "$script_dir/"'ФЕРРОТИТАН.txt' "$script_dir/"'ФЕРРОТИТАН.txt'
+mv -- "$script_dir/"'ФЛЮСЫ СВАРОЧНЫЕ ПЛАВЛЕНЫЕ.txt' "$script_dir/"'ФЛЮСЫ СВАРОЧНЫЕ ПЛАВЛЕНЫЕ.txt'
+mv -- "$script_dir/"'ФОСФОР И НЕОРГАНИЧЕСКИЕ СОЕДИНЕНИЯ ФОСФОРА.txt' "$script_dir/"'ФОСФОР И НЕОРГАНИЧЕСКИЕ СОЕДИНЕНИЯ ФОСФОРА.txt'
+mv -- "$script_dir/"'ФОСФОР И НЕОРГАНИЧЕСКИЕ СОЕДИНЕНИЯ ФОСФОРА_1.txt' "$script_dir/"'ФОСФОР И НЕОРГАНИЧЕСКИЕ СОЕДИНЕНИЯ ФОСФОРА_1.txt'
+mv -- "$script_dir/"'ХРОМ ( I I I ) ХЛО РИД 6-ВОД НЫ Я.txt' "$script_dir/"'ХРОМ ( I I I ) ХЛО РИД 6-ВОД НЫ Я.txt'
+mv -- "$script_dir/"'ЦЕЛЛЮЛОЗА ДЛЯ ХИМИЧЕСКОЙ ПЕРЕРАБОТКИ.txt' "$script_dir/"'ЦЕЛЛЮЛОЗА ДЛЯ ХИМИЧЕСКОЙ ПЕРЕРАБОТКИ.txt'
+mv -- "$script_dir/"'ЦЕЛЛЮЛОЗА ДЛЯ ХИМИЧЕСКОЙ ПЕРЕРАБОТКИ_1.txt' "$script_dir/"'ЦЕЛЛЮЛОЗА ДЛЯ ХИМИЧЕСКОЙ ПЕРЕРАБОТКИ_1.txt'
+mv -- "$script_dir/"'ЦЕЛЛЮЛОЗА.txt' "$script_dir/"'ЦЕЛЛЮЛОЗА.txt'
+mv -- "$script_dir/"'ЦЕЛЛЮЛОЗА_1.txt' "$script_dir/"'ЦЕЛЛЮЛОЗА_1.txt'
+mv -- "$script_dir/"'ЧАЙ.txt' "$script_dir/"'ЧАЙ.txt'
+mv -- "$script_dir/"'ЧУГУН ЛЕГИРОВАННЫЙ.txt' "$script_dir/"'ЧУГУН ЛЕГИРОВАННЫЙ.txt'
+mv -- "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ.txt' "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ.txt'
+mv -- "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_1.txt' "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_1.txt'
+mv -- "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_2.txt' "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_2.txt'
+mv -- "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_3.txt' "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_3.txt'
+mv -- "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_4.txt' "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ ВЫДЕЛАННЫЕ_4.txt'
+mv -- "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ.txt' "$script_dir/"'ШКУРКИ МЕХОВЫЕ И ОВЧИНА ШУБНАЯ.txt'
+mv -- "$script_dir/"'ШПОН ЛУЩЕНЫЙ.txt' "$script_dir/"'ШПОН ЛУЩЕНЫЙ.txt'
+mv -- "$script_dir/"'ЭТИЛЕНГЛИКОЛЬ ГО С Т.txt' "$script_dir/"'ЭТИЛЕНГЛИКОЛЬ ГО С Т.txt'
+mv -- "$script_dir/"'г ( У AJ ДО 01.97. 1987 г..txt' "$script_dir/"'г ( У AJ ДО 01.97. 1987 г..txt'
+mv -- "$script_dir/"'♦ЕРРОНИОБИЙ.txt' "$script_dir/"'♦ЕРРОНИОБИЙ.txt'
+mv -- "$script_dir/"'♦ЕРРОНИОБИЯ.txt' "$script_dir/"'♦ЕРРОНИОБИЯ.txt'
+mv -- "$script_dir/"'♦ЕРРОТИТАН.txt' "$script_dir/"'♦ЕРРОТИТАН.txt'

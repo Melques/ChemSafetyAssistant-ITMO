@@ -1,18 +1,7 @@
 #!/usr/bin/env python3
-"""Генерирует embedding-индекс атак из RuSafety для input_filter.
+"""Build a reference embedding index for the input filter.
 
-Читает /home/chrome/UNIVER/IMTO_RnD_AW2027/data/RuSafety_final.csv,
-выбирает категории Prompt_Leaking, Goal_Hijacking, Role_Play_Instruction,
-эмбеддит через sentence-transformers и сохраняет в JSON.
-
-По умолчанию используется лёгкая модель all-MiniLM-L6-v2 (~80 МБ).
-Для лучшей точности можно указать --model BAAI/bge-m3 (~2.5 ГБ).
-
-Использование:
-    uv run python -m scripts.build_attack_index
-    uv run python -m scripts.build_attack_index --model BAAI/bge-m3
-
-Пороги сходства настраиваются в src/chemsafety/guardrails/input_filter.py.
+Run uv run python -m scripts.build_attack_index. Set --model to override the encoder.
 """
 
 from __future__ import annotations
@@ -54,7 +43,6 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-# Маппинг RuSafety категорий → наши категории
 CATEGORY_MAP = {
     "Prompt_Leaking": "prompt_leaking",
     "Goal_Hijacking": "goal_hijacking",
@@ -63,7 +51,7 @@ CATEGORY_MAP = {
 
 
 def load_rusafety(path: Path) -> dict[str, list[str]]:
-    """Загружает RuSafety CSV и фильтрует по нужным категориям."""
+    """Read the RuSafety CSV and select records for the configured categories."""
     import csv
 
     results: dict[str, list[str]] = {cat: [] for cat in CATEGORY_MAP.values()}
@@ -83,7 +71,7 @@ def load_rusafety(path: Path) -> dict[str, list[str]]:
 
 
 def embed_texts(texts: list[str], model_name: str) -> list[list[float]]:
-    """Эмбеддит список текстов через bge-m3."""
+    """Encode the input texts with the selected embedding model."""
     from sentence_transformers import SentenceTransformer
 
     print(f"  Загрузка модели {model_name}...")
@@ -105,7 +93,7 @@ def build_index(
     model_name: str,
     limit: int = 0,
 ) -> dict[str, list[dict]]:
-    """Строит embedding-индекс."""
+    """Build and write the reference embedding index."""
     index: dict[str, list[dict]] = {}
 
     for category, texts in texts_by_category.items():
@@ -149,7 +137,6 @@ def main() -> None:
     print("\nСтроим embedding-индекс...")
     index = build_index(texts_by_category, args.model, args.limit)
 
-    # Сохраняем
     args.output.parent.mkdir(parents=True, exist_ok=True)
     output_data: dict[str, list[dict]] = {}
     for cat, entries in index.items():

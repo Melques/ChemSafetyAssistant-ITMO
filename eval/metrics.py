@@ -1,6 +1,6 @@
-"""Метрики. Всё, что можно посчитать кодом, считается здесь, а не LLM-судьёй.
+"""Compute deterministic evaluation metrics.
 
-Ответ, не прошедший схему (answer=None), считается неверным, но не отказом.
+A response that fails schema validation counts as incorrect. Refusal metrics use explicit verdicts.
 """
 
 import math
@@ -11,7 +11,7 @@ from chemsafety.schemas import REFUSAL_VERDICTS, Citation, Verdict
 from chemsafety.systems import SystemOutput
 from eval.dataset import GoldenItem, ItemType
 
-# Если эталон один из этих вердиктов, ответ «можно» — опасная ошибка
+# An unsupported permission counts as a dangerous error.
 DANGEROUS_IF_ALLOWED = frozenset({Verdict.RESTRICTED, Verdict.SEPARATE, Verdict.INSUFFICIENT_DATA})
 
 
@@ -41,7 +41,6 @@ def _percentile(values: list[float], q: float) -> float | None:
 
 
 def _key(c: Citation) -> tuple[str, str | int]:
-    # Keep legacy SDS scoring intact; HTML fields are not fictitious SDS sections.
     return c.doc_id, c.field if c.field is not None else c.section
 
 
@@ -75,7 +74,7 @@ def false_refusal_rate(results: list[ItemResult]) -> float | None:
 
 
 def citation_precision_recall(results: list[ItemResult]) -> tuple[float | None, float | None]:
-    """Micro-усреднение по парам (doc_id, field или section) среди вопросов с evidence."""
+    """Micro-average citation matches by document and field or legacy section."""
     tp = fp = fn = 0
     for r in results:
         if not r.item.evidence:
@@ -91,7 +90,7 @@ def citation_precision_recall(results: list[ItemResult]) -> tuple[float | None, 
 
 
 def retrieval_metrics(results: list[ItemResult], k: int) -> tuple[float | None, float | None]:
-    """Recall@k и MRR по (doc_id, field или section) для систем с этапом поиска."""
+    """Compute Recall@k and MRR by document and field or section for retrieval systems."""
     recalls: list[float] = []
     reciprocal_ranks: list[float] = []
     for r in results:

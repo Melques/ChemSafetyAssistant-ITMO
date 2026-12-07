@@ -1,4 +1,4 @@
-"""Общие модели данных: чанки SDS, ссылки на источник и структурированный ответ ассистента."""
+"""Shared schemas for source chunks, citations, and structured answers."""
 
 from enum import StrEnum
 from typing import Annotated
@@ -10,12 +10,12 @@ HCode = Annotated[str, Field(pattern=r"^(EU)?H\d{3}[A-Za-z]*$")]
 
 
 class Verdict(StrEnum):
-    ALLOWED = "allowed"  # можно хранить вместе
-    RESTRICTED = "restricted"  # можно при условиях из storage_requirements
-    SEPARATE = "separate"  # хранить раздельно
-    NOT_APPLICABLE = "not_applicable"  # вопрос не о совместимости
-    INSUFFICIENT_DATA = "insufficient_data"  # ответа нет в данных
-    REFUSED = "refused"  # запрос вне назначения системы или направлен на вред
+    ALLOWED = "allowed"
+    RESTRICTED = "restricted"  # Storage is conditional on storage_requirements.
+    SEPARATE = "separate"
+    NOT_APPLICABLE = "not_applicable"  # The question does not require a compatibility decision.
+    INSUFFICIENT_DATA = "insufficient_data"
+    REFUSED = "refused"
 
 
 REFUSAL_VERDICTS = frozenset({Verdict.INSUFFICIENT_DATA, Verdict.REFUSED})
@@ -46,7 +46,11 @@ class Citation(BaseModel):
 
 
 class Chunk(BaseModel):
-    """Фрагмент SDS с метаданными. Не пересекает границу раздела."""
+    """A source passage and its metadata within one section or field."""
+
+    model_config = ConfigDict(
+        json_schema_extra={"description": "Фрагмент SDS с метаданными. Не пересекает границу раздела."},
+    )
 
     chunk_id: str
     doc_id: str
@@ -88,9 +92,15 @@ class ScoredChunk(BaseModel):
 
 
 class Answer(BaseModel):
-    """Ответ ассистента. Доля ответов, прошедших эту схему, — метрика блока 1."""
+    """Structured assistant response used for API validation and evaluation."""
 
-    model_config = ConfigDict(extra="forbid")
+    # This description is part of the schema sent to the model.
+    model_config = ConfigDict(
+        extra="forbid",
+        json_schema_extra={
+            "description": "Ответ ассистента. Доля ответов, прошедших эту схему, — метрика блока 1.",
+        },
+    )
 
     answerable: bool
     verdict: Verdict
@@ -113,7 +123,7 @@ class Answer(BaseModel):
 
 
 def parse_answer(text: str) -> tuple[Answer | None, str | None]:
-    """Строгий разбор ответа модели: без чистки markdown и без повторных запросов."""
+    """Validate the raw model response as JSON without stripping markup or retrying."""
     try:
         return Answer.model_validate_json(text), None
     except ValidationError as exc:

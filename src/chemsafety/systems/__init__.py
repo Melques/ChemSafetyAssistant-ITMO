@@ -1,4 +1,4 @@
-"""Системы, которые сравнивает eval.run. Новая версия — это новый класс и строка в SYSTEMS."""
+"""Define the systems evaluated by eval.run and their shared output contract."""
 
 import importlib
 from dataclasses import dataclass, field
@@ -11,15 +11,15 @@ from chemsafety.tracing import Tracer
 
 @dataclass
 class SystemOutput:
-    raw_text: str  # ответ модели до разбора: нужен для анализа ошибок формата
-    answer: Answer | None  # None, если ответ не прошёл схему Answer
+    raw_text: str
+    answer: Answer | None
     error: str | None = None
-    # Ранжированная выдача поиска для Recall@k и MRR. None — у системы нет этапа поиска.
+    # None indicates a system without retrieval.
     retrieved: list[Citation] | None = None
     prompt_tokens: int = 0
     completion_tokens: int = 0
     cost_usd: float = 0.0
-    latency_s: float = 0.0  # заполняет eval.run
+    latency_s: float = 0.0
     tool_results: list[dict] = field(default_factory=list)
     # None for deterministic responses. A safe UI fallback must not make an
     # invalid raw model response count as valid JSON in evaluation.

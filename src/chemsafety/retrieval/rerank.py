@@ -1,4 +1,4 @@
-"""Переранжирование кандидатов cross-encoder'ом. Модель — retrieval.reranker_model в configs/default.yaml."""
+"""Cross-encoder reranking placeholder."""
 
 from chemsafety.schemas import ScoredChunk
 

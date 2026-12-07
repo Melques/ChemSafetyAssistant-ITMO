@@ -1,10 +1,9 @@
-"""Сборка data/processed/ghs.sqlite из PubChem для инструмента get_ghs.
+"""Placeholder for building the PubChem GHS database.
 
-CID по CAS:  https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/{cas}/cids/JSON
-GHS по CID:  https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/{cid}/JSON?heading=GHS+Classification
-Правила PubChem: не больше 5 запросов в секунду. Ответы кэшируйте, чтобы не скачивать повторно.
+Resolve a CID by CAS with PUG REST, then read GHS Classification through PUG View.
+Cache PubChem responses and observe the service's request limits.
 
-Запуск: uv run python scripts/build_ghs_db.py
+Run uv run python scripts/build_ghs_db.py.
 """
 
 

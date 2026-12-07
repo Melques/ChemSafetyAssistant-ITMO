@@ -1,4 +1,4 @@
-"""Golden set: формат записи и загрузка. Правила разметки — golden/README.md."""
+"""Load and validate golden-set records. See golden/README.md for the annotation format."""
 
 from enum import StrEnum
 from pathlib import Path
@@ -23,7 +23,7 @@ class Expected(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     verdict: Verdict
-    answer: str | None = None  # эталонный ответ для LLM-судьи
+    answer: str | None = None
     h_codes: list[HCode] = Field(default_factory=list)
 
 

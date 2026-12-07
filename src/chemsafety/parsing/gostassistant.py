@@ -1,5 +1,17 @@
 #!/usr/bin/env python3
-"""Сбор doc_id с поиска gostassistent.ru и (опционально) скачивание /doc/{uuid}.
+"""Collect GOSTAssistant search records and optionally download document pages."""
+import argparse
+import csv
+import http.cookiejar
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+_CLI_DESCRIPTION = """Сбор doc_id с поиска gostassistent.ru и (опционально) скачивание /doc/{uuid}.
 
 Два источника записей (достаточно указать один):
   --json-dir FOLDER   все *.json из папки (сохранённые из браузера ответы API)
@@ -16,16 +28,7 @@
   python collect_gost.py --json-dir chunks --outdir result
   python collect_gost.py --search-url "https://gostassistent.ru/api/search?types=1,8&oks=71" --cookies cookies.txt --outdir result --download
 """
-import argparse
-import csv
-import http.cookiejar
-import json
-import re
-import sys
-import time
-from pathlib import Path
 
-import requests
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
@@ -83,7 +86,7 @@ def total_pages(payload: dict | list) -> int:
 
 
 def apply_page(url: str, page: int, post_body: str | None) -> tuple[str, str | None]:
-    """Номер страницы: {page} в шаблоне -> подстановка, иначе добавляем &page=/ ?page=."""
+    """Substitute the page placeholder or add a page query parameter."""
     if post_body is not None and "{page}" in post_body:
         return url, post_body.replace("{page}", str(page))
     if "{page}" in url:
@@ -236,7 +239,7 @@ def download_docs(rows: list[dict], out: Path, session: requests.Session,
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
+    ap = argparse.ArgumentParser(description=_CLI_DESCRIPTION)
     ap.add_argument("--json-dir", type=Path, default=None)
     ap.add_argument("--search-url", default=None)
     ap.add_argument("--post-body", default=None, help="тело POST с {page} внутри, напр. '{\"page\":{page}}'")

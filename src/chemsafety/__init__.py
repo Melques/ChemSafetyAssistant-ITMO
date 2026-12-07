@@ -1,1 +1,1 @@
-"""Ассистент по химической безопасности: ответы по паспортам безопасности (SDS) со ссылками на источник."""
+"""Answer chemical-safety questions with citations to the source documents."""

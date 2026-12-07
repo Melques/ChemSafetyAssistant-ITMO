@@ -1,8 +1,6 @@
-"""Действие с последствиями: запись вещества в журнал хранения (data/processed/storage_log.sqlite).
+"""Storage-log stubs for proposing and confirming a write to data/processed/storage_log.sqlite.
 
-Агент может только предложить запись через propose_storage_entry, журнал при этом не меняется.
-Запись появляется только после confirm_storage_entry. Его вызывает UI, когда человек нажал
-«Подтвердить»; агенту этот инструмент не передаётся.
+The agent proposes a draft. The UI confirms the write after human approval.
 """
 
 from datetime import datetime
@@ -16,9 +14,9 @@ from chemsafety.tools import ToolError
 class StorageEntryProposal(BaseModel):
     substance: str
     cas: str = Field(pattern=CAS_PATTERN)
-    location: str  # шкаф или стеллаж
+    location: str
     quantity: str
-    justification: str  # почему это место подходит
+    justification: str
     citations: list[Citation]
 
 
@@ -29,10 +27,10 @@ class PendingAction(BaseModel):
 
 
 def propose_storage_entry(proposal: StorageEntryProposal) -> PendingAction | ToolError:
-    """Побочный эффект: только сохранение черновика действия. Журнал не меняется."""
+    """Save a draft for review without writing to the storage log."""
     raise NotImplementedError
 
 
 def confirm_storage_entry(action_id: str, approved_by: str) -> None:
-    """Побочный эффект: запись в журнал хранения. Вызывается только из UI."""
+    """Write a human-approved entry to the storage log."""
     raise NotImplementedError

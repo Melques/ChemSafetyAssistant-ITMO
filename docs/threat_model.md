@@ -35,7 +35,7 @@ These are functional checks, not results of an attack on a real model.
 - Source classes entered by the user are declarations, not automatically verified classifications.
 - The TRGS tool checks the documented historical rules against declared storage inputs.
   The caller is responsible for verifying their class sources, scope and risk assessment.
-- A local API and test mocks cannot be used to make claims about the course LLM's quality.
+- Use a live model run to assess the quality of its responses.
 
 The current golden set contains 64 examples, including 23 attack cases. Its examples are held out from prompts.
 See [the evaluation report](evaluation_report.md) for the measured API and local subsets.

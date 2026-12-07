@@ -1,9 +1,4 @@
-"""Разбиение SDS на 16 разделов.
-
-Заголовки бывают вида «SECTION 7», «РАЗДЕЛ 7», «ABSCHNITT 7», подразделы — «7.1», «7.2».
-Качество проверяется на 15–20 вручную размеченных документах: доля верно найденных границ
-разделов и правильность номеров страниц.
-"""
+"""Split safety data sheets into their 16 standard sections."""
 
 from dataclasses import dataclass
 
@@ -13,7 +8,7 @@ from chemsafety.parsing.pdf_to_text import PageText
 @dataclass
 class Section:
     doc_id: str
-    number: int  # 1..16
+    number: int
     title: str
     subsection: str | None
     page_start: int

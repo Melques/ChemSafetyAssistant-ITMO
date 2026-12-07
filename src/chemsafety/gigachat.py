@@ -48,7 +48,7 @@ class GigaChatClient:
         self._client = GigaChat(
             credentials=credentials,
             scope=settings.gigachat_scope or "",
-            verify_ssl_certs=False,  # GigaChat sandbox often uses self-signed
+            verify_ssl_certs=False,  # Sandbox deployments may use self-signed certificates.
             patch_httpx_request=False,
         )
 
@@ -59,7 +59,6 @@ class GigaChatClient:
         schema: type[BaseModel] | None = None,
         name: str = "gigachat",
     ) -> GigaChatResult:
-        # Build prompt from messages
         system = ""
         user_content = ""
         for msg in messages:
@@ -70,7 +69,6 @@ class GigaChatClient:
             else:
                 user_content = content
 
-        # Build request
         request_kwargs: dict[str, Any] = {
             "messages": [
                 {"role": "user", "content": user_content},
@@ -80,11 +78,9 @@ class GigaChatClient:
             "max_tokens": self.settings.max_tokens,
         }
 
-        # Add system prompt as part of user message
         if system:
             request_kwargs["messages"][0]["content"] = f"{system}\n\n{user_content}"
 
-        # Add JSON schema instruction if structured output requested
         if schema is not None and self.settings.structured_output:
             json_schema = json.dumps(
                 schema.model_json_schema(), ensure_ascii=False, indent=2

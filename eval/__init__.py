@@ -1,1 +1,1 @@
-"""Блок 2: сравнение baseline и версий на одном golden set одной командой (python -m eval.run)."""
+"""Compare baselines and system variants on a shared golden set with python -m eval.run."""

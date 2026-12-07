@@ -1,1 +1,1 @@
-"""Блок 4: поиск по чанкам SDS. Оценивается отдельно от ответа (Recall@k, MRR)."""
+"""Document retrieval, evaluated with Recall@k and MRR."""

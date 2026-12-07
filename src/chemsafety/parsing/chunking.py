@@ -1,7 +1,4 @@
-"""Нарезка разделов на чанки (chemsafety.schemas.Chunk). Чанк не пересекает границу раздела.
-
-Текущие карточки ILO находятся в data/processed/substances.csv; интеграция пока не реализована.
-"""
+"""Split SDS sections into chunks. Each chunk stays within a single section."""
 
 from dataclasses import dataclass
 

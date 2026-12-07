@@ -1,11 +1,11 @@
-"""Одна команда сравнивает baseline и версии на одном golden set.
+"""Compare system variants on the same golden set.
 
-    uv run python -m eval.run                                   # все системы
+    uv run python -m eval.run
     uv run python -m eval.run --systems baseline_closed_book --limit 10
-    uv run python -m eval.run --final                           # финальный прогон, попадает в git
+    uv run python -m eval.run --final
 
-Результаты: reports/<run_id>/ (по файлу на систему, summary.md, summary.json), трейсы: traces/<run_id>.jsonl.
-Системы, которые ещё не реализованы или не настроены, пропускаются с сообщением.
+Regular runs save per-system results and summaries in reports/<run_id>/ and traces
+in traces/<run_id>.jsonl. Final runs use the corresponding final/ directories.
 """
 
 import argparse

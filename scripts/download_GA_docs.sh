@@ -1,4 +1,4 @@
-# You need to insert Cookie and User-Agent strings. Also pages changing provide by hands
+# Supply Cookie and User-Agent values, and set the page number in the request URL.
 
 curl -o doc_ids_page_1.json 'https://gostassistent.ru/api/document/search/listing?types=1%2C8&oks=71&page=1' \
   --compressed \

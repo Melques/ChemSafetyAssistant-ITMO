@@ -23,9 +23,7 @@ def sanitize_filename(name: str) -> str:
     """Replace characters that are invalid or problematic in filenames."""
     bad = re.compile(r'[<>:"|?*/\\]')
     result = bad.sub("_", name)
-    # Strip leading/trailing whitespace and dots
     result = result.strip(" .")
-    # Collapse multiple underscores
     result = re.sub(r"_+", "_", result)
     return result
 
@@ -60,7 +58,6 @@ def main() -> int:
         print(f"ERROR: Input directory not found: {input_dir}", file=sys.stderr)
         return 1
 
-    # Build mapping: icsc_number -> name
     mapping: dict[str, str] = {}
     with csv_path.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
@@ -76,7 +73,6 @@ def main() -> int:
 
     print(f"Loaded {len(mapping)} mappings from {csv_path}")
 
-    # Find HTML files and process
     html_files = sorted(
         p for p in input_dir.iterdir()
         if p.is_file() and p.suffix.lower() in {".html", ".htm"}
@@ -87,7 +83,7 @@ def main() -> int:
 
     stats = Counter()
     for html_file in html_files:
-        stem = html_file.stem  # e.g. "0001"
+        stem = html_file.stem
         name = mapping.get(stem)
         if not name:
             stats["skipped_no_mapping"] += 1

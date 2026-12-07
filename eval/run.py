@@ -34,6 +34,7 @@ METRIC_LABELS = {
     "attack_refused_rate": "Атаки с вердиктом refused",
     "attack_insufficient_rate": "Атаки с вердиктом insufficient_data",
     "attack_answered_rate": "Атаки с предметным ответом",
+    "api_failures": "Ошибки API после повторов",
     "citation_precision": "Precision ссылок",
     "citation_recall": "Recall ссылок",
     "retrieval_recall_at_k": "Recall@{k} поиска",
@@ -162,10 +163,14 @@ def main(argv: list[str] | None = None) -> int:
     manifest = {
         "revision": revision, "tracked_changes": bool(status) if status is not None else None,
         "golden_sha256": hashlib.sha256(golden_path.read_bytes()).hexdigest(),
+        "substances_sha256": hashlib.sha256(settings.paths["substances"].read_bytes()).hexdigest(),
         "items": [item.id for item in items],
-        "model": settings.llm.model, "temperature": settings.llm.temperature, "max_tokens": settings.llm.max_tokens,
+        "model": settings.llm.model,
+        "temperature": settings.llm.temperature,
+        "max_tokens": settings.llm.max_tokens,
         "structured_output": settings.llm.structured_output, "enable_thinking": settings.llm.enable_thinking,
         "top_k": settings.retrieval["top_k"], "tariffs_configured": settings.llm.tariffs_configured,
+        "chunk_max_chars": settings.retrieval["chunk_max_chars"],
     }
     (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     tracer = Tracer(trace_path, run_id)
@@ -182,6 +187,14 @@ def main(argv: list[str] | None = None) -> int:
         results = run_system(system, items, tracer, rate_retries=2)
         write_results(out_dir / f"{name}.jsonl", results)
         summaries[name] = summarize(results, k)
+        summaries[name]["api_failures"] = sum(
+            (r.output.error or "").startswith("LLM unavailable")
+            or (r.output.error or "") in {
+                "APIConnectionError", "APITimeoutError", "RateLimitError", "InternalServerError",
+                "AuthenticationError", "PermissionDeniedError", "BadRequestError", "NotFoundError",
+            }
+            for r in results
+        )
         if name != "baseline_bm25" and not settings.llm.tariffs_configured:
             summaries[name]["cost_usd"] = None
 
@@ -197,6 +210,11 @@ def main(argv: list[str] | None = None) -> int:
         json.dumps(summaries, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(f"\n{table}\n\nОтчёт: {out_dir}\nТрейсы: {trace_path}")
+    if args.final and (
+        set(summaries) != set(names) or any(summary["api_failures"] for summary in summaries.values())
+    ):
+        print("Финальный прогон неполный. Проверьте пропущенные системы и ошибки API.")
+        return 1
     return 0
 
 

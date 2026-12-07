@@ -74,6 +74,11 @@ uv run pytest -q
 uv run python -m eval.run --systems baseline_closed_book,v1_rag,v2_agent
 ```
 
+The recorded comparison subset is selected by `--items eval/defense_ids.json`. For a final run,
+add `--final` and inspect its manifest, answers and traces before including them in the submission.
+The [judge workflow](docs/evaluation_report.md#judge-calibration-workflow) prepares an independent
+human review sample and compares its labels with model judgments.
+
 The [golden set](golden/golden_set.jsonl) cites fields and exact quotes from the source HTML cards.
 Retrieval and citation metrics match the card identifier and field.
 The [annotation guide](golden/README.md) describes the format and coverage.
@@ -81,7 +86,7 @@ Tests exercise synthetic scenarios, check references against the actual cards, a
 
 CLI/UI traces — `traces/`, comparison results — `reports/`. They record document decisions,
 tool inputs/outputs, model calls, tokens, cost at configured rates, and time.
-Warehouse journal logging, dense/hybrid search, and LLM-judge remain outside the current implementation.
+Warehouse journal logging and dense/hybrid search remain outside the current implementation.
 
 More: [architecture](docs/architecture.md), [checks and limits](docs/threat_model.md),
 [data description](data/README.md),

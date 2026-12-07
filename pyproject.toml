@@ -13,7 +13,6 @@ dependencies = [
     "requests>=2.34.2",
     "snowballstemmer>=3,<4",
     "streamlit>=1.40,<2",
-    "sentence-transformers>=5.0",
 ]
 
 [dependency-groups]

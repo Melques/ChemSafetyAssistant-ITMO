@@ -44,7 +44,9 @@ class LLMClient:
         if schema is not None and self.settings.structured_output:
             kwargs["response_format"] = json_schema_format(schema)
         if self.settings.enable_thinking is not None:
-            kwargs["extra_body"] = {"chat_template_kwargs": {"enable_thinking": self.settings.enable_thinking}}
+            kwargs["extra_body"] = {
+                "chat_template_kwargs": {"enable_thinking": self.settings.enable_thinking}
+            }
 
         with self.tracer.span("llm", name, model=self.settings.model, messages=messages) as span:
             try:

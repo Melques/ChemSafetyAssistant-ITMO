@@ -4,8 +4,8 @@ import argparse
 import hashlib
 import json
 import random
-from itertools import zip_longest
 from collections.abc import Hashable, Sequence
+from itertools import zip_longest
 from pathlib import Path
 
 from pydantic import BaseModel, ConfigDict, StrictBool

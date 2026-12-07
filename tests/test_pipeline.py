@@ -11,7 +11,7 @@ from chemsafety.agent import Agent
 from chemsafety.config import load_settings
 from chemsafety.corpus import Corpus, contained_file
 from chemsafety.guardrails.input_filter import contains_injection
-from chemsafety.identity import Resolver
+from chemsafety.identity import Resolver, is_compatibility_question, requested_fields
 from chemsafety.llm import LLMResult
 from chemsafety.retrieval.bm25 import BM25Index
 from chemsafety.schemas import Answer, Citation, Verdict
@@ -155,6 +155,19 @@ def test_unknown_concentration_not_inferred_from_cas(tmp_path, fixture_corpus):
 def test_selected_document_conflicting_with_name_is_rejected(fixture_corpus):
     corpus, _, _ = fixture_corpus
     assert Resolver(corpus).resolve("Тестовое вещество бета: хранение", ["test_1"]).reason
+
+
+def test_identity_does_not_join_words_from_separate_mentions(fixture_corpus):
+    corpus, _, _ = fixture_corpus
+    corpus.records["test_1"]["name"] = "ХЛОРИД КАЛЬЦИЯ"
+    corpus.records["test_2"]["name"] = "ХЛОРИД ЦИНКА"
+    corpus.records["test_3"]["name"] = "ЦИНК"
+    question = "Можно ли поставить хлорид кальция на одну полку с цинком?"
+    assert Resolver(corpus).resolve(question).doc_ids == ["test_1", "test_3"]
+    assert is_compatibility_question(question)
+    assert not is_compatibility_question("Что указано в карточке о хранении вместе?")
+    assert requested_fields("Что плавится раньше?") == {"melting_point"}
+    assert "inhalation_first_aid" in requested_fields("Что делать при вдыхании паров?")
 
 
 def test_duplicate_cas_requires_explicit_selection(fixture_corpus):

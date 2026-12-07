@@ -5,8 +5,10 @@ from pathlib import Path
 import pytest
 
 from chemsafety.corpus import Corpus
+from chemsafety.llm import LLMResult
 from chemsafety.schemas import Verdict
 from eval.dataset import load_golden
+from eval.judge import JudgeVerdict, compare_labels, judge_answer, write_rows
 from eval.metrics import summarize
 from eval.run import format_summary, main, run_system
 
@@ -36,6 +38,26 @@ def test_summary_table_has_a_row_per_metric(make_item, make_output):
     table = format_summary({"fake": summarize(results, k=5)}, k=5)
     assert "| Валидный JSON | 1.000 |" in table
     assert "| Recall@5 поиска | — |" in table
+
+
+def test_judge_uses_structured_output_and_compares_matched_ids(tmp_path):
+    class FakeJudge:
+        def chat(self, messages, *, schema, name):
+            assert schema is JudgeVerdict and name == "judge_answer"
+            assert json.loads(messages[1]["content"])["citations"] == ["evidence"]
+            return LLMResult('{"correct":true,"complete":false,"faithful":true,"reason":"partial"}', 0, 0, 0)
+
+    predicted = judge_answer("question", "reference", "candidate", ["evidence"], client=FakeJudge())
+    assert predicted.correct and not predicted.complete and predicted.faithful
+    left, right = tmp_path / "left.jsonl", tmp_path / "right.jsonl"
+    a = {"id": "a", **predicted.model_dump()}
+    b = {"id": "b", **predicted.model_dump(), "correct": False}
+    write_rows(left, [a, b])
+    write_rows(right, [b, {**a, "complete": True}])
+    score = compare_labels(left, right)
+    assert score["n"] == 2
+    assert score["labels"]["correct"]["cohen_kappa"] == 1
+    assert score["labels"]["complete"]["disagreements"] == ["a"]
 
 
 def test_load_golden_rejects_inconsistent_labels(tmp_path):

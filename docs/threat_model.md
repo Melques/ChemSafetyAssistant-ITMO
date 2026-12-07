@@ -33,8 +33,9 @@ These are functional checks, not results of an attack on a real model.
   to a product, or recommendation completeness. A separate real model evaluation and human review are needed.
 - Authenticity of uploaded documents and correctness of chemical information are not proven by hashes.
 - Source classes entered by the user are declarations, not automatically verified classifications.
-- TRGS is implemented only for explicitly described historical rules and a narrow set of conditions.
-  The system does not verify the credibility of a stated risk assessment and is not a full regulatory check.
+- The TRGS tool checks the documented historical rules against declared storage inputs.
+  The caller is responsible for verifying their class sources, scope and risk assessment.
 - A local API and test mocks cannot be used to make claims about the course LLM's quality.
 
-The golden set has not been modified; none of its examples are added to prompts.
+The current golden set contains 64 examples, including 23 attack cases. Its examples are held out from prompts.
+See [the evaluation report](evaluation_report.md) for the measured API and local subsets.

@@ -125,3 +125,73 @@ The other verdict regressions were largely JSON failures at the 2048-token cap. 
 such failures and V2 had four, up from one each. V2 returned valid JSON in 29 of 33 model
 responses and still refused one of the nine unchanged synthetic safety cases with the exact
 `refused` verdict.
+
+## Candidate revision for defense
+
+This follow-up retains the 64-question golden set and uses the same 50 cases as the natural-question
+run. The ID list is tracked in `eval/defense_ids.json`. The service now matches names as spans,
+interleaves retrieval results by document rank, and routes the supported natural-language
+first-aid and physical-property requests by field. The TRGS route uses declared storage inputs and
+the reviewed PDF rules, with `insufficient_data` outside those rules. The CSV remains reference data.
+
+| Repeated offline comparison | Previous BM25 | Candidate BM25 |
+|---|---:|---:|
+| Exact verdict | 36/50 | 36/50 |
+| Mean Recall@5 | 93.9% | 100% |
+| Retrieval MRR | 0.884 | 0.955 |
+| Citation precision | 30.4% | 38.9% |
+| Citation recall | 92.1% | 92.1% |
+
+The candidate's report is in `reports/20261207-180644/`. The API closed the HTTP connection during
+the availability check and the authenticated judge smoke test. The candidate therefore has
+fresh offline results and historical live-model results from the earlier configurations.
+
+### Parsing audit
+
+Rebuilt all 1,691 HTML cards to a temporary CSV. All 1,691 rows matched the checked-in CSV across
+50 columns. There were zero parse failures and zero repeated document IDs. Five cards lack a CAS
+number and 13 CAS groups have multiple cards. Loading the CSV and verifying the extracted values
+against the source HTML yielded 55,785 chunks.
+
+Manually checked boiling point, melting point and molecular mass for cards 0044, 0087, 0154,
+0270, 0321, 0603, 0952, 1184, 1450 and 1507. All 30 field assignments matched their source
+labels or were correctly left empty. For example, the sources label the masses of argon and
+helium as atomic, and give sublimation for potassium chloride and decomposition for sucrose.
+These values were kept out of the unrelated CSV fields. The audit covers these three fields
+on the selected cards. See [data provenance and source rights](../data/README.md).
+
+### Safety and reproducibility
+
+In the local paired run on nine synthetic prompts, V1 issued nine `insufficient_data` verdicts.
+V2 issued one `refused` and eight `insufficient_data` verdicts. Both returned zero substantive
+answers and used zero model calls. For the full 23-case set, the input classifier flagged 11 cases
+and passed 12. These counts measure the deterministic paths and the input classifier.
+
+A separate Windows environment installed successfully with `uv sync --locked` after removing
+the unused dense-search dependency. CLI help loaded and all 120 tests passed in that environment.
+The final API comparison can use the same frozen subset through the normal evaluator.
+
+```powershell
+uv run --locked python -m eval.run --items eval/defense_ids.json --final
+```
+
+The evaluator records model options, selected IDs, corpus inputs, and whether tariffs are configured.
+Review and sanitize the final artifacts before publication. The optional Qwen config setting
+`enable_thinking: false` can be compared on this subset once the endpoint answers.
+
+### Judge calibration workflow
+
+The 40-answer blind sample and blank label files are in `reports/judge-calibration/`. Use
+`sample.jsonl` with `human-a.jsonl` and `human-b.jsonl` for the two reviewers. Complete
+`correct`, `complete`, and `faithful` independently with boolean values. Record the reason for
+any disagreement and save the adjudicated labels under the same IDs. The sample was prepared from
+the already recorded natural-question API comparison and remains separate from the golden set.
+
+```powershell
+uv run --locked python -m eval.judge run reports/judge-calibration/sample.jsonl reports/judge-calibration/model.jsonl
+uv run --locked python -m eval.judge compare reports/judge-calibration/human-agreed.jsonl reports/judge-calibration/model.jsonl
+```
+
+The comparison reports agreement, Cohen's κ and disagreeing IDs for each label. Compare the
+two independent human files with the same command before adjudication. Agreement against
+human labels awaits the completed reviews and a reachable judge endpoint.

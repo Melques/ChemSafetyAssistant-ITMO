@@ -57,11 +57,10 @@ amended 19 November 2014. SHA-256:
 This edition is not the latest for practical use. Official publications:
 [BAuA — TRGS 510](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-510).
 
-Nevertheless, it is a solid, well-documented standard that remains the foundation
-of the chemical safety educational course. The compatibility table
-`data/reference/trgs510_compatibility.csv` (301 class pairs) provides a verdict
-for every TRGS class combination and is used as the primary source for
-joint storage decisions.
+The deployed rule checker uses the two reviewed cases below. The compatibility table
+`data/reference/trgs510_compatibility.csv` remains reference data. A storage decision requires
+the conditions and source evidence for the applicable rule. The caller provides the storage
+classes and their sources, storage mode, quantity, and warehouse scope.
 
 A narrow scope rule is verified: §1(4), item 3, PDF page 5, excludes
 `bulk materials stored in bulk`. Input `loose_bulk` means bulk storage without packaging,
@@ -91,8 +90,7 @@ V2 verifies source ownership in the output, exact quote presence, and literal or
 structured fields/H-codes. The model's general answer remains a paraphrase: these checks
 do not prove logical entailment of every sentence from the source.
 
-The schema preserves old SDS links to avoid changing the existing golden set.
-Metrics distinguish HTML field from SDS section; there is no automatic false match.
+The schema accepts legacy SDS links alongside the ICSC field citations used in the current golden set.
 
 ## Launch and reproducibility
 

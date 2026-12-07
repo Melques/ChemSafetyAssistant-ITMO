@@ -74,10 +74,10 @@ uv run pytest -q
 uv run python -m eval.run --systems baseline_closed_book,v1_rag,v2_agent
 ```
 
-The golden set was **not modified** during pipeline implementation. Existing SDS locators in it
-are not equated to new HTML fields; citation metrics require accounting for this incompatibility.
-New tests use separate synthetic fixtures, real cards, and API transport mocking.
-These tests are not an evaluation of a real model's quality or a chemical expert review.
+The [golden set](golden/golden_set.jsonl) cites fields and exact quotes from the source HTML cards.
+Retrieval and citation metrics match the card identifier and field.
+The [annotation guide](golden/README.md) describes the format and coverage.
+Tests exercise synthetic scenarios, check references against the actual cards, and mock the model API.
 
 CLI/UI traces — `traces/`, comparison results — `reports/`. They record document decisions,
 tool inputs/outputs, model calls, tokens, cost at configured rates, and time.

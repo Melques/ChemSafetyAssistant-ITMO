@@ -75,7 +75,7 @@ def false_refusal_rate(results: list[ItemResult]) -> float | None:
 
 
 def citation_precision_recall(results: list[ItemResult]) -> tuple[float | None, float | None]:
-    """Micro-усреднение по парам (doc_id, section) среди вопросов с evidence."""
+    """Micro-усреднение по парам (doc_id, field или section) среди вопросов с evidence."""
     tp = fp = fn = 0
     for r in results:
         if not r.item.evidence:
@@ -91,7 +91,7 @@ def citation_precision_recall(results: list[ItemResult]) -> tuple[float | None, 
 
 
 def retrieval_metrics(results: list[ItemResult], k: int) -> tuple[float | None, float | None]:
-    """Recall@k и MRR по (doc_id, section). Системы без этапа поиска (retrieved=None) пропускаются."""
+    """Recall@k и MRR по (doc_id, field или section) для систем с этапом поиска."""
     recalls: list[float] = []
     reciprocal_ranks: list[float] = []
     for r in results:

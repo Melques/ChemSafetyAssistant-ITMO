@@ -1,7 +1,9 @@
 import json
+from pathlib import Path
 
 import pytest
 
+from chemsafety.corpus import Corpus
 from chemsafety.schemas import Verdict
 from eval.dataset import load_golden
 from eval.metrics import summarize
@@ -47,6 +49,26 @@ def test_load_golden_rejects_inconsistent_labels(tmp_path):
     path.write_text(json.dumps(record) + "\n", encoding="utf-8")
     with pytest.raises(ValueError, match="answerable"):
         load_golden(path)
+
+
+def test_golden_evidence_points_to_real_icsc_chunks():
+    root = Path(__file__).resolve().parents[1]
+    items = load_golden(root / "golden/golden_set.jsonl")
+    assert len(items) >= 50
+    assert len({item.question for item in items}) == len(items)
+    corpus = Corpus.load(root / "data/processed/substances.csv", root / "data/raw/sds/ILO")
+    chunks_by_field = {}
+    for chunk in corpus.chunks:
+        key = (chunk.doc_id, chunk.field, chunk.source)
+        chunks_by_field.setdefault(key, []).append(chunk.text)
+
+    for item in items:
+        for citation in item.evidence:
+            key = (citation.doc_id, citation.field, citation.source)
+            assert citation.section is None and citation.page is None, item.id
+            assert citation.quote and any(
+                citation.quote in text for text in chunks_by_field.get(key, ())
+            ), (item.id, key)
 
 
 def test_main_reports_empty_golden_set(tmp_path, capsys):

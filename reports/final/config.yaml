@@ -1,0 +1,23 @@
+llm:
+  temperature: 0
+  max_tokens: 2048
+  structured_output: true
+  enable_thinking: false
+paths:
+  raw_sds: data/raw/sds
+  substances: data/processed/substances.csv
+  compatibility: data/reference/trgs510_compatibility.csv
+  processed: data/processed
+  chunks: data/processed/chunks.jsonl
+  ghs_db: data/processed/ghs.sqlite
+  storage_log: data/processed/storage_log.sqlite
+  golden: golden/golden_set.jsonl
+  dev_pool: golden/dev_pool.jsonl
+  reports: reports
+  traces: traces
+retrieval:
+  top_k: 5
+  chunk_max_chars: 1500
+  method: bm25
+agent:
+  max_steps: 1

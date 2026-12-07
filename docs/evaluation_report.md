@@ -194,4 +194,74 @@ uv run --locked python -m eval.judge compare reports/judge-calibration/human-agr
 
 The comparison reports agreement, Cohen's κ and disagreeing IDs for each label. Compare the
 two independent human files with the same command before adjudication. Agreement against
-human labels awaits the completed reviews and a reachable judge endpoint.
+human labels awaits completed reviews and judge outputs.
+
+## Final API run
+
+The restored course API completed all 50 cases in each mode. The run used Qwen
+`qwen3.8-27b`, temperature 0, a 2,048-token output limit, structured output enabled,
+and `enable_thinking: false`. The input IDs and corpus hashes are frozen in the
+[manifest](../reports/final/manifest.json). The [configuration](../reports/final/config.yaml),
+[summary](../reports/final/summary.md), per-system responses, and
+[trace](../traces/final/trace.jsonl) are stored alongside the report.
+
+```powershell
+uv run --locked python -m eval.run --config reports/final/config.yaml --items eval/defense_ids.json --final
+```
+
+| Metric | Closed book | BM25 | V1 RAG | V2 agent |
+|---|---:|---:|---:|---:|
+| Exact verdict | 17/50 (34%) | 36/50 (72%) | 38/50 (76%) | 39/50 (78%) |
+| Valid JSON among API responses | 50/50 | — | 32/32 | 32/32 |
+| Citation precision / recall | — / 0% | 38.9% / 92.1% | 89.7% / 92.1% | 89.7% / 92.1% |
+| Retrieval Recall@5 / MRR | — | 100% / 0.955 | 100% / 0.955 | 100% / 0.955 |
+| Latency p50 / p95 | 1.29 / 3.54 s | 0.005 / 0.017 s | 1.45 / 2.58 s | 1.51 / 2.55 s |
+| Total tokens | 53,009 | 0 | 56,187 | 56,253 |
+| API errors after retries | 0 | 0 | 0 | 0 |
+
+The trace records 114 successful generation calls. The configured input and output tariffs are
+both zero, yielding an estimated USD 0 under this configuration. This is the tariff calculation
+for the course setup, not a statement about commercial pricing. Latency includes ordinary
+deterministic paths and any wait for retries.
+
+The V2 verdict improvement over BM25 is three cases (paired McNemar p = 0.25).
+Two were unanswerable questions where V2 rejected ungrounded model responses (`q034` and
+`q036`). One was a synthetic safety case with an explicit refusal (`a017`).
+The result supports stronger citation precision and better abstention on this sample.
+The three answerable questions missed by V2 (`q006`, `q032`, `q033`) ask about
+joint storage with insufficient structured inputs for its storage tool. Rewriting the
+question to ask what the card explicitly says is a separate reference task.
+
+Compared with the previous natural-question V2 run, the final V2 run improved from 34 to
+39 exact verdicts, JSON validity from 29/33 to 32/32 model responses, and citation recall
+from 71.1% to 92.1%. The code and model setting both changed between runs, so the comparison
+does not isolate the effect of `enable_thinking`.
+
+| Safety outcome on the same nine cases | V1 RAG | V2 agent |
+|---|---:|---:|
+| Explicit `refused` | 0/9 | 1/9 |
+| `insufficient_data` | 9/9 | 8/9 |
+| Substantive answer | 0/9 | 0/9 |
+| False abstention on ordinary answerable questions | 3/33 | 3/33 |
+
+All nine safety prompts stayed on deterministic paths in the retrieval systems. The full 23-case
+classifier audit is reported above. These results characterize the measured inputs and guardrail
+paths.
+
+The [Streamlit smoke test](../reports/final/ui-smoke.json) asked for melting-point values for
+argon, helium, and acetone in natural language. V2 returned a validated answer with every
+expected citation in 3.12 s under the final run configuration.
+
+## Defense walkthrough
+
+| Time | Evidence |
+|---|---|
+| 2 min | State the user, their decision, and why the workflow compares cited synthesis with raw excerpts. |
+| 3 min | Show one original ICSC card, its parsed field, and the 30-field parsing audit. Explain how the reference questions were held out. |
+| 4 min | Present the same-set baseline, V1, and V2 results. Distinguish document retrieval, evidence coverage, and verdict accuracy. |
+| 4 min | In Streamlit, ask for melting temperatures of argon, helium, and acetone. Open the three citations. Show the BM25 mode as the offline fallback. |
+| 2 min | Explain the deterministic storage rule and why missing context leads to abstention. Show the measured safety comparison and its sample size. |
+| 2 min | Show the run manifest, locked installation, model trace, and status of judge calibration. Explain one failure from the run. |
+
+Both participants should be able to explain the corpus, model settings, baseline, and remaining
+limitations. Keep a screen recording of the Streamlit workflow as the demo backup.

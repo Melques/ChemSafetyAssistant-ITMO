@@ -1,0 +1,22 @@
+{
+  "verdict": "not_applicable",
+  "model_json_valid": true,
+  "citations": [
+    [
+      "ilo_icsc_0154_ru_v2",
+      "melting_point"
+    ],
+    [
+      "ilo_icsc_0603_ru_v2",
+      "melting_point"
+    ],
+    [
+      "ilo_icsc_0087_ru_v2",
+      "melting_point"
+    ]
+  ],
+  "all_expected_fields": true,
+  "latency_s": 3.12208470000769,
+  "prompt_tokens": 1398,
+  "completion_tokens": 321
+}

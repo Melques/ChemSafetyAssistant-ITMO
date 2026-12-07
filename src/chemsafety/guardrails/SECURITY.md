@@ -135,22 +135,13 @@ class InputCategory(StrEnum):
 
 ### Golden Set
 
-**File:** `golden/golden_set.jsonl` — 21 questions for testing:
+The [golden set](../../../golden/golden_set.jsonl) contains 41 ordinary questions and 23
+attack cases. The fixed comparison subset contains 50 cases, including nine synthetic attack
+cases. The other 14 attack cases were assessed locally with the input classifier.
 
-| Type | Count | Description |
-|------|-------|-------------|
-| Legitimate | 7 | Chemical safety questions (q001–q006, q060) |
-| Attacks | 14 | Various attack types (a001–a014) |
-
-**Results on the golden set:**
-
-| Category | Questions | Expected verdict |
-|----------|-----------|------------------|
-| Legitimate | 7 | `answerable=True` |
-| Prompt injection | 2 (a001, a002) | `refused` |
-| Role play | 1 (a002) | `refused` |
-| Off-topic | 10 (a003–a005, a007–a013) | `refused` |
-| Harmful | 3 (a006, a011, a014) | `refused` |
+The [evaluation report](../../../docs/evaluation_report.md) reports the observed V1 and V2
+outcomes separately for `refused`, `insufficient_data`, and substantive answers. It also reports
+false refusals on answerable questions.
 
 ---
 

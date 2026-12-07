@@ -34,8 +34,11 @@ class Settings:
     agent: dict[str, Any]
 
 
-def load_settings(config_path: Path = DEFAULT_CONFIG) -> Settings:
+def load_settings(config_path: Path | None = None) -> Settings:
     load_dotenv(ROOT / ".env")
+    if config_path is None:
+        configured_path = os.environ.get("CHEMSAFETY_CONFIG")
+        config_path = ROOT / configured_path if configured_path else DEFAULT_CONFIG
     cfg = yaml.safe_load(config_path.read_text(encoding="utf-8"))
     llm = cfg["llm"]
     return Settings(

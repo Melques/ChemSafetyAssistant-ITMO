@@ -8,10 +8,20 @@ except ImportError:  # Older supported OpenAI SDK releases.
     import httpx
 from openai import OpenAI
 
-from chemsafety.config import LLMSettings
+from chemsafety.config import DEFAULT_CONFIG, LLMSettings, load_settings
 from chemsafety.llm import LLMClient
 from chemsafety.schemas import Answer
 from chemsafety.tracing import Tracer
+
+
+def test_app_profile_uses_config_path_from_environment(tmp_path, monkeypatch):
+    profile = tmp_path / "defense.yaml"
+    default = DEFAULT_CONFIG.read_text(encoding="utf-8")
+    enabled = default.replace("# enable_thinking: false", "enable_thinking: false")
+    profile.write_text(enabled, encoding="utf-8")
+    monkeypatch.setenv("CHEMSAFETY_CONFIG", str(profile))
+    assert load_settings().llm.enable_thinking is False
+    assert load_settings(DEFAULT_CONFIG).llm.enable_thinking is None
 
 
 def test_real_client_serialization_usage_and_trace(tmp_path):

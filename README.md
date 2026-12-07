@@ -7,6 +7,13 @@ Working pipeline: question → document selection → BM25 over card fields → 
 tools → model answer → evidence verification. CLI, Streamlit, and version comparison
 share the same core. An ICSC card does not replace an SDS from a specific product supplier.
 
+The intended user is a laboratory technician checking the documented precautions for an
+identified substance. They use the answer and its citations to decide whether to consult the
+card for a routine reference question or request a product-specific SDS and an expert review.
+BM25 already retrieves excerpts quickly. The LLM is used for questions that require combining
+several fields or cards into a cited answer. The evaluation compares that workflow with BM25
+and with the same model without document retrieval.
+
 ## Quick start
 
 ```powershell
@@ -78,6 +85,13 @@ The recorded comparison subset is selected by `--items eval/defense_ids.json`. F
 add `--final` and inspect its manifest, answers and traces before including them in the submission.
 The [judge workflow](docs/evaluation_report.md#judge-calibration-workflow) prepares an independent
 human review sample and compares its labels with model judgments.
+
+Use the [final evaluation configuration](reports/final/config.yaml) for the same Streamlit demo settings.
+
+```powershell
+$env:CHEMSAFETY_CONFIG = "reports/final/config.yaml"
+uv run --locked streamlit run src/chemsafety/app.py --server.address 127.0.0.1
+```
 
 The [golden set](golden/golden_set.jsonl) cites fields and exact quotes from the source HTML cards.
 Retrieval and citation metrics match the card identifier and field.

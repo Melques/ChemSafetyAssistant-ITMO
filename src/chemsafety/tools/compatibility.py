@@ -55,6 +55,10 @@ def _find_most_restrictive(verdicts: list[str]) -> str:
 CLASS_EXPANSIONS: dict[str, list[str]] = {
     "6.1": ["6.1A", "6.1B", "6.1C", "6.1D"],
     "2.2": ["2A", "2B"],
+    "2": ["2A", "2B"],
+    "4.1": ["4.1A", "4.1B"],
+    "5.1": ["5.1A", "5.1B", "5.1C"],
+    "8": ["8A", "8B"],
 }
 
 

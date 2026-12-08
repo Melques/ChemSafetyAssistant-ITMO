@@ -57,10 +57,17 @@ amended 19 November 2014. SHA-256:
 This edition is not the latest for practical use. Official publications:
 [BAuA — TRGS 510](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-510).
 
-The deployed rule checker uses the two reviewed cases below. The compatibility table
+The checker first looks for an explicit ICSC separation instruction and a matching hazard
+label in the other card. A documented separation is shown without asking for quantity.
+Otherwise the checker evaluates the reviewed TRGS cases below. The compatibility table
 `data/reference/trgs510_compatibility.csv` remains reference data. A storage decision requires
-the conditions and source evidence for the applicable rule. The caller provides the storage
-classes and their sources, storage mode, quantity, and warehouse scope.
+the conditions and source evidence for the applicable rule. The storage class resolver follows
+the order of the supported branches in Appendix 4 of the pinned TRGS PDF. It considers both
+the primary and subsidiary transport hazards and checks the ICSC labelling or physical state
+for branches that require corroboration. Ambiguous forms, conflicts, and classifications
+that depend on unverified product combustibility are referred for manual review.
+The caller provides storage mode, quantity and warehouse scope, plus classes and sources
+for products without a reviewed assignment or with a product-specific classification.
 
 A narrow scope rule is verified: §1(4), item 3, PDF page 5, excludes
 `bulk materials stored in bulk`. Input `loose_bulk` means bulk storage without packaging,

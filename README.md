@@ -29,8 +29,14 @@ it returns raw excerpts and does not simulate generation. You can select multipl
 disambiguate name/CAS, download source documents and JSON output.
 
 In the **Совместное хранение** mode, select two cards or enter a question identifying both
-substances. Once the pair is identified, open **Уточнить условия хранения** to provide
-confirmed inputs for the deterministic check.
+substances. The app pre-fills the storage class when the ICSC fields support a reviewed
+branch of TRGS 510 Annex 4. See the [catalog audit](reports/storage-class-audit.csv) for
+the class, citations or reason for manual review for each card. If an ICSC storage instruction matches the other
+card's hazard label, the app shows the separation with both citations. Otherwise, open
+**Уточнить условия хранения** to enter the storage mode, quantity and warehouse scope,
+or to supply a product-specific class and its source.
+
+Regenerate the catalog audit with `python -m scripts.audit_storage_classes`.
 
 For model-generated answers, copy `.env.example` to `.env` and fill in
 `LLM_BASE_URL`, `LLM_MODEL`, and optionally `LLM_API_KEY`. The key is not stored in Git.

@@ -9,7 +9,7 @@ from chemsafety.config import ROOT, load_settings
 from chemsafety.corpus import Corpus, contained_file
 from chemsafety.retrieval.bm25 import BM25Index
 from chemsafety.schemas import Chunk, ScoredChunk
-from chemsafety.tools.compatibility import VALID_CLASSES, CheckCompatibilityInput
+from chemsafety.tools.compatibility import CARD_RULE_VERSION, VALID_CLASSES, CheckCompatibilityInput
 from chemsafety.tracing import Tracer
 
 STORAGE_INPUT_LABELS = {
@@ -63,7 +63,7 @@ def render_output(output, *, storage_form_available: bool = False):
         [],
     )
     if missing_storage_inputs:
-        st.text("Для проверки нужны подтверждённые данные.")
+        st.text(answer.answer)
         st.markdown("\n".join(
             f"- {STORAGE_INPUT_LABELS[key]}" for key in missing_storage_inputs if key in STORAGE_INPUT_LABELS
         ))
@@ -88,7 +88,10 @@ def render_output(output, *, storage_form_available: bool = False):
         for i, citation in enumerate(citations):
             with st.expander(f"{citation.doc_id} · {citation.field or citation.section}"):
                 st.text(citation.quote or "")
-                st.caption(citation.source or "")
+                locator = citation.source or ""
+                if citation.page:
+                    locator += f" · стр. {citation.page}"
+                st.caption(locator)
                 if citation.source:
                     try:
                         path = contained_file(ROOT / "data/raw", citation.source.removeprefix("data/raw/"))
@@ -119,19 +122,26 @@ def card_label(corpus: Corpus, doc_id: str) -> str:
     return f"{row['name']} · CAS {row['cas']} · ICSC {row['icsc_number']}"
 
 
-def storage_conditions(corpus: Corpus, pair: list[str], request_id: str) -> CheckCompatibilityInput | None:
+def storage_conditions(
+    corpus: Corpus, pair: list[str], request_id: str, class_matches: dict
+) -> CheckCompatibilityInput | None:
     with st.expander("Уточнить условия хранения"):
         with st.form(f"storage_conditions:{request_id}"):
             classes, sources = [], []
             for i, (doc_id, column) in enumerate(zip(pair, st.columns(2), strict=True)):
+                match = class_matches.get(doc_id)
+                default_label = f"По карточке · LGK {match['storage_class']}" if match else "Не указан"
                 with column:
                     st.text(card_label(corpus, doc_id))
                     classes.append(st.selectbox(
                         "Класс хранения", [None, *sorted(VALID_CLASSES)],
-                        format_func=lambda value: value or "Не указан", key=f"storage_class:{request_id}:{i}",
+                        format_func=lambda value, label=default_label: value or label,
+                        key=f"storage_class:{request_id}:{i}",
                     ))
                     sources.append(st.text_input(
-                        "Источник класса (документ и раздел)", key=f"class_source:{request_id}:{i}",
+                        "Источник класса (документ и раздел)",
+                        placeholder=match["source"] if match else None,
+                        key=f"class_source:{request_id}:{i}",
                     ))
             modes = {
                 "unknown": "Не указан",
@@ -243,6 +253,7 @@ def main() -> None:
 
     if submitted and joint_storage:
         st.session_state.pop("storage_request", None)
+        st.session_state.pop("storage_class_matches", None)
         st.session_state.pop("last_output", None)
         if len(selected) == 1 or not (selected or question.strip()):
             st.warning("Выберите две карточки или укажите оба вещества в тексте.")
@@ -252,16 +263,39 @@ def main() -> None:
             if any(entry["tool"] == "check_compatibility" for entry in output.tool_results):
                 pair = agent.resolver.resolve(text, selected).doc_ids
                 st.session_state["storage_request"] = text, pair, agent.tracer.run_id
+                st.session_state["storage_class_matches"] = next(
+                    (
+                        entry["output"]
+                        for entry in output.tool_results
+                        if entry["tool"] == "resolve_storage_classes"
+                    ),
+                    {},
+                )
     elif submitted:
         run_question(question, selected)
 
     if joint_storage and (storage_request := st.session_state.get("storage_request")):
         text, pair, request_id = storage_request
+        class_matches = st.session_state.get("storage_class_matches", {})
         st.caption("Пара для проверки")
         for doc_id in pair:
-            st.text(card_label(corpus, doc_id))
-        if conditions := storage_conditions(corpus, pair, request_id):
-            run_question(text, pair, conditions)
+            match = class_matches.get(doc_id)
+            suffix = f" · LGK {match['storage_class']} по карточке" if match else ""
+            st.text(card_label(corpus, doc_id) + suffix)
+        output = st.session_state.get("last_output")
+        separation_found = (
+            st.session_state.get("last_task") == task
+            and output
+            and any(
+                entry["output"].get("rule_version") == CARD_RULE_VERSION
+                for entry in output.tool_results
+                if entry["tool"] == "check_compatibility"
+            )
+        )
+        if not separation_found:
+            conditions = storage_conditions(corpus, pair, request_id, class_matches)
+            if conditions:
+                run_question(text, pair, conditions)
 
     if "last_output" in st.session_state and st.session_state.get("last_task", "Вопрос по карточкам") == task:
         if not joint_storage:

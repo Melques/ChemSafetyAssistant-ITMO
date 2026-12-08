@@ -1,4 +1,4 @@
-"""Synthetic integration fixtures; no golden-set edits or chemical reference assertions."""
+"""Integration tests for the application and its pinned sources."""
 
 import csv
 import json
@@ -18,6 +18,7 @@ from chemsafety.schemas import Answer, Citation, Verdict
 from chemsafety.tools import ToolError
 from chemsafety.tools.compatibility import CheckCompatibilityInput, check_compatibility
 from chemsafety.tools.ghs import GetGHSInput, get_ghs
+from chemsafety.tools.storage_classes import audit_storage_classes
 from chemsafety.tracing import Tracer
 from scripts.parse_ilo_cards import FIELDNAMES
 
@@ -254,6 +255,62 @@ def test_storage_ui_accepts_text_and_card_selection(tmp_path, fixture_corpus, mo
     assert any("Хранение навалом исключено" in message.value for message in app.text)
 
 
+def test_storage_ui_fills_reviewed_classes_and_preserves_manual_override(tmp_path, monkeypatch):
+    from pypdf import PdfReader
+    from streamlit.testing.v1 import AppTest
+
+    settings = load_settings()
+    settings = replace(
+        settings,
+        llm=replace(settings.llm, base_url="", model=""),
+        paths={**settings.paths, "traces": tmp_path / "traces"},
+    )
+    monkeypatch.setattr("chemsafety.config.load_settings", lambda: settings)
+    app = AppTest.from_file(ROOT / "src/chemsafety/app.py", default_timeout=20).run()
+    app.radio[0].set_value("Совместное хранение").run()
+    app.text_input[0].set_value("Можно ли хранить ацетон и безводный этанол вместе?")
+    app.button[0].click().run()
+    assert not app.exception
+    assert sum("LGK 3 по карточке" in message.value for message in app.text) == 2
+
+    output = app.session_state["last_output"]
+    result = next(entry["output"] for entry in output.tool_results if entry["tool"] == "check_compatibility")
+    assert output.answer.verdict == Verdict.INSUFFICIENT_DATA
+    assert set(result["missing_inputs"]) == {"storage_mode", "total_quantity_kg", "warehouse_scope_confirmed"}
+    citation = next(c for c in output.answer.citations if c.field == "storage_class:annex4:3")
+    assert citation.quote in PdfReader(ROOT / citation.source).pages[citation.page - 1].extract_text()
+    assert {c.field for c in output.answer.citations if not c.page} == {
+        "classification_and_labelling", "un_classification",
+    }
+
+    classes = [widget for widget in app.selectbox if widget.label == "Класс хранения"]
+    sources = [widget for widget in app.text_input if widget.label.startswith("Источник класса")]
+    classes[0].set_value("8A")
+    sources[0].set_value("Тестовый паспорт продукта, раздел 7")
+    next(widget for widget in app.button if widget.label == "Проверить с указанными условиями").click().run()
+    assert not app.exception
+    first_id, second_id = app.session_state["storage_request"][1]
+    output = app.session_state["last_output"]
+    assert not any(c.doc_id == first_id for c in output.answer.citations)
+    assert any(c.doc_id == second_id for c in output.answer.citations)
+
+    app.text_input[0].set_value("")
+    app.multiselect[0].set_value(["ilo_icsc_0723_ru_v2", "ilo_icsc_1462_ru_v2"])
+    app.button[0].click().run()
+    assert not app.exception
+    assert not any("LGK 3 по карточке" in message.value for message in app.text)
+    assert any("Класс хранения первого вещества" in message.value for message in app.markdown)
+
+    app.multiselect[0].set_value(["ilo_icsc_0044_ru_v2", "ilo_icsc_1116_ru_v2"])
+    app.button[0].click().run()
+    assert not app.exception
+    output = app.session_state["last_output"]
+    assert output.answer.verdict == Verdict.SEPARATE
+    assert {c.field for c in output.answer.citations} == {"storage", "classification_and_labelling"}
+    assert not app.number_input
+    assert not any("Общая масса, кг" in message.value for message in app.markdown)
+
+
 def test_field_filters_do_not_substitute_missing_information(tmp_path, fixture_corpus):
     corpus, _, _ = fixture_corpus
     out = make_agent(tmp_path, corpus, "baseline_bm25").answer("Температура кипения CAS 111-11-1?")
@@ -389,6 +446,39 @@ def test_rule_quotes_exist_in_pinned_pdf():
     pages = PdfReader(ROOT / SOURCE).pages
     for citation in check_compatibility(assessed_pair()).citations:
         assert citation.quote in pages[citation.page - 1].extract_text()
+
+
+def test_storage_class_audit_covers_entire_catalog_and_cites_evidence():
+    from pypdf import PdfReader
+
+    from chemsafety.tools.compatibility import SOURCE, VALID_CLASSES
+
+    settings = load_settings()
+    corpus = Corpus.load(settings.paths["substances"], settings.paths["raw_sds"] / "ILO")
+    decisions = audit_storage_classes(corpus, list(corpus.records))
+    assert decisions.keys() == corpus.records.keys()
+    assert decisions["ilo_icsc_0111_ru_v2"].match.storage_class == "3"
+    assert decisions["ilo_icsc_1433_ru_v2"].match.storage_class == "3"
+    assert any(c.field == "eu_classification" for c in decisions["ilo_icsc_1433_ru_v2"].match.citations)
+    assert decisions["ilo_icsc_0126_ru_v2"].match.storage_class == "2A"
+    assert decisions["ilo_icsc_0813_ru_v2"].match.storage_class == "4.3"
+    assert decisions["ilo_icsc_0988_ru_v2"].match is None
+    assert decisions["ilo_icsc_0950_ru_v2"].reason == "product_combustibility_requires_review"
+    assert decisions["ilo_icsc_1028_ru_v2"].match is None
+
+    page_text = {}
+    pages = PdfReader(ROOT / SOURCE).pages
+    for decision in decisions.values():
+        if decision.match is None:
+            continue
+        assert decision.match.storage_class in VALID_CLASSES
+        for citation in decision.match.citations:
+            if citation.page is None:
+                assert citation.quote in corpus.records[citation.doc_id][citation.field]
+            else:
+                if citation.page not in page_text:
+                    page_text[citation.page] = pages[citation.page - 1].extract_text()
+                assert citation.quote in page_text[citation.page]
 
 
 def test_legacy_and_html_citations_have_distinct_locators():

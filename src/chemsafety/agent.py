@@ -20,9 +20,14 @@ from chemsafety.retrieval.bm25 import BM25Index
 from chemsafety.schemas import Answer, ScoredChunk, Verdict, parse_answer
 from chemsafety.systems import SystemOutput
 from chemsafety.tools import ToolError
-from chemsafety.tools.compatibility import CheckCompatibilityInput, check_compatibility
+from chemsafety.tools.compatibility import (
+    CheckCompatibilityInput,
+    check_card_separation,
+    check_compatibility,
+)
 from chemsafety.tools.ghs import GetGHSInput, get_ghs
 from chemsafety.tools.search_sds import SearchSDSInput, search_sds
+from chemsafety.tools.storage_classes import audit_storage_classes
 from chemsafety.tracing import Tracer
 
 
@@ -150,6 +155,50 @@ class Agent:
                 return self._result(
                     insufficient("Оценка риска относится к другой паре документов."), hits, tool_results
                 )
+
+            other_operation = re.search(r"перевоз|транспортир|смеш|\b(?:mix|transport)\b", question, re.I)
+            storage_requested = compatibility is not None or re.search(r"хран|склад|stor", question, re.I)
+            if storage_requested and not other_operation:
+                separation = check_card_separation(self.corpus, resolution.doc_ids)
+                if separation:
+                    details = separation.model_dump(mode="json")
+                    self.tracer.log("tool", "check_compatibility", output=details)
+                    tool_results.append({"tool": "check_compatibility", "output": details})
+                    answer = Answer(
+                        answerable=True,
+                        verdict=separation.verdict,
+                        answer=separation.note,
+                        citations=separation.citations,
+                    )
+                    return self._result(answer, hits, tool_results)
+
+            matches = {
+                doc_id: decision.match
+                for doc_id, decision in audit_storage_classes(self.corpus, resolution.doc_ids).items()
+                if decision.match is not None
+            }
+            class_updates = {}
+            class_citations = {}
+            if matches:
+                details = {doc_id: match.model_dump(mode="json") for doc_id, match in matches.items()}
+                self.tracer.log("tool", "resolve_storage_classes", output=details)
+                tool_results.append({"tool": "resolve_storage_classes", "output": details})
+                for side, doc_id in zip(("a", "b"), resolution.doc_ids, strict=True):
+                    match = matches.get(doc_id)
+                    class_key, source_key = f"storage_class_{side}", f"class_source_{side}"
+                    supplied_class = getattr(inp, class_key)
+                    supplied_source = getattr(inp, source_key)
+                    if (
+                        match
+                        and supplied_class in (None, match.storage_class)
+                        and not (supplied_source or "").strip()
+                    ):
+                        class_updates[class_key] = match.storage_class
+                        class_updates[source_key] = match.source
+                        for citation in match.citations:
+                            class_citations[citation.doc_id, citation.field] = citation
+                inp = inp.model_copy(update=class_updates)
+
             with self.tracer.span("tool", "check_compatibility", input=inp.model_dump()) as span:
                 result = check_compatibility(inp)
                 span["output"] = result.model_dump()
@@ -162,7 +211,7 @@ class Agent:
                 answerable=result.verdict != Verdict.INSUFFICIENT_DATA,
                 verdict=result.verdict,
                 answer=result.note,
-                citations=result.citations,
+                citations=[*result.citations, *class_citations.values()],
                 clarification_required=bool(result.missing_inputs),
             )
             return self._result(answer, hits, tool_results)

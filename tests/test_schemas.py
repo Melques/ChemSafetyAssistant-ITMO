@@ -46,3 +46,12 @@ def test_refusal_needs_answerable_false():
 def test_markdown_wrapped_json_counts_as_invalid():
     answer, _ = parse_answer("```json\n" + json.dumps(VALID) + "\n```")
     assert answer is None
+
+
+def test_empty_response_is_rejected():
+    answer, error = parse_answer("")
+    assert answer is None
+    assert error == "empty response"
+    answer, error = parse_answer("   ")
+    assert answer is None
+    assert error == "empty response"

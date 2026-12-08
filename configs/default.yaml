@@ -1,10 +1,10 @@
 llm:
   temperature: 0
-  max_tokens: 2048
+  max_tokens: 30000
   # Disable this for endpoints that accept the schema only in the prompt.
   structured_output: true
   # Optional Qwen endpoint override. Leave unset for other providers.
-  # enable_thinking: false
+  enable_thinking: true
 
 paths:
   raw_sds: data/raw/sds

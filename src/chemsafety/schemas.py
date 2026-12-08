@@ -124,6 +124,8 @@ class Answer(BaseModel):
 
 def parse_answer(text: str) -> tuple[Answer | None, str | None]:
     """Validate the raw model response as JSON without stripping markup or retrying."""
+    if not text or not text.strip():
+        return None, "empty response"
     try:
         return Answer.model_validate_json(text), None
     except ValidationError as exc:

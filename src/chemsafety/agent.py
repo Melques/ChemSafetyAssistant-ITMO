@@ -17,10 +17,14 @@ from chemsafety.identity import Resolver, is_compatibility_question, requested_f
 from chemsafety.llm import LLMClient
 from chemsafety.prompts import RAG_SYSTEM
 from chemsafety.retrieval.bm25 import BM25Index
-from chemsafety.schemas import Answer, ScoredChunk, Verdict, parse_answer
+from chemsafety.schemas import Answer, Citation, ScoredChunk, Verdict, parse_answer
 from chemsafety.systems import SystemOutput
 from chemsafety.tools import ToolError
-from chemsafety.tools.compatibility import CheckCompatibilityInput, check_compatibility
+from chemsafety.tools.compatibility import (
+    CheckCompatibilityInput,
+    check_compatibility,
+    check_multi_substance_compatibility,
+)
 from chemsafety.tools.ghs import GetGHSInput, get_ghs
 from chemsafety.tools.search_sds import SearchSDSInput, search_sds
 from chemsafety.tracing import Tracer
@@ -136,34 +140,93 @@ class Agent:
             hits = clean
 
         if compatibility_question:
-            if len(resolution.doc_ids) != 2:
+            if len(resolution.doc_ids) < 2:
                 answer = insufficient(
-                    "Проверка совместного хранения выполняется для одной пары. "
-                    "Выберите две карточки для этой проверки."
+                    "Проверка совместимости требует минимум 2 вещества. "
+                    "Выберите карточки для проверки."
                 )
                 answer.clarification_required = True
                 return self._result(answer, hits, tool_results)
 
-            inp = compatibility or CheckCompatibilityInput()
+            # Extract UN storage classes from the selected substances.
+            compat_source = "data/reference/trgs510_compatibility.csv"
+            storage_classes: list[str] = []
+            substance_names: list[str] = []
+            for doc_id in resolution.doc_ids:
+                row = self.corpus.records[doc_id]
+                name = row.get("name", doc_id)
+                substance_names.append(name)
+                un_text = row.get("un_classification", "")
+                # "Класс опасности по ООН: 6.1; Группа упаковки по ООН: III"
+                import re as _re
+                m = _re.search(r"Класс опасности по ООН:\s*([^\n;]+)", un_text)
+                if m:
+                    cls = m.group(1).strip()
+                    storage_classes.append(cls)
+                else:
+                    storage_classes.append("")
 
-            if inp.assessment_doc_ids and set(inp.assessment_doc_ids) != set(resolution.doc_ids):
-                return self._result(
-                    insufficient("Оценка риска относится к другой паре документов."), hits, tool_results
+            # If the user provided explicit compatibility input (CLI path), use it.
+            if compatibility is not None:
+                if len(storage_classes) != 2:
+                    answer = insufficient(
+                        "Прямой ввод параметров совместимости поддерживает только 2 вещества. "
+                        "Для >2 веществ используйте вопрос о совместимости."
+                    )
+                    answer.clarification_required = True
+                    return self._result(answer, hits, tool_results)
+
+                inp = compatibility
+                if inp.assessment_doc_ids and set(inp.assessment_doc_ids) != set(resolution.doc_ids):
+                    return self._result(
+                        insufficient("Оценка риска относится к другой паре документов."),
+                        hits, tool_results,
+                    )
+                with self.tracer.span("tool", "check_compatibility", input=inp.model_dump()) as span:
+                    result = check_compatibility(inp)
+                    span["output"] = result.model_dump()
+                tool_results.append({"tool": "check_compatibility", "output": result.model_dump(mode="json")})
+                if isinstance(result, ToolError):
+                    return self._result(insufficient(result.message), hits, tool_results)
+                answer = Answer(
+                    answerable=result.verdict != Verdict.INSUFFICIENT_DATA,
+                    verdict=result.verdict,
+                    answer=result.note,
+                    citations=result.citations,
+                    clarification_required=bool(result.missing_inputs),
                 )
-            with self.tracer.span("tool", "check_compatibility", input=inp.model_dump()) as span:
-                result = check_compatibility(inp)
+                return self._result(answer, hits, tool_results)
+
+            # Multi-substance compatibility check via the CSV table.
+            missing = [n for n, c in zip(substance_names, storage_classes) if not c]
+            if missing:
+                answer = insufficient(
+                    "У веществ нет класса хранения (Класс опасности по ООН): "
+                    + ", ".join(missing) + ". Без класса совместимость проверить нельзя."
+                )
+                answer.clarification_required = True
+                return self._result(answer, hits, tool_results)
+
+            with self.tracer.span(
+                "tool", "check_multi_substance_compatibility",
+                input={"storage_classes": storage_classes, "substance_names": substance_names},
+            ) as span:
+                result = check_multi_substance_compatibility(storage_classes, substance_names)
                 span["output"] = result.model_dump()
-            tool_results.append({"tool": "check_compatibility", "output": result.model_dump(mode="json")})
-            if isinstance(result, ToolError):
-                return self._result(insufficient(result.message), hits, tool_results)
-            # Compatibility verdicts never pass through an LLM. A scope exclusion
-            # or an unsupported pair remains unknown even if generic storage text exists.
+            tool_results.append({"tool": "check_multi_substance_compatibility", "output": result.model_dump(mode="json")})
+
             answer = Answer(
                 answerable=result.verdict != Verdict.INSUFFICIENT_DATA,
                 verdict=result.verdict,
                 answer=result.note,
-                citations=result.citations,
-                clarification_required=bool(result.missing_inputs),
+                citations=[
+                    Citation(
+                        doc_id="TRGS-510-2013-amended-2014-11-19:reviewed-v1",
+                        source=compat_source,
+                        field="compatibility_table",
+                        quote=result.note,
+                    )
+                ],
             )
             return self._result(answer, hits, tool_results)
 
@@ -224,12 +287,20 @@ class Agent:
             )
             return self._result(answer, hits, tool_results)
 
+        # Build a lookup of full CSV rows for documents represented in hits.
+        doc_ids_in_evidence: set[str] = {h.chunk.doc_id for h in hits}
+        full_records: dict[str, dict[str, str]] = {
+            doc_id: self.corpus.records[doc_id]
+            for doc_id in doc_ids_in_evidence
+        }
+
         evidence = [
             {
                 "citation": h.chunk.citation().model_dump(),
                 "text": h.chunk.text,
                 "name": h.chunk.substance,
                 "cas": h.chunk.cas,
+                "full_record": full_records.get(h.chunk.doc_id),
             }
             for h in hits
         ]

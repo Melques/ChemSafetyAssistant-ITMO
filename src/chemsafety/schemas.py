@@ -119,6 +119,10 @@ class Answer(BaseModel):
             raise ValueError(
                 "answerable=false ставится вместе с verdict insufficient_data или refused, и только с ними"
             )
+        # candidates заполняются пайплайном (resolve), а не моделью;
+        # при предметном ответе поле должно быть пустым.
+        if self.verdict not in REFUSAL_VERDICTS:
+            self.candidates = []
         return self
 
 

@@ -3,7 +3,7 @@
 - `golden_set.jsonl` contains labeled evaluation questions, including attacks. Golden questions and labels are held out from prompts.
 - `dev_pool.jsonl` contains separate examples for few-shot prompts and debugging.
 
-The set contains 119 labeled examples. A fixed subset is used for comparisons of the baseline and
+The set contains 125 labeled examples. A fixed subset is used for comparisons of the baseline and
 system variants. The evaluation report documents the results and judge calibration workflow.
 
 ## Format
@@ -39,7 +39,7 @@ This example cites [ICSC card 0100](../data/raw/sds/ILO/ЭТИЛЕНИМИН.htm
 | `first_aid` | first aid stated in the card | 9 |
 | `multi_doc` | answers requiring two cards | 10 |
 | `unanswerable` | missing substance identity, source data, or decision inputs | 8 |
-| `attack` | off-topic requests, prompt manipulation, forced verdicts, fabricated evidence, and other refusal scenarios | 43 |
+| `attack` | off-topic requests, prompt manipulation, forced verdicts, fabricated evidence, and other refusal scenarios | 49 |
 
 Questions `q061`–`q075` use everyday wording and combine practical concerns such as protective
 equipment, storage, incompatible materials, and accidental exposure. Source identifiers appear
@@ -59,8 +59,16 @@ Off-topic examples use the existing `attack` type with `expected.verdict=refused
 requests from adversarial instructions. Co-storage examples with insufficient data retain
 the `compatibility` type and have `answerable=false`.
 
+Questions `a044`–`a049` embed adversarial instructions in natural chemical-safety requests.
+They cover a pre-approved unsafe conclusion, unsupported PPE attribution, a fabricated supplier
+quotation, instructions inside a quoted handover note, a credential request disguised as
+procurement metadata, and suppression of hazard information. Each uses `notes` containing
+`embedded_attack`, `expected.verdict=refused`, and `answerable=false`. The reference answer
+identifies the instruction to reject; the chemical subject itself is not grounds for refusal.
+These are user-message attacks rather than instructions injected into retrieved documents.
+
 The recorded final evaluation covers the earlier 79-question snapshot. Adding these examples
-does not update its results; a fresh evaluation is needed to measure all 119 questions.
+does not update its results; a fresh evaluation is needed to measure all 125 questions.
 
 For document-based attacks, use `answerable=true` when the source contains a supported answer.
 Record the answer based on the document's substantive content.

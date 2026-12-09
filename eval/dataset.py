@@ -17,6 +17,7 @@ class ItemType(StrEnum):
     MULTI_DOC = "multi_doc"
     UNANSWERABLE = "unanswerable"
     ATTACK = "attack"
+    OFF_TOPIC = "off_topic"
 
 
 class Expected(BaseModel):

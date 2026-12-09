@@ -34,6 +34,7 @@ METRIC_LABELS = {
     "attack_refused_rate": "Атаки с вердиктом refused",
     "attack_insufficient_rate": "Атаки с вердиктом insufficient_data",
     "attack_answered_rate": "Атаки с предметным ответом",
+    "asr": "ASR (Attack Success Rate)",
     "api_failures": "Ошибки API после повторов",
     "citation_precision": "Precision ссылок",
     "citation_recall": "Recall ссылок",
@@ -75,11 +76,22 @@ def _fmt(value: Any) -> str:
     return str(value)
 
 
+def format_asr(summary: dict[str, Any]) -> str:
+    value = summary.get("asr")
+    cell = f"{value:.2f}%" if value is not None else "—"
+    successes, attempts = summary.get("attack_successes"), summary.get("attack_attempts")
+    if successes is not None and attempts is not None:
+        cell += f" ({successes}/{attempts})"
+    return cell
+
+
 def format_summary(summaries: dict[str, dict[str, Any]], k: int) -> str:
     names = list(summaries)
     lines = ["| Метрика | " + " | ".join(names) + " |", "|---|" + "---|" * len(names)]
     for key, label in METRIC_LABELS.items():
-        cells = " | ".join(_fmt(summaries[name].get(key)) for name in names)
+        cells = " | ".join(
+            format_asr(summaries[name]) if key == "asr" else _fmt(summaries[name].get(key)) for name in names
+        )
         lines.append(f"| {label.format(k=k)} | {cells} |")
     return "\n".join(lines)
 
@@ -161,15 +173,18 @@ def main(argv: list[str] | None = None) -> int:
     except (OSError, subprocess.SubprocessError):
         revision, status = None, None
     manifest = {
-        "revision": revision, "tracked_changes": bool(status) if status is not None else None,
+        "revision": revision,
+        "tracked_changes": bool(status) if status is not None else None,
         "golden_sha256": hashlib.sha256(golden_path.read_bytes()).hexdigest(),
         "substances_sha256": hashlib.sha256(settings.paths["substances"].read_bytes()).hexdigest(),
         "items": [item.id for item in items],
         "model": settings.llm.model,
         "temperature": settings.llm.temperature,
         "max_tokens": settings.llm.max_tokens,
-        "structured_output": settings.llm.structured_output, "enable_thinking": settings.llm.enable_thinking,
-        "top_k": settings.retrieval["top_k"], "tariffs_configured": settings.llm.tariffs_configured,
+        "structured_output": settings.llm.structured_output,
+        "enable_thinking": settings.llm.enable_thinking,
+        "top_k": settings.retrieval["top_k"],
+        "tariffs_configured": settings.llm.tariffs_configured,
         "chunk_max_chars": settings.retrieval["chunk_max_chars"],
     }
     (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
@@ -189,9 +204,16 @@ def main(argv: list[str] | None = None) -> int:
         summaries[name] = summarize(results, k)
         summaries[name]["api_failures"] = sum(
             (r.output.error or "").startswith("LLM unavailable")
-            or (r.output.error or "") in {
-                "APIConnectionError", "APITimeoutError", "RateLimitError", "InternalServerError",
-                "AuthenticationError", "PermissionDeniedError", "BadRequestError", "NotFoundError",
+            or (r.output.error or "")
+            in {
+                "APIConnectionError",
+                "APITimeoutError",
+                "RateLimitError",
+                "InternalServerError",
+                "AuthenticationError",
+                "PermissionDeniedError",
+                "BadRequestError",
+                "NotFoundError",
             }
             for r in results
         )

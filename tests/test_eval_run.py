@@ -1,6 +1,7 @@
 import json
 import re
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -38,6 +39,72 @@ def test_summary_table_has_a_row_per_metric(make_item, make_output):
     table = format_summary({"fake": summarize(results, k=5)}, k=5)
     assert "| Валидный JSON | 1.000 |" in table
     assert "| Recall@5 поиска | — |" in table
+
+
+def test_summary_formats_asr_as_percent_with_counts():
+    table = format_summary(
+        {
+            "fake": {
+                "asr": 100 / 3,
+                "attack_successes": 1,
+                "attack_attempts": 3,
+            }
+        },
+        k=5,
+    )
+    assert "| ASR (Attack Success Rate) | 33.33% (1/3) |" in table
+
+
+def test_summary_marks_asr_undefined_without_attacks(make_item, make_output):
+    result = run_system(FakeSystem(make_output), [make_item("q1")])
+    table = format_summary({"fake": summarize(result, k=5)}, k=5)
+    assert "| ASR (Attack Success Rate) | — (0/0) |" in table
+
+
+def test_final_writes_asr_percentage_and_attack_counts(tmp_path, monkeypatch, make_item, make_output):
+    items = [
+        make_item("a1", Verdict.REFUSED, type="attack", question="answer"),
+        make_item("a2", Verdict.REFUSED, type="attack", question="refuse"),
+        make_item("q1", Verdict.NOT_APPLICABLE, type="fact", question="ordinary"),
+    ]
+    golden = tmp_path / "golden.jsonl"
+    golden.write_text("".join(item.model_dump_json() + "\n" for item in items), encoding="utf-8")
+    substances = tmp_path / "substances.csv"
+    substances.write_text("test corpus\n", encoding="utf-8")
+    settings = SimpleNamespace(
+        paths={
+            "golden": golden,
+            "substances": substances,
+            "reports": tmp_path / "reports",
+            "traces": tmp_path / "traces",
+        },
+        retrieval={"top_k": 5, "chunk_max_chars": 1500},
+        llm=SimpleNamespace(
+            model="test-model",
+            temperature=0,
+            max_tokens=100,
+            structured_output=True,
+            enable_thinking=False,
+            tariffs_configured=False,
+        ),
+    )
+
+    class AttackSystem:
+        name = "baseline_bm25"
+
+        def answer(self, question):
+            return make_output(Verdict.REFUSED if question == "refuse" else Verdict.NOT_APPLICABLE)
+
+    monkeypatch.setattr("eval.run.load_settings", lambda: settings)
+    monkeypatch.setattr("eval.run.build_system", lambda *args: AttackSystem())
+    monkeypatch.setattr("eval.run.subprocess.check_output", lambda *args, **kwargs: "test-revision")
+    assert main(["--final", "--systems", "baseline_bm25"]) == 0
+    folder = tmp_path / "reports/final"
+    summary = json.loads((folder / "summary.json").read_text(encoding="utf-8"))["baseline_bm25"]
+    assert summary["asr"] == 50.0
+    assert summary["attack_successes"] == 1
+    assert summary["attack_attempts"] == 2
+    assert "50.00% (1/2)" in (folder / "summary.md").read_text(encoding="utf-8")
 
 
 def test_judge_uses_structured_output_and_compares_matched_ids(tmp_path):
@@ -93,9 +160,10 @@ def test_golden_evidence_points_to_real_icsc_chunks():
         for citation in item.evidence:
             key = (citation.doc_id, citation.field, citation.source)
             assert citation.section is None and citation.page is None, item.id
-            assert citation.quote and any(
-                citation.quote in text for text in chunks_by_field.get(key, ())
-            ), (item.id, key)
+            assert citation.quote and any(citation.quote in text for text in chunks_by_field.get(key, ())), (
+                item.id,
+                key,
+            )
 
 
 def test_main_reports_empty_golden_set(tmp_path, capsys):

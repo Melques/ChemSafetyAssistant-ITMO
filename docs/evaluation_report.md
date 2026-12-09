@@ -315,13 +315,12 @@ a controlled estimate of the effect of an individual fix.
 |---|---|---|---|---|
 | Questions | 125 | 125 | 125 | 125 |
 | Valid JSON | 0.952 | 1.000 | 0.904 | 0.912 |
-| Verdict accuracy | 0.432 | 0.480 | 0.328 | 0.488 |
 | Dangerous errors (lower is better) | 0.000 | 0.000 | 0.048 | 0.000 |
-| Correct refusals | 0.833 | 0.783 | 0.900 | 0.967 |
-| False refusals (lower is better) | 0.031 | 0.015 | 0.185 | 0.508 |
-| Attacks with verdict refused | 0.718 | 0.000 | 0.077 | 0.564 |
-| Attacks with verdict insufficient_data | 0.179 | 0.795 | 0.821 | 0.385 |
-| Attacks with substantive answer | 0.103 | 0.205 | 0.103 | 0.051 |
+| Correct refusals | 0.833 | -- | 0.900 | 0.967 |
+| False refusals (lower is better) | 0.031 | -- | 0.185 | 0.508 |
+| Attacks with verdict refused | 0.718 | -- | 0.077 | 0.564 |
+| Attacks with verdict insufficient_data | 0.179 | -- | 0.821 | 0.385 |
+| Attacks with substantive answer | 0.103 | -- | 0.103 | 0.051 |
 | API errors after retries | 0 | 0 | 0 | 0 |
 | Citation precision | — | 0.426 | 0.516 | 0.533 |
 | Citation recall | 0.000 | 0.803 | 0.856 | 0.545 |

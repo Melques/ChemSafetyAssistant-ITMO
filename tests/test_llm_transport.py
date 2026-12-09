@@ -2,6 +2,8 @@
 
 import json
 
+import yaml
+
 try:
     import httpx2 as httpx
 except ImportError:  # Older supported OpenAI SDK releases.
@@ -16,12 +18,14 @@ from chemsafety.tracing import Tracer
 
 def test_app_profile_uses_config_path_from_environment(tmp_path, monkeypatch):
     profile = tmp_path / "defense.yaml"
-    default = DEFAULT_CONFIG.read_text(encoding="utf-8")
-    enabled = default.replace("# enable_thinking: false", "enable_thinking: false")
-    profile.write_text(enabled, encoding="utf-8")
+    config = yaml.safe_load(DEFAULT_CONFIG.read_text(encoding="utf-8"))
+    default_thinking = config["llm"].get("enable_thinking")
+    profile_thinking = default_thinking is not True
+    config["llm"]["enable_thinking"] = profile_thinking
+    profile.write_text(yaml.safe_dump(config), encoding="utf-8")
     monkeypatch.setenv("CHEMSAFETY_CONFIG", str(profile))
-    assert load_settings().llm.enable_thinking is False
-    assert load_settings(DEFAULT_CONFIG).llm.enable_thinking is None
+    assert load_settings().llm.enable_thinking is profile_thinking
+    assert load_settings(DEFAULT_CONFIG).llm.enable_thinking is default_thinking
 
 
 def test_real_client_serialization_usage_and_trace(tmp_path):

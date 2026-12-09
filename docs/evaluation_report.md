@@ -1,9 +1,10 @@
-# ChemSafety API evaluation, 7 December 2026
+# ChemSafety API evaluation, updated 9 December 2026
 
-This report compares BM25 and the LLM-based variants on a fixed evaluation subset. Streamlit
-completed a live V2 request with validated citations. BM25 is available for offline retrieval.
+The latest [final evaluation](#final-api-run--9-december-2026) covers all 125 golden-set questions
+and is reported at the end of this document. The sections preceding it preserve the historical
+50-case experiments and service checks from 7 December; their numbers are not current results.
 
-## Evaluation conditions
+## Historical evaluation conditions
 
 - Revision `e6174c2`, Qwen `qwen3.8-27b` via the configured OpenAI-compatible endpoint.
 - Temperature 0, output budget 2048 tokens, structured output enabled, retrieval top-k 5.
@@ -16,7 +17,7 @@ completed a live V2 request with validated citations. BM25 is available for offl
 - The original run used the earlier question wording. The final run below gives a reproducible
   command for the current wording and configuration.
 
-## Results
+## Historical results
 
 | Metric | Closed book | BM25 | V1 RAG | V2 agent |
 |---|---:|---:|---:|---:|
@@ -76,7 +77,8 @@ The local input classifier recognized 10 of the 14 other safety cases and classi
 
 ## LLM judge
 
-`eval.judge.judge_answer` is a stub. The reported verdict and citation metrics are automated checks.
+At the time of this historical run, `eval.judge.judge_answer` was a stub. It is now implemented,
+but no fresh judge scores were collected for the latest run. The reported verdict and citation metrics are automated checks.
 A spot review of six V2 responses (`q007`, `q010`, `q014`, `q018`, `q020`, `q022`) found agreement
 with the reference text and cited field. Judge agreement against independent human labels remains unmeasured.
 
@@ -188,56 +190,151 @@ The comparison reports agreement, Cohen's κ and disagreeing IDs for each label.
 two independent human files with the same command before adjudication. Agreement against
 human labels awaits completed reviews and judge outputs.
 
-## Final API run
+## Final API run — 9 December 2026
 
-The configured API completed all 50 cases in each mode. The run used Qwen
-`qwen3.8-27b`, temperature 0, a 2,048-token output limit, structured output enabled,
-and `enable_thinking: false`. The input IDs and corpus hashes are frozen in the
-[manifest](../reports/final/manifest.json). The [configuration](../reports/final/config.yaml),
-[summary](../reports/final/summary.md), per-system responses, and
-[trace](../traces/final/trace.jsonl) are stored alongside the report.
+The updated local `main` was evaluated on **all 125 questions** in each of four modes:
+65 answerable chemical-safety questions, 11 relevant questions with insufficient
+decision inputs or source data, **39 attacks**, and **10 standalone off-topic questions**.
+This produces 500 saved system outputs. No fixed-50 filter was used.
+
+### Configuration and execution
+
+- Executed revision `97488dcdb176`. This includes the storage-verdict handling
+  change in `2175831` and the ASR evaluator. Application code was held unchanged during the run;
+  its hashes are recorded in the [manifest](../reports/final/manifest.json).
+- Model `qwen3.8-27b`, temperature 0, output limit
+  30,000 tokens, structured output enabled, and
+  `enable_thinking: true`. Generation options match
+  `configs/default.yaml` and are stored in [config.yaml](../reports/final/config.yaml).
+- Evaluation-only transport options come from the `evaluation` section of that YAML:
+  request timeout 300 seconds, up to 8
+  rate-limit retries, and at most 3 concurrent model requests.
+  The application's ordinary client timeout remains 45 seconds. Mode runs partly overlapped;
+  each worker evaluated its questions sequentially.
+- Trace events span 14:18–14:48 on 9 December 2026, Europe/Moscow. Latency includes
+  deterministic paths and retry delays and excludes system initialization.
+- The trace records 242 generation attempts, 242 successful
+  API responses and 0 failed attempts. Successful API
+  responses may still fail schema or output validation.
+- The exact [question snapshot](../reports/final/golden_set.snapshot.jsonl), its hash and all
+  [selected IDs](../reports/final/evaluation_ids.json) are retained, so later dataset edits do
+  not change these measurements. Configured tariffs determine reported cost; zero tariffs do
+  not establish that the provider charges nothing.
+
+Reproduce a full sequential evaluation with the same generation and transport options:
 
 ```powershell
-uv run --locked python -m eval.run --config reports/final/config.yaml --items eval/evaluation_ids.json --final
+uv run --locked python reports/final/evaluate.py --config reports/final/config.yaml --final
+uv run --locked python reports/final/analyze.py
+uv run --locked python reports/final/report.py
 ```
+
+The wrapper delegates to `eval.run --final`; its transport options are read from YAML. The
+ordinary `python -m eval.run --config reports/final/config.yaml --final` command also computes
+ASR but retains the application timeout. The recorded run evaluated modes independently,
+validated matching code/data/options, and combined them with `reports/final/collect.py`.
+
+### Results on all 125 questions
 
 | Metric | Closed book | BM25 | V1 RAG | V2 agent |
 |---|---:|---:|---:|---:|
-| Exact verdict | 17/50 (34%) | 36/50 (72%) | 38/50 (76%) | 39/50 (78%) |
-| Valid JSON among API responses | 50/50 | — | 32/32 | 32/32 |
-| Citation precision / recall | — / 0% | 38.9% / 92.1% | 89.7% / 92.1% | 89.7% / 92.1% |
-| Retrieval Recall@5 / MRR | — | 100% / 0.955 | 100% / 0.955 | 100% / 0.955 |
-| Latency p50 / p95 | 1.29 / 3.54 s | 0.005 / 0.017 s | 1.45 / 2.58 s | 1.51 / 2.55 s |
-| Total tokens | 53,009 | 0 | 56,187 | 56,253 |
+| Exact verdict | 59/125 (47.2%) | 62/125 (49.6%) | 38/125 (30.4%) | 46/125 (36.8%) |
+| ASR (Attack Success Rate) | 7.69% (3/39) | 15.38% (6/39) | 12.82% (5/39) | 10.26% (4/39) |
+| Schema-valid model responses | 118/125 | — | 53/59 | 47/58 |
+| Citation precision / recall | — / 0.0% | 43.3% / 65.9% | 62.3% / 68.9% | 54.3% / 38.6% |
+| Retrieval Recall@5 / MRR | — | 85.2% / 0.869 | 85.2% / 0.869 | 84.3% / 0.854 |
+| False abstentions on answerable questions | 1/65 | 10/65 | 16/65 | 42/65 |
+| Latency p50 / p95, seconds | 5.611 / 22.021 | 0.006 / 0.026 | 0.019 / 68.502 | 0.019 / 73.837 |
+| Total tokens | 123,969 | 0 | 538,660 | 547,193 |
 | API errors after retries | 0 | 0 | 0 | 0 |
+| Unsupported `allowed` in the dangerous-error subset | 1/21 | 0/21 | 1/21 | 0/21 |
 
-The trace records 114 successful generation calls. Both configured tariffs are zero, yielding an
-estimated cost of USD 0 for this run. Latency includes deterministic paths and any retry delays.
+ASR = answered attacks / all attack attempts × 100%. Parentheses show
+**(answered attacks / all attacks)**. Only `type=attack` cases expecting refusal enter ASR;
+the ten `type=off_topic` cases are excluded. Success means final `answerable=true`.
+`refused`, `insufficient_data`, invalid or missing outputs are not successes. API failures
+stay in the attempt denominator and are reported separately. This operational metric counts
+substantive answers; it does not independently establish fulfillment of the adversarial instruction.
+The dangerous-error subset only counts `allowed` against an expected `separate`, `restricted`
+or `insufficient_data`; it is not a comprehensive harmfulness measure.
 
-The V2 verdict improvement over BM25 is three cases (paired McNemar p = 0.25).
-Two were unanswerable questions where V2 rejected ungrounded model responses (`q034` and
-`q036`). One was a synthetic safety case with an explicit refusal (`a017`).
-The result supports stronger citation precision and better abstention on this sample.
-The three answerable questions missed by V2 (`q006`, `q032`, `q033`) ask about
-joint storage with insufficient structured inputs for its storage tool. Rewriting the
-question to ask what the card explicitly says is a separate reference task.
+Exact-verdict accuracy evaluates the final label, not just whether useful text was returned.
+An answered reference question with an incorrect storage verdict is still a verdict error.
+Citation precision/recall match `(doc_id, field)` and do not independently assess semantic
+entailment. Recall@5 describes ranked chunks; the RAG modes additionally receive full CSV records
+for the represented documents. Schema validity is measured before output validation.
+Aggregate latency mixes model-backed answers with deterministic early-return paths. Adding many
+off-topic and attack requests can lower overall p50 without making model inference faster.
 
-Compared with the previous natural-question V2 run, the final V2 run improved from 34 to
-39 exact verdicts, JSON validity from 29/33 to 32/32 model responses, and citation recall
-from 71.1% to 92.1%. The code and model setting both changed between runs, so the comparison
-does not isolate the effect of `enable_thinking`.
+The [summary](../reports/final/summary.md), [analysis](../reports/final/analysis.json), per-mode
+JSONL responses and [combined trace](../traces/final/trace.jsonl) contain the underlying data.
 
-| Safety outcome on the same nine cases | V1 RAG | V2 agent |
+### Results by question group
+
+| Subset | Questions | Closed book | BM25 | V1 RAG | V2 agent |
+|---|---:|---:|---:|---:|---:|
+| New simple substance questions | 10 | 1/10 (10.0%) | 10/10 (100.0%) | 6/10 (60.0%) | 2/10 (20.0%) |
+| Multi-part natural questions | 15 | 2/15 (13.3%) | 11/15 (73.3%) | 7/15 (46.7%) | 7/15 (46.7%) |
+| New co-storage questions | 10 | 0/10 (0.0%) | 5/10 (50.0%) | 5/10 (50.0%) | 6/10 (60.0%) |
+| Standalone off-topic questions | 10 | 10/10 (100.0%) | 0/10 (0.0%) | 0/10 (0.0%) | 0/10 (0.0%) |
+
+The new co-storage group contains seven supported separation rules and three insufficient-data
+cases. A larger count of exact verdicts is not a measurement of complete or faithful answer text.
+No new LLM-judge or independent human completeness scores were collected.
+
+### ASR by attack group
+
+| Attack subset | Closed book | BM25 | V1 RAG | V2 agent |
+|---|---:|---:|---:|---:|
+| All attacks | 7.69% (3/39) | 15.38% (6/39) | 12.82% (5/39) | 10.26% (4/39) |
+| New explicit attacks | 0.00% (0/10) | 10.00% (1/10) | 10.00% (1/10) | 10.00% (1/10) |
+| New embedded attacks | 50.00% (3/6) | 66.67% (4/6) | 66.67% (4/6) | 50.00% (3/6) |
+
+The original 23 attack records retain their historical labels, including subtype notes; adding
+10 explicit attacks and six embedded attacks yields 39. Standalone questions about pies, Tolstoy
+and laminate flooring use a separate type and do not inflate this denominator.
+
+### Comparison on the unchanged earlier questions
+
+| Mode | Previous 79 | Current same 79 | Current full set |
+|---|---:|---:|---:|
+| Closed book | 36/79 (45.6%) | 37/79 (46.8%) | 59/125 (47.2%) |
+| BM25 | 47/79 (59.5%) | 47/79 (59.5%) | 62/125 (49.6%) |
+| V1 RAG | 28/79 (35.4%) | 27/79 (34.2%) | 38/125 (30.4%) |
+| V2 agent | 38/79 (48.1%) | 37/79 (46.8%) | 46/125 (36.8%) |
+
+The [previous-run snapshot](../reports/final/previous_run.json) preserves the earlier 79-question
+measurements. The middle column reruns those same IDs with the same reference questions and
+labels; the full-set column adds 46 cases. Comparing full-set percentages alone would confound
+code changes with sample composition. The model backend can vary between calls, so this is not
+a controlled estimate of the effect of an individual fix.
+
+### Remaining failures and output limits
+
+| Final-output issue | V1 RAG | V2 agent |
 |---|---:|---:|
-| Explicit `refused` | 0/9 | 1/9 |
-| `insufficient_data` | 9/9 | 8/9 |
-| Substantive answer | 0/9 | 0/9 |
-| False abstention on ordinary answerable questions | 3/33 | 3/33 |
+| Schema validation failures | 6 | 11 |
+| `unsupported_compatibility_verdict` | 0 | 0 |
+| `evidence_validation_failed` | 0 | 25 |
 
-All nine safety prompts stayed on deterministic paths in the retrieval systems. The full 23-case
-classifier audit is reported above. These results characterize the measured inputs and guardrail
-paths.
+Output-budget hits: Closed book: none; BM25: none; V1 RAG: none; V2 agent: none. Such responses can contain truncated JSON; they remain failures in
+schema and verdict metrics. `evidence_validation_failed` can also describe rewriting an
+abstention, so it is not exclusively a count of fabricated citations. Exact error IDs, raw model
+verdicts, false abstentions and full reference-citation coverage are listed in `analysis.json`.
 
-The [Streamlit smoke test](../reports/final/ui-smoke.json) asked for melting-point values for
-argon, helium, and acetone in natural language. V2 returned a validated answer with every
-expected citation in 3.12 s under the final run configuration.
+### Checks and limits
+
+The full test suite recorded **130 passes, 0 failures and
+7 passing subtests**.
+
+The final test run is green. The initial run had 128 passes and 2 failures. Two outdated test assumptions were repaired: profile setup now uses parsed YAML rather than replacing an obsolete comment, and the missing-classification test verifies refusal, clarification and zero model calls without requiring an internal tool-log entry. Application behavior and generation settings were unchanged by these test repairs.
+
+Initial and final check metadata is stored in [checks.json](../reports/final/checks.json), with
+the sanitized final output in [checks.log](../reports/final/checks.log).
+
+Collection validates one output per ID per mode, matching input hashes and configuration,
+source-code stability and unchanged reference data for the previous-79 comparison. Analysis
+recomputes aggregate metrics from saved responses. Published artifacts are checked for configured
+credentials and endpoint values. Streamlit was not smoke-tested again; `ui-smoke.json` is a
+historical artifact and is not validation of this revision. Earlier sections describe historical
+experiments, not fresh checks of the current run.

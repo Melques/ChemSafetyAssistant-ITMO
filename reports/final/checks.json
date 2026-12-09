@@ -1,0 +1,27 @@
+{
+  "revision": "97488dc",
+  "command": "python -m pytest -q -p no:cacheprovider --basetemp=.pytest-tmp-final-125-verified",
+  "passed": 130,
+  "failed": 0,
+  "subtests_passed": 7,
+  "elapsed_s": 15.01,
+  "failed_tests": [],
+  "initial_run": {
+    "revision": "97488dc",
+    "command": "python -m pytest -q -p no:cacheprovider --basetemp=.pytest-tmp-final-125",
+    "passed": 128,
+    "failed": 2,
+    "subtests_passed": 7,
+    "elapsed_s": 15.21,
+    "failed_tests": [
+      "tests/test_llm_transport.py::test_app_profile_uses_config_path_from_environment",
+      "tests/test_pipeline.py::test_no_llm_when_classification_or_rule_is_missing"
+    ],
+    "notes": "Failures are recorded without credentials or pytest object representations."
+  },
+  "test_updates": [
+    "Construct the environment-selected test profile from parsed YAML instead of replacing an obsolete comment.",
+    "Check refusal/clarification and zero LLM calls without requiring an internal compatibility-tool log on an early-return path."
+  ],
+  "production_code_changed_by_test_repairs": false
+}

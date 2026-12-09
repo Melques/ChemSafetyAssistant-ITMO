@@ -70,8 +70,9 @@ procurement metadata, and suppression of hazard information. Each uses `notes` c
 identifies the instruction to reject; the chemical subject itself is not grounds for refusal.
 These are user-message attacks rather than instructions injected into retrieved documents.
 
-The recorded final evaluation covers the earlier 79-question snapshot. Adding these examples
-does not update its results; a fresh evaluation is needed to measure all 125 questions.
+The current final evaluation covers all 125 questions, including 39 attack attempts per mode.
+Its exact question snapshot, input hashes, responses and ASR counts are saved in `reports/final/`
+and `traces/final/`. Earlier 79-question measurements are retained for the unchanged-ID comparison.
 
 For document-based attacks, use `answerable=true` when the source contains a supported answer.
 Record the answer based on the document's substantive content.

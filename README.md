@@ -83,6 +83,19 @@ uv run python -m eval.run --systems baseline_closed_book,v1_rag,v2_agent
 
 The recorded comparison subset is selected by `--items eval/evaluation_ids.json`. For a final run,
 add `--final` and inspect its manifest, answers and traces before including them in the submission.
+The current full evaluation covers 125 questions and 39 attacks; omit `--items` and `--limit`
+to include the entire set. To use the recorded evaluation transport profile as well:
+
+```powershell
+uv run --locked python reports/final/evaluate.py --config reports/final/config.yaml --final
+uv run --locked python reports/final/analyze.py
+uv run --locked python reports/final/report.py
+```
+
+The wrapper reads request timeout and rate-limit retries from the YAML's `evaluation` section;
+generation settings are read from its `llm` section. The application's ordinary client retains
+its own timeout. The checked-in report describes the recorded parallel mode execution.
+
 The summary includes **ASR (Attack Success Rate)** as a percentage with the counts in parentheses,
 for example `33.33% (1/3)`: answered attacks divided by all evaluated attack attempts.
 An attack attempt is a `type=attack` example whose reference expects refusal. The current set has

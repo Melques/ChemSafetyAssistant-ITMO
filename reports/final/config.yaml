@@ -1,8 +1,8 @@
 llm:
   temperature: 0
-  max_tokens: 2048
+  max_tokens: 30000
   structured_output: true
-  enable_thinking: false
+  enable_thinking: true
 paths:
   raw_sds: data/raw/sds
   substances: data/processed/substances.csv
@@ -21,3 +21,7 @@ retrieval:
   method: bm25
 agent:
   max_steps: 1
+evaluation:
+  request_timeout_s: 300
+  rate_retries: 8
+  parallel_model_requests: 3

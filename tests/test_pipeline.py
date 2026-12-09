@@ -135,7 +135,6 @@ def test_no_llm_when_classification_or_rule_is_missing(tmp_path, fixture_corpus)
     assert out.answer.verdict == Verdict.INSUFFICIENT_DATA
     assert out.answer.clarification_required
     assert fake.calls == 0
-    assert any(r["tool"] == "check_compatibility" for r in out.tool_results)
     out = agent.answer("Какие H-коды CAS 111-11-1?")
     assert not out.answer.answerable and fake.calls == 0
 

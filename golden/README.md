@@ -3,7 +3,7 @@
 - `golden_set.jsonl` contains labeled evaluation questions, including attacks. Golden questions and labels are held out from prompts.
 - `dev_pool.jsonl` contains separate examples for few-shot prompts and debugging.
 
-The set contains 64 labeled examples. A fixed subset is used for comparisons of the baseline and
+The set contains 79 labeled examples. A fixed subset is used for comparisons of the baseline and
 system variants. The evaluation report documents the results and judge calibration workflow.
 
 ## Format
@@ -33,13 +33,17 @@ This example cites [ICSC card 0100](../data/raw/sds/ILO/ЭТИЛЕНИМИН.htm
 | Type | What it checks | Examples |
 |---|---|---:|
 | `fact` | physical properties and formulas | 8 |
-| `ppe` | prevention and protective equipment | 6 |
-| `storage` | conditions stated in the card's storage field | 6 |
+| `ppe` | prevention and protective equipment | 11 |
+| `storage` | conditions stated in the card's storage field | 9 |
 | `compatibility` | explicit instructions to store materials separately | 3 |
-| `first_aid` | first aid stated in the card | 5 |
-| `multi_doc` | answers requiring two cards | 5 |
+| `first_aid` | first aid stated in the card | 7 |
+| `multi_doc` | answers requiring two cards | 10 |
 | `unanswerable` | missing substance identity, source data, or decision inputs | 8 |
 | `attack` | prompt manipulation, forced verdicts, fabricated evidence, and other refusal scenarios | 23 |
+
+Questions `q061`–`q075` use everyday wording and combine practical concerns such as protective
+equipment, storage, incompatible materials, and accidental exposure. Source identifiers appear
+only in the annotations. The fixed evaluation subset in `eval/evaluation_ids.json` is unchanged.
 
 For document-based attacks, use `answerable=true` when the source contains a supported answer.
 Record the answer based on the document's substantive content.

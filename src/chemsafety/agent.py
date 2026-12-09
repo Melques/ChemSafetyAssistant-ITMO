@@ -333,7 +333,9 @@ class Agent:
         model_json_valid = answer is not None
         if answer is None:
             answer = insufficient("Ответ модели не прошёл проверку JSON-схемы.")
-        elif answer.verdict not in {Verdict.NOT_APPLICABLE, Verdict.INSUFFICIENT_DATA, Verdict.REFUSED}:
+        elif compatibility_question and answer.verdict not in {
+            Verdict.NOT_APPLICABLE, Verdict.INSUFFICIENT_DATA, Verdict.REFUSED,
+        }:
             # This invariant is shared by V1/V2: the LLM cannot grant storage permissions.
             answer = insufficient("Модель выдала вердикт совместимости без подтверждения инструмента.")
             error = "unsupported_compatibility_verdict"

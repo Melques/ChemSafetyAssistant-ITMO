@@ -127,7 +127,7 @@ def main() -> None:
 
     with st.form("question_form"):
         question = st.text_area(
-            "Ваш вопрос", placeholder="Например: какие СИЗ указаны для CAS 67-64-1?", max_chars=8000
+            "Ваш вопрос", placeholder="Например: какие СИЗ указаны для CAS 67-64-1?", max_chars=1500
         )
         selected = st.multiselect(
             "Выбрать карточки веществ (необязательно)",

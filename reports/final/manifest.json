@@ -228,5 +228,11 @@
       ]
     }
   },
-  "api_complete": true
+  "api_complete": true,
+  "upstream_merged_after_evaluation": {
+    "commit": "661e9caef7d58498f125a3cf5fd5efb0b514e426",
+    "scope": "Clear candidates in parsed positive answers; no change to model-facing JSON schema.",
+    "model_schema_sha256_before_and_after": "c0c56c6b04aecfdc8f5cd327fa7a627c82328e54043e1a67f1ae9ae23a803599",
+    "live_inference_revision": "97488dcdb1768c4924936703c4440f00f67be766"
+  }
 }

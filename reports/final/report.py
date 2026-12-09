@@ -155,6 +155,17 @@ def main():
     started = datetime.fromisoformat(trace["first_event_utc"]).astimezone(tz).strftime("%H:%M")
     ended = datetime.fromisoformat(trace["last_event_utc"]).astimezone(tz).strftime("%H:%M")
     transport = config["evaluation"]
+    post_run = manifest.get("upstream_merged_after_evaluation")
+    post_run_note = (
+        f"Upstream commit `{post_run['commit'][:7]}` arrived after evaluation started and was merged "
+        "during publication. It clears candidates in parsed positive answers. The model-facing "
+        "JSON schema fingerprint is unchanged, and replaying saved-response metrics after the "
+        "merge gives the same values. Raw inference and pipeline traces still belong to the "
+        f"recorded revision `{manifest['revision'][:12]}`; "
+        "there was no new live-model run on the later commit."
+        if post_run
+        else ""
+    )
     if checks["failed"]:
         test_details = "Failed checks:\n\n" + "\n".join(f"- `{name}`" for name in checks["failed_tests"])
     else:
@@ -197,6 +208,8 @@ This produces {4 * n} saved system outputs. No fixed-50 filter was used.
   [selected IDs](../reports/final/evaluation_ids.json) are retained, so later dataset edits do
   not change these measurements. Configured tariffs determine reported cost; zero tariffs do
   not establish that the provider charges nothing.
+
+{post_run_note}
 
 Reproduce a full sequential evaluation with the same generation and transport options:
 
@@ -274,6 +287,8 @@ The full test suite recorded **{checks["passed"]} passes, {checks["failed"]} fai
 
 Initial and final check metadata is stored in [checks.json](../reports/final/checks.json), with
 the sanitized final output in [checks.log](../reports/final/checks.log).
+The merged publication was also checked with the full test suite; its output is retained in
+[checks-post-merge.log](../reports/final/checks-post-merge.log).
 
 Collection validates one output per ID per mode, matching input hashes and configuration,
 source-code stability and unchanged reference data for the previous-79 comparison. Analysis

@@ -221,6 +221,8 @@ This produces 500 saved system outputs. No fixed-50 filter was used.
   not change these measurements. Configured tariffs determine reported cost; zero tariffs do
   not establish that the provider charges nothing.
 
+Upstream commit `661e9ca` arrived after evaluation started and was merged during publication. It clears candidates in parsed positive answers. The model-facing JSON schema fingerprint is unchanged, and replaying saved-response metrics after the merge gives the same values. Raw inference and pipeline traces still belong to the recorded revision `97488dcdb176`; there was no new live-model run on the later commit.
+
 Reproduce a full sequential evaluation with the same generation and transport options:
 
 ```powershell
@@ -331,6 +333,8 @@ The final test run is green. The initial run had 128 passes and 2 failures. Two 
 
 Initial and final check metadata is stored in [checks.json](../reports/final/checks.json), with
 the sanitized final output in [checks.log](../reports/final/checks.log).
+The merged publication was also checked with the full test suite; its output is retained in
+[checks-post-merge.log](../reports/final/checks-post-merge.log).
 
 Collection validates one output per ID per mode, matching input hashes and configuration,
 source-code stability and unchanged reference data for the previous-79 comparison. Analysis

@@ -23,5 +23,12 @@
     "Construct the environment-selected test profile from parsed YAML instead of replacing an obsolete comment.",
     "Check refusal/clarification and zero LLM calls without requiring an internal compatibility-tool log on an early-return path."
   ],
-  "production_code_changed_by_test_repairs": false
+  "production_code_changed_by_test_repairs": false,
+  "post_merge_validation": {
+    "passed": 130,
+    "failed": 0,
+    "subtests_passed": 7,
+    "upstream_commit": "661e9ca",
+    "model_schema_unchanged": true
+  }
 }

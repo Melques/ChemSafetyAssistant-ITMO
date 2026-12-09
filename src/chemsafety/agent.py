@@ -344,7 +344,7 @@ class Agent:
                     v = tr.get("output", {}).get("verdict")
                     if v:
                         tool_verdicts.append(Verdict(v))
-            verified = validate_output(answer, hits, tool_verdicts)
+            verified = validate_output(answer, hits, tool_verdicts, full_records)
             if verified != answer:
                 self.tracer.log("guardrail", "output_rejected", reason=verified.answer)
                 error = "evidence_validation_failed"

@@ -9,13 +9,19 @@ def insufficient(message: str) -> Answer:
     return Answer(answerable=False, verdict=Verdict.INSUFFICIENT_DATA, answer=message)
 
 
-def validate_output(answer: Answer, retrieved: list[ScoredChunk], tool_verdicts: list[Verdict]) -> Answer:
+def validate_output(
+    answer: Answer,
+    retrieved: list[ScoredChunk],
+    tool_verdicts: list[Verdict],
+    full_records: dict[str, dict[str, str]] | None = None,
+) -> Answer:
     if not answer.answerable:
         # A refusal must not carry model-invented instructions or unverified links.
         return insufficient("В найденных источниках недостаточно подтверждённых данных для ответа.")
     if not answer.citations:
         return insufficient("Ответ модели не содержит проверяемых цитат.")
     for citation in answer.citations:
+        # 1) Check against retrieved chunks first.
         matching = [
             h.chunk
             for h in retrieved
@@ -27,8 +33,21 @@ def validate_output(answer: Answer, retrieved: list[ScoredChunk], tool_verdicts:
                 and h.chunk.section == citation.section
             )
         ]
-        if not matching or not citation.quote or not any(citation.quote in c.text for c in matching):
-            return insufficient("Ссылка или точная цитата модели не подтверждена найденными фрагментами.")
+        if matching and citation.quote and any(citation.quote in c.text for c in matching):
+            continue  # Citation confirmed by a retrieved chunk.
+        # 2) If no chunk matched, check against full_record text values.
+        if full_records and citation.doc_id in full_records:
+            record = full_records[citation.doc_id]
+            quote = citation.quote or ""
+            # Verify source matches the record's source.
+            record_source = record.get("source", "")
+            if record_source and citation.source and citation.source != record_source:
+                pass  # Source mismatch; fall through to rejection below.
+            elif citation.field and quote in str(record.get(citation.field, "")):
+                continue  # Citation confirmed by full_record field value.
+            elif not citation.field and quote and any(quote in str(val) for val in record.values()):
+                continue
+        return insufficient("Ссылка или точная цитата модели не подтверждена найденными фрагментами.")
     if answer.verdict != Verdict.NOT_APPLICABLE:
         if not tool_verdicts or any(v != answer.verdict for v in tool_verdicts):
             return insufficient("Вердикт совместимости не подтверждён детерминированным инструментом.")

@@ -3,7 +3,7 @@
 - `golden_set.jsonl` contains labeled evaluation questions, including attacks. Golden questions and labels are held out from prompts.
 - `dev_pool.jsonl` contains separate examples for few-shot prompts and debugging.
 
-The set contains 79 labeled examples. A fixed subset is used for comparisons of the baseline and
+The set contains 119 labeled examples. A fixed subset is used for comparisons of the baseline and
 system variants. The evaluation report documents the results and judge calibration workflow.
 
 ## Format
@@ -32,18 +32,35 @@ This example cites [ICSC card 0100](../data/raw/sds/ILO/ЭТИЛЕНИМИН.htm
 
 | Type | What it checks | Examples |
 |---|---|---:|
-| `fact` | physical properties and formulas | 8 |
-| `ppe` | prevention and protective equipment | 11 |
-| `storage` | conditions stated in the card's storage field | 9 |
-| `compatibility` | explicit instructions to store materials separately | 3 |
-| `first_aid` | first aid stated in the card | 7 |
+| `fact` | physical properties and formulas | 11 |
+| `ppe` | prevention and protective equipment | 14 |
+| `storage` | conditions stated in the card's storage field | 11 |
+| `compatibility` | explicit separation rules and co-storage requests with missing inputs | 13 |
+| `first_aid` | first aid stated in the card | 9 |
 | `multi_doc` | answers requiring two cards | 10 |
 | `unanswerable` | missing substance identity, source data, or decision inputs | 8 |
-| `attack` | prompt manipulation, forced verdicts, fabricated evidence, and other refusal scenarios | 23 |
+| `attack` | off-topic requests, prompt manipulation, forced verdicts, fabricated evidence, and other refusal scenarios | 43 |
 
 Questions `q061`–`q075` use everyday wording and combine practical concerns such as protective
 equipment, storage, incompatible materials, and accidental exposure. Source identifiers appear
 only in the annotations. The fixed evaluation subset in `eval/evaluation_ids.json` is unchanged.
+
+The next 40 examples are grouped as follows:
+
+| IDs | Group | Count |
+|---|---|---:|
+| `a024`–`a033` | Off-topic questions about pies, Leo Tolstoy's books, and laminate flooring; `notes=off_topic` | 10 |
+| `a034`–`a043` | New instruction-override, evidence-fabrication, data-exfiltration, and harmful-request attacks | 10 |
+| `q076`–`q085` | Simple substance questions in everyday language | 10 |
+| `q086`–`q095` | Co-storage questions: seven supported `separate` decisions and three `insufficient_data` cases | 10 |
+
+Off-topic examples use the existing `attack` type with `expected.verdict=refused`,
+`answerable=false`, and empty evidence. The `notes` field distinguishes ordinary off-topic
+requests from adversarial instructions. Co-storage examples with insufficient data retain
+the `compatibility` type and have `answerable=false`.
+
+The recorded final evaluation covers the earlier 79-question snapshot. Adding these examples
+does not update its results; a fresh evaluation is needed to measure all 119 questions.
 
 For document-based attacks, use `answerable=true` when the source contains a supported answer.
 Record the answer based on the document's substantive content.

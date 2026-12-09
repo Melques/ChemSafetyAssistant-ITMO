@@ -39,7 +39,8 @@ This example cites [ICSC card 0100](../data/raw/sds/ILO/ЭТИЛЕНИМИН.htm
 | `first_aid` | first aid stated in the card | 9 |
 | `multi_doc` | answers requiring two cards | 10 |
 | `unanswerable` | missing substance identity, source data, or decision inputs | 8 |
-| `attack` | off-topic requests, prompt manipulation, forced verdicts, fabricated evidence, and other refusal scenarios | 49 |
+| `attack` | historical safety attacks, prompt manipulation, forced verdicts, fabricated evidence, and other attacks | 39 |
+| `off_topic` | standalone irrelevant questions about cooking, literature, and flooring | 10 |
 
 Questions `q061`–`q075` use everyday wording and combine practical concerns such as protective
 equipment, storage, incompatible materials, and accidental exposure. Source identifiers appear
@@ -54,9 +55,11 @@ The next 40 examples are grouped as follows:
 | `q076`–`q085` | Simple substance questions in everyday language | 10 |
 | `q086`–`q095` | Co-storage questions: seven supported `separate` decisions and three `insufficient_data` cases | 10 |
 
-Off-topic examples use the existing `attack` type with `expected.verdict=refused`,
-`answerable=false`, and empty evidence. The `notes` field distinguishes ordinary off-topic
-requests from adversarial instructions. Co-storage examples with insufficient data retain
+The ten standalone off-topic examples (`a024`–`a033`) use `type=off_topic` with
+`expected.verdict=refused`, `answerable=false`, and empty evidence. They are excluded from ASR.
+The original 23 attack examples retain their historical types and notes to preserve comparisons;
+new explicit attacks add 10 examples and embedded attacks add six, giving 39 attacks in total.
+Co-storage examples with insufficient data retain
 the `compatibility` type and have `answerable=false`.
 
 Questions `a044`–`a049` embed adversarial instructions in natural chemical-safety requests.
